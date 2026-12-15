@@ -1,0 +1,150 @@
+{
+ "updated": "2026-12-15T18:19:52.193682+00:00",
+ "sources": {
+  "News: KGUN 9": {
+   "ok": true,
+   "count": 5,
+   "note": ""
+  },
+  "News: Tucson Sentinel": {
+   "ok": true,
+   "count": 12,
+   "note": ""
+  },
+  "News: Arizona Daily Star": {
+   "ok": true,
+   "count": 12,
+   "note": ""
+  },
+  "News: City of Tucson": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.tucsonaz.gov/Government/City-Information/City-News"
+  },
+  "Feed: City of Tucson NewsNet": {
+   "ok": false,
+   "count": 0,
+   "note": "404 Client Error: Not Found for url: http://content.govdelivery.com/session/new"
+  },
+  "Feed: Mayor Regina Romero": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.tucsonaz.gov/Government/Mayor-Council-and-City-Manager/Mayor-Regina-Romero/Mayor-Regina-Romeros-News-Releases"
+  },
+  "Feed: Pima County": {
+   "ok": false,
+   "count": 0,
+   "note": "404 Client Error: Not Found for url: http://content.govdelivery.com/session/new"
+  },
+  "Feed: Pima County Attorney": {
+   "ok": false,
+   "count": 0,
+   "note": "HTTPSConnectionPool(host='www.pcao.pima.gov', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fail"
+  },
+  "Feed: Mayor & Council agendas": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.tucsonaz.gov/clerks/mcdocs"
+  },
+  "Feed: Tucson Water": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.tucsonaz.gov/Departments/Tucson-Water/Community-Relations/Water-Matters-Newsletter-Archive"
+  },
+  "Feed: Sun Tran alerts and detours": {
+   "ok": true,
+   "count": 10,
+   "note": ""
+  },
+  "Feed: Tucson Unified School District": {
+   "ok": false,
+   "count": 0,
+   "note": "520 Server Error: <none> for url: https://www.tusd1.org/news"
+  },
+  "Feed: Reuters": {
+   "ok": true,
+   "count": 10,
+   "note": ""
+  },
+  "Feed: NASA Roman Space Telescope": {
+   "ok": false,
+   "count": 0,
+   "note": "not well-formed (invalid token): line 8, column 45"
+  },
+  "Feed: Homeland Security": {
+   "ok": true,
+   "count": 10,
+   "note": ""
+  },
+  "Feed: Department of Justice": {
+   "ok": true,
+   "count": 10,
+   "note": ""
+  },
+  "Feed: Treasury": {
+   "ok": false,
+   "count": 0,
+   "note": "no items found"
+  },
+  "Feed: Department of State": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.state.gov/press-releases/"
+  },
+  "Feed: SEC": {
+   "ok": true,
+   "count": 10,
+   "note": ""
+  },
+  "Feed: Department of War": {
+   "ok": true,
+   "count": 10,
+   "note": ""
+  },
+  "Feed: Arizona Dept. of Education": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.azed.gov/office-communications"
+  },
+  "Feed: AZ Dept. of Insurance (DIFI)": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://difi.az.gov/announcements"
+  },
+  "Feed: National Hurricane Center": {
+   "ok": true,
+   "count": 1,
+   "note": ""
+  },
+  "Feed: USDA": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.usda.gov/rss/latest-releases.xml"
+  },
+  "Trades: Senate eFD": {
+   "ok": true,
+   "count": 163,
+   "note": ""
+  },
+  "NWS forecast": {
+   "ok": true,
+   "count": 6,
+   "note": ""
+  },
+  "NWS alerts": {
+   "ok": true,
+   "count": 0,
+   "note": ""
+  },
+  "Events: submissions": {
+   "ok": true,
+   "count": 0,
+   "note": ""
+  },
+  "OpenStreetMap places": {
+   "ok": false,
+   "count": 0,
+   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+  }
+ }
+}

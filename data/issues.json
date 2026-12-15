@@ -1,0 +1,142 @@
+[
+ {
+  "date": "2026-12-15",
+  "subject": "Tucson Local · Tuesday, Dec 15",
+  "weather": "Today: Sunny. High near 65, with temperatures falling to around 60 in the afternoon. East wind 3 to 7 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Mayes, Surprise officials slam federal review of planned immigrant detention center",
+    "url": "https://www.tucsonsentinel.com/local/report/121526_mayes_dentention_center/mayes-surprise-officials-slam-federal-review-planned-immigrant-detention-center/",
+    "source": "Tucson Sentinel",
+    "summary": "Mayes says a federal review of the Surprise ICE detention center ignores chemical risks, urges DHS to build elsewhere."
+   },
+   {
+    "title": "Fries with that? Help the Community Food Bank sort through a million pounds of potatoes",
+    "url": "https://www.tucsonsentinel.com/local/report/121526_potatoes_food_bank/fries-with-that-help-community-food-bank-sort-through-million-pounds-potatoes/",
+    "source": "Tucson Sentinel",
+    "summary": "The Community Food Bank of Southern Arizona needs some volunteer help to sort a million pounds of potatoes and deliver Mobile Meals."
+   },
+   {
+    "title": "Proposed casita development raises flooding concerns for Eastside neighbors",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/eastside-news/proposed-casita-development-raises-flooding-concerns-for-eastside-neighbors",
+    "source": "KGUN 9",
+    "summary": "A proposed 162-unit casita development near Houghton Rd has some Eastside neighbors raising concerns about flooding and traffic safety."
+   },
+   {
+    "title": "Cold mornings continue before temperatures warm later this week",
+    "url": "https://www.kgun9.com/weather/cold-mornings-continue-before-temperatures-warm-later-this-week",
+    "source": "KGUN 9",
+    "summary": "Cold mornings continue across Southern Arizona, with some temperatures dipping into the 20s and 30s. Warmer afternoons return Wednesday as temperatures climb above normal."
+   },
+   {
+    "title": "Bipartisan coalition of 24 states sues Trump administration over sports betting",
+    "url": "https://www.kgun9.com/life/money/bipartisan-coalition-of-24-states-sues-trump-administration-over-sports-betting",
+    "source": "KGUN 9",
+    "summary": "Republican-led states have joined Democratic-led states in suing the Trump administration over rules that shield prediction markets from state gambling laws."
+   },
+   {
+    "title": "I-19 SB reopens after deadly crash involving motorcycle near Irvington Road",
+    "url": "https://www.kgun9.com/news/local-news/i-19-southbound-closed-in-tucson-after-deadly-crash-involving-motorcycle",
+    "source": "KGUN 9",
+    "summary": "Southbound lanes of I-19 near Irvington Road were closed following a deadly crash early Tuesday morning, officials say."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Routes",
+    "url": "https://suntran.com/routes-services/alerts-detours/#routes",
+    "source": "Sun Tran alerts and detours"
+   },
+   {
+    "title": "MetLife reveals data breach as cyber hacks jump at life insurers",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "WORST OF THE WORST: Over the Weekend, ICE Arrests Murderers, Pedophiles, and Child Abusers",
+    "url": "https://www.dhs.gov/news/2026/12/14/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-and-child-abusers",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
+    "url": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+    "source": "SEC"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "Rick Scott",
+    "date": "11/13/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "type": "Sale (Full)",
+    "amount": "$250,001 - $500,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "type": "Sale (Full)",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "type": "Purchase",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/12/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "type": "Purchase",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/12/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "type": "Purchase",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [],
+  "markdown": "Good morning, Tucson. Here is what is happening for Tuesday, December 15.\n\n**Weather.** Today: Sunny. High near 65, with temperatures falling to around 60 in the afternoon. East wind 3 to 7 mph.\n\n## Around town\n- [Mayes, Surprise officials slam federal review of planned immigrant detention center](https://www.tucsonsentinel.com/local/report/121526_mayes_dentention_center/mayes-surprise-officials-slam-federal-review-planned-immigrant-detention-center/) (Tucson Sentinel)\n- [Fries with that? Help the Community Food Bank sort through a million pounds of potatoes](https://www.tucsonsentinel.com/local/report/121526_potatoes_food_bank/fries-with-that-help-community-food-bank-sort-through-million-pounds-potatoes/) (Tucson Sentinel)\n- [Proposed casita development raises flooding concerns for Eastside neighbors](https://www.kgun9.com/news/community-inspired-journalism/eastside-news/proposed-casita-development-raises-flooding-concerns-for-eastside-neighbors) (KGUN 9)\n- [Cold mornings continue before temperatures warm later this week](https://www.kgun9.com/weather/cold-mornings-continue-before-temperatures-warm-later-this-week) (KGUN 9)\n- [Bipartisan coalition of 24 states sues Trump administration over sports betting](https://www.kgun9.com/life/money/bipartisan-coalition-of-24-states-sues-trump-administration-over-sports-betting) (KGUN 9)\n- [I-19 SB reopens after deadly crash involving motorcycle near Irvington Road](https://www.kgun9.com/news/local-news/i-19-southbound-closed-in-tucson-after-deadly-crash-involving-motorcycle) (KGUN 9)\n\n## From Washington and Phoenix\n- **Sun Tran alerts and detours:** [Routes](https://suntran.com/routes-services/alerts-detours/#routes)\n- **Reuters:** [MetLife reveals data breach as cyber hacks jump at life insurers](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5)\n- **Homeland Security:** [WORST OF THE WORST: Over the Weekend, ICE Arrests Murderers, Pedophiles, and Child Abusers](https://www.dhs.gov/news/2026/12/14/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-and-child-abusers)\n- **Department of Justice:** [Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme](https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our)\n- **SEC:** [SEC Approves 2027 PCAOB Budget and Accounting Support Fee](https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- Rick Scott: Sale (Full) King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01 ($250,001 - $500,000)\n- Rick Scott: Sale (Full) Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15 ($100,001 - $250,000)\n- Rick Scott: Purchase Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01 ($100,001 - $250,000)\n- Rick Scott: Purchase Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01 ($100,001 - $250,000)\n- Rick Scott: Purchase Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01 ($100,001 - $250,000)\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ }
+]

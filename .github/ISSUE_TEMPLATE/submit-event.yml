@@ -1,0 +1,30 @@
+name: Submit an event
+description: Add a Tucson event to the calendar. A person reviews it first.
+labels: [event]
+body:
+  - type: input
+    id: name
+    attributes: {label: Event name}
+    validations: {required: true}
+  - type: input
+    id: date
+    attributes: {label: Date, description: "Format YYYY-MM-DD, for example 2027-01-09"}
+    validations: {required: true}
+  - type: input
+    id: end
+    attributes: {label: End date, description: "Optional, YYYY-MM-DD"}
+  - type: input
+    id: time
+    attributes: {label: Time, description: "For example 6:00 PM"}
+  - type: input
+    id: location
+    attributes: {label: Location}
+  - type: dropdown
+    id: category
+    attributes: {label: Category, options: [Community, Arts, Music, Family, Food, Sports, Government, Outdoors]}
+  - type: input
+    id: link
+    attributes: {label: Link, description: "Website or ticket page"}
+  - type: textarea
+    id: description
+    attributes: {label: Description}

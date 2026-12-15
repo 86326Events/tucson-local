@@ -1,10 +1,10 @@
 {
  "periods": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "temp": 65,
    "short": "Sunny",
-   "detail": "Sunny. High near 65, with temperatures falling to around 61 in the afternoon. North northeast wind around 6 mph."
+   "detail": "Sunny. High near 65, with temperatures falling to around 61 in the afternoon. North wind around 5 mph."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Clear, with a low around 38."
   }
  ],
- "updated": "2026-12-15T19:17:12.807152+00:00"
+ "updated": "2026-12-15T22:35:45.360322+00:00"
 }

@@ -1,5 +1,17 @@
 [
  {
+  "senator": "A. Mitchell McConnell, Jr.",
+  "date": "12/01/2026",
+  "owner": "Spouse",
+  "ticker": "WFC",
+  "asset": "Wells Fargo & Company Common Stock",
+  "type": "Purchase",
+  "amount": "$15,001 - $50,000",
+  "disclosed": "12/15/2026",
+  "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+  "source": "Senate eFD"
+ },
+ {
   "senator": "Rick Scott",
   "date": "11/13/2026",
   "owner": "Spouse",
@@ -703,18 +715,6 @@
   "asset": "MH Four Winds LLC Company: MH Four Winds LLC (New York, NY) Description: Partnership",
   "type": "Purchase",
   "amount": "$100,001 - $250,000",
-  "disclosed": "11/24/2026",
-  "url": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/",
-  "source": "Senate eFD"
- },
- {
-  "senator": "Richard Blumenthal",
-  "date": "10/15/2026",
-  "owner": "Spouse",
-  "ticker": "",
-  "asset": "MH Four Winds LLC Company: MH Four Winds LLC (New York, NY) Description: Partnership",
-  "type": "Purchase",
-  "amount": "$250,001 - $500,000",
   "disclosed": "11/24/2026",
   "url": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/",
   "source": "Senate eFD"

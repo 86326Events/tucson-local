@@ -200,6 +200,13 @@
    "source": "reuters"
   },
   {
+   "title": "Pfizer forecasts downbeat 2027 as it faces steep patent cliff",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeVlYTERQUDFCZ2FEaFpRYjliSXREUnNKaVZ0dGU1RkFZZUdWSVk3UVpicXQ4YUlOTk12cEdHYlM2bkowdkFpZ19qYnlNN1JhNDN5ZzNfaGM3eEZJeTRVX2tFUnZzdFRXOGpBN19id2ZENEg0S29MLVY0MmJmMWp5NHc0SlVQNjhXbk9Ic1prNXRibkozd3FmRnVZWC00bzN6SWFWSUNGRG8zeTVaaXp1M2ozbTBTUjA0bXhF?oc=5",
+   "summary": "",
+   "published": "2026-12-15T18:14:17+00:00",
+   "source": "reuters"
+  },
+  {
    "title": "MetLife reveals data breach as cyber hacks jump at life insurers",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
    "summary": "",
@@ -253,13 +260,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
    "summary": "",
    "published": "2026-12-15T17:22:11+00:00",
-   "source": "reuters"
-  },
-  {
-   "title": "Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-   "summary": "",
-   "published": "2026-12-15T17:19:25+00:00",
    "source": "reuters"
   },
   {
@@ -403,6 +403,13 @@
    "source": "doj"
   },
   {
+   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+   "published": "2026-12-15T18:00:14+00:00",
+   "source": "sec"
+  },
+  {
    "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
    "summary": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
@@ -463,13 +470,6 @@
    "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
    "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
    "published": "2026-12-07T17:58:00+00:00",
-   "source": "sec"
-  },
-  {
-   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-   "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-   "published": "2026-12-07T17:09:00+00:00",
    "source": "sec"
   },
   {
@@ -546,7 +546,7 @@
    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
    "url": "https://www.nhc.noaa.gov/",
    "summary": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
-   "published": "2026-12-15T18:40:18+00:00",
+   "published": "2026-12-15T19:02:03+00:00",
    "source": "nhc"
   }
  ]

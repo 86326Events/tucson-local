@@ -1,0 +1,367 @@
+{
+ "name": "Tucson Local",
+ "city": "Tucson, Arizona",
+ "tagline": "Everything happening in Tucson, plus the federal and state news that matters, every morning.",
+ "github_repo": "86326Events/tucson-local",
+ "buttondown_username": "",
+ "contact_email": "",
+ "lat": 32.2217,
+ "lon": -110.9265,
+ "bbox": [
+  32.05,
+  -111.1,
+  32.33,
+  -110.72
+ ],
+ "event_ics": [],
+ "city_links": [
+  {
+   "label": "City of Tucson news",
+   "url": "https://www.tucsonaz.gov/Government/City-Information/City-News"
+  },
+  {
+   "label": "City of Tucson home page",
+   "url": "https://www.tucsonaz.gov/"
+  },
+  {
+   "label": "Parks & Recreation news",
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks-and-Recreation-News/Parks-and-Recreation-News-Listing"
+  },
+  {
+   "label": "Planning & Development news",
+   "url": "https://www.tucsonaz.gov/Departments/Planning-Development-Services/PDSD-News"
+  },
+  {
+   "label": "City budget",
+   "url": "https://www.tucsonaz.gov/Government/Office-of-the-City-Manager/Budget"
+  },
+  {
+   "label": "Sun Tran buses and streetcar",
+   "url": "https://www.suntran.com/"
+  },
+  {
+   "label": "Visit Tucson",
+   "url": "https://www.visittucson.org/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "restaurants",
+   "label": "Eat & drink"
+  },
+  {
+   "id": "parks",
+   "label": "Parks"
+  },
+  {
+   "id": "entertainment",
+   "label": "Entertainment"
+  },
+  {
+   "id": "shopping",
+   "label": "Shopping"
+  },
+  {
+   "id": "services",
+   "label": "Services"
+  },
+  {
+   "id": "health",
+   "label": "Health"
+  },
+  {
+   "id": "schools",
+   "label": "Schools"
+  },
+  {
+   "id": "museums",
+   "label": "Museums"
+  },
+  {
+   "id": "gyms",
+   "label": "Fitness & rec"
+  },
+  {
+   "id": "lodging",
+   "label": "Lodging"
+  }
+ ],
+ "news_sources": [
+  {
+   "name": "KGUN 9",
+   "type": "rss",
+   "url": "https://www.kgun9.com/index.rss"
+  },
+  {
+   "name": "Tucson Sentinel",
+   "type": "rss",
+   "url": "https://www.tucsonsentinel.com/site/rss/"
+  },
+  {
+   "name": "Arizona Daily Star",
+   "type": "rss",
+   "url": "https://tucson.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+  },
+  {
+   "name": "City of Tucson",
+   "type": "scrape",
+   "url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+   "pattern": "/(News-articles|Departments/[^\"'#?]+/[^\"'#?]*News[^\"'#?]*)/[A-Za-z0-9\\-]+"
+  }
+ ],
+ "feeds": [
+  {
+   "id": "cot-newsnet",
+   "name": "City of Tucson NewsNet",
+   "group": "Tucson & Pima",
+   "type": "scrape",
+   "urls": [
+    "https://content.govdelivery.com/accounts/AZTUCSON/bulletins"
+   ],
+   "pattern": "/accounts/AZTUCSON/bulletins/[0-9a-f]{5,}",
+   "base": "https://content.govdelivery.com",
+   "rss": [
+    "https://content.govdelivery.com/accounts/AZTUCSON/bulletins.rss"
+   ],
+   "home": "https://content.govdelivery.com/accounts/AZTUCSON/bulletins"
+  },
+  {
+   "id": "mayor",
+   "name": "Mayor Regina Romero",
+   "group": "Tucson & Pima",
+   "type": "scrape",
+   "urls": [
+    "https://www.tucsonaz.gov/Government/Mayor-Council-and-City-Manager/Mayor-Regina-Romero/Mayor-Regina-Romeros-News-Releases"
+   ],
+   "pattern": "/Mayor-Regina-Romeros-News-Releases/[A-Za-z0-9\\-]+",
+   "base": "https://www.tucsonaz.gov",
+   "home": "https://www.tucsonaz.gov/Government/Mayor-Council-and-City-Manager/Mayor-Regina-Romero/Mayor-Regina-Romeros-News-Releases"
+  },
+  {
+   "id": "pima",
+   "name": "Pima County",
+   "group": "Tucson & Pima",
+   "type": "scrape",
+   "urls": [
+    "https://content.govdelivery.com/accounts/AZPIMA/bulletins"
+   ],
+   "pattern": "/accounts/AZPIMA/bulletins/[0-9a-f]{5,}",
+   "base": "https://content.govdelivery.com",
+   "rss": [
+    "https://content.govdelivery.com/accounts/AZPIMA/bulletins.rss"
+   ],
+   "home": "https://www.pima.gov/"
+  },
+  {
+   "id": "pcao",
+   "name": "Pima County Attorney",
+   "group": "Tucson & Pima",
+   "type": "rss",
+   "urls": [
+    "https://www.pcao.pima.gov/feed/"
+   ],
+   "scrape_url": "https://www.pcao.pima.gov/news/",
+   "pattern": "https://www\\.pcao\\.pima\\.gov/[a-z0-9\\-]{20,}/?$",
+   "home": "https://www.pcao.pima.gov/news/"
+  },
+  {
+   "id": "agendas",
+   "name": "Mayor & Council agendas",
+   "group": "Tucson & Pima",
+   "type": "scrape",
+   "urls": [
+    "https://www.tucsonaz.gov/clerks/mcdocs"
+   ],
+   "pattern": "\\.pdf|/mcdocs|agenda",
+   "include": "agenda|meeting|study session|legal action",
+   "min_title": 6,
+   "base": "https://www.tucsonaz.gov",
+   "home": "https://www.tucsonaz.gov/Departments/Clerks/Mayor-Council-Agendas"
+  },
+  {
+   "id": "water",
+   "name": "Tucson Water",
+   "group": "Tucson & Pima",
+   "type": "scrape",
+   "urls": [
+    "https://www.tucsonaz.gov/Departments/Tucson-Water/Community-Relations/Water-Matters-Newsletter-Archive"
+   ],
+   "pattern": "/accounts/AZTUCSON/bulletins/[0-9a-f]{5,}",
+   "min_title": 4,
+   "prefix": "Water Matters newsletter: ",
+   "home": "https://www.tucsonaz.gov/Departments/Water"
+  },
+  {
+   "id": "suntran",
+   "name": "Sun Tran alerts and detours",
+   "group": "Tucson & Pima",
+   "type": "scrape",
+   "urls": [
+    "https://suntran.com/routes-services/alerts-detours/"
+   ],
+   "mode": "headings",
+   "include": "route|detour|stop|service|closure|holiday",
+   "rss": [
+    "https://www.suntran.com/feed/"
+   ],
+   "home": "https://suntran.com/routes-services/alerts-detours/"
+  },
+  {
+   "id": "tusd",
+   "name": "Tucson Unified School District",
+   "group": "Tucson & Pima",
+   "type": "scrape",
+   "urls": [
+    "https://www.tusd1.org/news"
+   ],
+   "pattern": "/(article|news)[/-][A-Za-z0-9\\-/]+",
+   "base": "https://www.tusd1.org",
+   "min_title": 10,
+   "home": "https://www.tusd1.org/news"
+  },
+  {
+   "id": "senate",
+   "name": "Senate stock trades",
+   "group": "Money",
+   "type": "efd",
+   "home": "https://efdsearch.senate.gov/search/"
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "group": "World",
+   "type": "rss",
+   "urls": [
+    "https://news.google.com/rss/search?q=site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=site:reuters.com+Arizona+when:7d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "strip": " - Reuters",
+   "home": "https://www.reuters.com/"
+  },
+  {
+   "id": "roman",
+   "name": "NASA Roman Space Telescope",
+   "group": "Science",
+   "type": "rss",
+   "urls": [
+    "https://science.nasa.gov/blogs/roman/feed"
+   ],
+   "home": "https://science.nasa.gov/blogs/roman/"
+  },
+  {
+   "id": "dhs",
+   "name": "Homeland Security",
+   "group": "Federal",
+   "type": "scrape",
+   "urls": [
+    "https://www.dhs.gov/news-releases/press-releases"
+   ],
+   "pattern": "/news/\\d{4}/\\d{2}/\\d{2}/[A-Za-z0-9\\-]+",
+   "base": "https://www.dhs.gov",
+   "home": "https://www.dhs.gov/news-releases/press-releases"
+  },
+  {
+   "id": "doj",
+   "name": "Department of Justice",
+   "group": "Federal",
+   "type": "rss",
+   "urls": [
+    "https://www.justice.gov/news/rss?type=press_release&m=1"
+   ],
+   "home": "https://www.justice.gov/news"
+  },
+  {
+   "id": "treasury",
+   "name": "Treasury",
+   "group": "Federal",
+   "type": "scrape",
+   "urls": [
+    "https://home.treasury.gov/news/press-releases"
+   ],
+   "pattern": "/news/press-releases/[a-z]{2}\\d{3,5}/?",
+   "base": "https://home.treasury.gov",
+   "home": "https://home.treasury.gov/news/press-releases"
+  },
+  {
+   "id": "state",
+   "name": "Department of State",
+   "group": "Federal",
+   "type": "scrape",
+   "urls": [
+    "https://www.state.gov/press-releases/"
+   ],
+   "pattern": "https://www\\.state\\.gov/releases/[a-z\\-]+/\\d{4}/\\d{2}/[A-Za-z0-9\\-]+",
+   "exclude": "public-schedule",
+   "home": "https://www.state.gov/press-releases/"
+  },
+  {
+   "id": "sec",
+   "name": "SEC",
+   "group": "Money",
+   "type": "rss",
+   "urls": [
+    "https://www.sec.gov/news/pressreleases.rss"
+   ],
+   "home": "https://www.sec.gov/newsroom/press-releases"
+  },
+  {
+   "id": "war",
+   "name": "Department of War",
+   "group": "Federal",
+   "type": "rss",
+   "urls": [
+    "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10",
+    "https://www.war.gov/news/rss_releases2.xml"
+   ],
+   "scrape_url": "https://www.war.gov/News/Releases/",
+   "pattern": "/News/Releases/Release/Article/\\d+/[A-Za-z0-9\\-]+/?",
+   "base": "https://www.war.gov",
+   "home": "https://www.war.gov/News/Releases/"
+  },
+  {
+   "id": "ade",
+   "name": "Arizona Dept. of Education",
+   "group": "Arizona",
+   "type": "scrape",
+   "urls": [
+    "https://www.azed.gov/office-communications"
+   ],
+   "pattern": "/communications/[A-Za-z0-9%\\-]+",
+   "base": "https://www.azed.gov",
+   "home": "https://www.azed.gov/office-communications"
+  },
+  {
+   "id": "difi",
+   "name": "AZ Dept. of Insurance (DIFI)",
+   "group": "Arizona",
+   "type": "scrape",
+   "urls": [
+    "https://difi.az.gov/announcements"
+   ],
+   "pattern": "/(announcementnews|news)/[A-Za-z0-9\\-]+",
+   "base": "https://difi.az.gov",
+   "home": "https://difi.az.gov/announcements"
+  },
+  {
+   "id": "nhc",
+   "name": "National Hurricane Center",
+   "group": "Weather",
+   "type": "rss",
+   "urls": [
+    "https://www.nhc.noaa.gov/index-ep.xml",
+    "https://www.nhc.noaa.gov/index-at.xml"
+   ],
+   "home": "https://www.nhc.noaa.gov/"
+  },
+  {
+   "id": "usda",
+   "name": "USDA",
+   "group": "Federal",
+   "type": "rss",
+   "urls": [
+    "https://www.usda.gov/rss/latest-releases.xml"
+   ],
+   "home": "https://www.usda.gov/about-usda/news/press-releases"
+  }
+ ]
+}

@@ -613,7 +613,14 @@ details.faq p { margin-top: .6rem; color: var(--muted); max-width: 44rem; }
   try { SEED = JSON.parse(document.getElementById('seed').textContent); } catch (e) {}
   function load(name, fallback, base) {
     var dflt = SEED[name] != null ? SEED[name] : fallback;
-    return fetch((base || 'data/') + name + '.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : dflt; }).catch(function () { return dflt; });
+    return fetch((base || 'data/') + name + '.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : dflt; }).then(function (d) {
+      // Curated events and places built into this page always show, even if the data file is older or empty.
+      if ((name === 'events' || name === 'places') && Array.isArray(d) && Array.isArray(SEED[name])) {
+        var have = {}; d.forEach(function (x) { have[x.id] = 1; });
+        d = d.concat(SEED[name].filter(function (x) { return !have[x.id]; }));
+      }
+      return d;
+    }).catch(function () { return dflt; });
   }
   Promise.all([
     load('site', {}, './'), load('news', []), load('events', []), load('places', []), load('weather', null),

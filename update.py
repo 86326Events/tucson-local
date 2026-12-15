@@ -56,6 +56,22 @@ def load(name, default):
     return default
 
 
+def seed(name):
+    """Items built into index.html (curated events and places)."""
+    try:
+        page = (ROOT / "index.html").read_text(encoding="utf-8")
+        m = re.search(r'<script type="application/json" id="seed">(.*?)</script>', page, re.S)
+        return json.loads(m.group(1).replace("<\\/", "</")).get(name) or []
+    except Exception:
+        return []
+
+
+def with_seed(name, items):
+    """Add any curated item from index.html that the saved data is missing."""
+    have = {x.get("id") for x in items}
+    return items + [x for x in seed(name) if x.get("id") not in have]
+
+
 def save(name, obj):
     DATA.mkdir(exist_ok=True)
     (DATA / f"{name}.json").write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -415,7 +431,7 @@ def github_submissions(kind):
 
 
 def update_events():
-    old = load("events", [])
+    old = with_seed("events", load("events", []))
     keep = [e for e in old if (e.get("end_date") or e["date"]) >= TODAY and e.get("source") not in ("Calendar feed", "Neighbor")]
     for url in SITE.get("event_ics", []):
         try:
@@ -452,7 +468,7 @@ OSM = {
 
 
 def update_places():
-    old = load("places", [])
+    old = with_seed("places", load("places", []))
     curated = [p for p in old if p.get("source") in ("Curated", "Neighbor")]
     s, w, n, e = SITE["bbox"]
     found = []

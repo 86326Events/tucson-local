@@ -43,7 +43,17 @@ def load(name, default):
     try:
         return json.loads(p.read_text(encoding="utf-8"))
     except Exception:
-        return default
+        pass
+    # First run: start from the data built into index.html so curated events aren't lost.
+    try:
+        page = (ROOT / "index.html").read_text(encoding="utf-8")
+        m = re.search(r'<script type="application/json" id="seed">(.*?)</script>', page, re.S)
+        seed = json.loads(m.group(1).replace("<\\/", "</"))
+        if seed.get(name) is not None:
+            return seed[name]
+    except Exception:
+        pass
+    return default
 
 
 def save(name, obj):

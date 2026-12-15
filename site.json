@@ -46,6 +46,10 @@
  ],
  "categories": [
   {
+   "id": "trails",
+   "label": "Hiking & trailheads"
+  },
+  {
    "id": "restaurants",
    "label": "Eat & drink"
   },

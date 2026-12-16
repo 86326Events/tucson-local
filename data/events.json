@@ -48,18 +48,6 @@
   "description": "$15 adults, $13 seniors, $10 ages 2–14. Timed tickets online."
  },
  {
-  "id": "joe-bourne",
-  "title": "A Joyful Holiday Evening with Joe Bourne",
-  "date": "2026-12-15",
-  "end_date": null,
-  "time": "7:00 PM",
-  "location": "GVR West Center, Green Valley",
-  "url": "https://www.gvrec.org/entertainment-events-2/",
-  "source": "Green Valley Recreation",
-  "category": "Music & theater",
-  "description": "Holiday concert. $50."
- },
- {
   "id": "marana-tree",
   "title": "Marana's Nightly Tree & Musical Light Show",
   "date": "2026-12-15",

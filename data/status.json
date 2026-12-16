@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:56:41.502337+00:00",
+ "updated": "2026-12-16T15:54:43.881018+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -77,9 +77,9 @@
    "note": ""
   },
   "Feed: Department of Justice": {
-   "ok": false,
-   "count": 0,
-   "note": "403 Client Error: Forbidden for url: https://www.justice.gov/news/rss?type=press_release&m=1"
+   "ok": true,
+   "count": 10,
+   "note": ""
   },
   "Feed: Treasury": {
    "ok": false,

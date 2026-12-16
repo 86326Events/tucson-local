@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "Today",
-   "temp": 65,
-   "short": "Sunny",
-   "detail": "Sunny. High near 65, with temperatures falling to around 61 in the afternoon. North northeast wind around 6 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 35,
    "short": "Clear",
@@ -34,8 +28,14 @@
    "name": "Thursday Night",
    "temp": 38,
    "short": "Clear",
-   "detail": "Clear, with a low around 38."
+   "detail": "Clear, with a low around 38. East northeast wind around 3 mph."
+  },
+  {
+   "name": "Friday",
+   "temp": 71,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 71."
   }
  ],
- "updated": "2026-12-16T01:28:17.471851+00:00"
+ "updated": "2026-12-16T03:57:13.427714+00:00"
 }

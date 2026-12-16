@@ -1,11 +1,67 @@
 [
  {
+  "title": "Google to allow schools to opt out of its AI features in billion-dollar FTC settlement",
+  "url": "https://www.tucsonsentinel.com/nationworld/report/121626_google_ai_schools/google-allow-schools-opt-out-its-ai-features-billion-dollar-ftc-settlement/",
+  "summary": "Google will allow students to use its search tools without artificial intelligence features as part of a billion-dollar settlement with the Federal Trade Commission, the tech giant said Wednesday.",
+  "published": "2026-12-16T20:21:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "ools-google-allow-schools-opt-out-its-ai-features-billion-dollar-ftc-settlement-"
+ },
+ {
+  "title": "Tucson businesses prep for higher 2027 minimum wage",
+  "url": "https://www.tucsonsentinel.com/local/report/121626_min_wage_biz/tucson-businesses-prep-higher-2027-minimum-wage/",
+  "summary": "Tucson is, for the sixth consecutive year, set to increase the minimum wage within city limits. Small business owners have mixed feelings on how they'll be affected.",
+  "published": "2026-12-16T20:03:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "ocal-report-121626_min_wage_biz-tucson-businesses-prep-higher-2027-minimum-wage-"
+ },
+ {
+  "title": "Arizona's Noah Fifita is named Polynesian Player of the Year",
+  "url": "https://www.kgun9.com/sports/local-sports/arizonas-noah-fifita-is-named-polynesian-player-of-the-year",
+  "summary": "Arizona quarterback Noah Fifita has been selected as the 2026 Polynesian College Football Player of the Year, the Polynesian Football Hall of Fame announced on Wednesday.",
+  "published": "2026-12-16T19:38:16+00:00",
+  "source": "KGUN 9",
+  "id": "-sports-local-sports-arizonas-noah-fifita-is-named-polynesian-player-of-the-year"
+ },
+ {
+  "title": "Hobbs: Arizonans will see another $140M in medical debt forgiven",
+  "url": "https://www.tucsonsentinel.com/local/report/121626_az_medical_debt/hobbs-arizonans-will-see-another-140m-medical-debt-forgiven/",
+  "summary": "Arizonans will see another $140 million in medical debts erased, Gov. Katie Hobbs announced Wednesday.",
+  "published": "2026-12-16T19:17:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "626_az_medical_debt-hobbs-arizonans-will-see-another-140m-medical-debt-forgiven-"
+ },
+ {
+  "title": "‘We are outgunned’: AI cyberattacks expose weak defenses of Arizona & other state governments",
+  "url": "https://www.tucsonsentinel.com/nationworld/report/121626_ai_cyberattacks/we-are-outgunned-ai-cyberattacks-expose-weak-defenses-arizona-other-state-governments/",
+  "summary": "AI cyberattacks on states disrupted systems in at least 25 states, including Arizona. Experts warn worse is coming",
+  "published": "2026-12-16T18:49:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "-outgunned-ai-cyberattacks-expose-weak-defenses-arizona-other-state-governments-"
+ },
+ {
   "title": "Democrats invite whistleblowers to help investigate Trump administration in new Congress",
   "url": "https://www.tucsonsentinel.com/nationworld/report/121626_testimony_congress/democrats-invite-whistleblowers-help-investigate-trump-administration-new-congress/",
   "summary": "Democrats in Congress are preparing to fight Trump administration efforts to slow-walk a slew of upcoming investigations into alleged corruption.",
   "published": "2026-12-16T18:22:00+00:00",
   "source": "Tucson Sentinel",
   "id": "ocrats-invite-whistleblowers-help-investigate-trump-administration-new-congress-"
+ },
+ {
+  "title": "Dec. 22 deadline to sign up for 2027 ACA health insurance",
+  "url": "https://www.tucsonsentinel.com/local/report/121426_aca_deadline/dec-22-deadline-sign-up-2027-aca-health-insurance/",
+  "summary": "Updated: The Trump administration extended a deadline to apply for for a 2027 health insurance plan through the Affordable Care Act’s online marketplace until next Tuesday.",
+  "published": "2026-12-16T18:09:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "al-report-121426_aca_deadline-dec-22-deadline-sign-up-2027-aca-health-insurance-"
+ },
+ {
+  "title": "Nintzel: Come celebrate real local news with the Tucson Sentinel",
+  "url": "https://www.tucsonsentinel.com/opinion/report/121626_nintzel_newsmatch_op/nintzel-come-celebrate-real-local-news-with-tucson-sentinel/",
+  "summary": "I’d like to invite you to come on down to the Tucson Sentinel Watchdog Club’s holiday shindig at 4th Avenue’s legendary Shanty at 6 p.m. on Thursday, Dec. 17.",
+  "published": "2026-12-16T16:00:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "intzel_newsmatch_op-nintzel-come-celebrate-real-local-news-with-tucson-sentinel-"
  },
  {
   "title": "2027 Tucson Rodeo Parade entry applications open",
@@ -38,14 +94,6 @@
   "published": "2026-12-16T11:44:02+00:00",
   "source": "KGUN 9",
   "id": "al-news-aca-open-enrollment-ends-as-arizona-premiums-rise-14-5-for-2027-coverage"
- },
- {
-  "title": "Pima County Board of Supervisors tightens data center regulations; public review now required",
-  "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/pima-county-board-of-supervisors-tightens-data-center-regulations-public-review-now-required",
-  "summary": "The Pima County Board of Supervisors has voted to approve new ordinance revisions that require data center developers to obtain special county approval before beginning any new project in the county.",
-  "published": "2026-12-16T06:18:36+00:00",
-  "source": "KGUN 9",
-  "id": "board-of-supervisors-tightens-data-center-regulations-public-review-now-required"
  },
  {
   "title": "Pima Supes double-click data center rules; Marana OKs settlement with developer",
@@ -86,54 +134,6 @@
   "published": "2026-12-15T18:23:00+00:00",
   "source": "Tucson Sentinel",
   "id": "-backs-whistleblower-usps-was-set-impose-zero-percent-failure-rate-mail-ballots-"
- },
- {
-  "title": "Mayes, Surprise officials slam federal review of planned immigrant detention center",
-  "url": "https://www.tucsonsentinel.com/local/report/121526_mayes_dentention_center/mayes-surprise-officials-slam-federal-review-planned-immigrant-detention-center/",
-  "summary": "Mayes says a federal review of the Surprise ICE detention center ignores chemical risks, urges DHS to build elsewhere.",
-  "published": "2026-12-15T18:09:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "mayes-surprise-officials-slam-federal-review-planned-immigrant-detention-center-"
- },
- {
-  "title": "Fries with that? Help the Community Food Bank sort through a million pounds of potatoes",
-  "url": "https://www.tucsonsentinel.com/local/report/121526_potatoes_food_bank/fries-with-that-help-community-food-bank-sort-through-million-pounds-potatoes/",
-  "summary": "The Community Food Bank of Southern Arizona needs some volunteer help to sort a million pounds of potatoes and deliver Mobile Meals.",
-  "published": "2026-12-15T17:09:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "k-fries-with-that-help-community-food-bank-sort-through-million-pounds-potatoes-"
- },
- {
-  "title": "Blue wave gives Democrats an 85-seat House edge, their biggest majority in over three decades",
-  "url": "https://www.tucsonsentinel.com/nationworld/report/121426_dem_house/blue-wave-gives-democrats-85-seat-house-edge-their-biggest-majority-over-three-decades/",
-  "summary": "Democrats can pass messaging bills with ease, analysts say, but their 56-seat Senate majority falls short of the 60 votes most bills need",
-  "published": "2026-12-14T23:41:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "ve-gives-democrats-85-seat-house-edge-their-biggest-majority-over-three-decades-"
- },
- {
-  "title": "Many Navajo and Hopi homes still lack running water. A stalled $5B settlement could change that.",
-  "url": "https://www.tucsonsentinel.com/local/report/121426_navajo_hopi_water/many-navajo-hopi-homes-still-lack-running-water-stalled-5b-settlement-could-change-that/",
-  "summary": "California backs a $5B tribal water rights settlement for the Navajo, Hopi and Paiute, but it's stalled in Congress",
-  "published": "2026-12-14T20:46:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "ajo-hopi-homes-still-lack-running-water-stalled-5b-settlement-could-change-that-"
- },
- {
-  "title": "AI-powered cyberattacks hit Arizona and other states, disrupting key services",
-  "url": "https://www.tucsonsentinel.com/nationworld/report/121426_ai-cyberattacks/ai-powered-cyberattacks-hit-arizona-other-states-disrupting-key-services/",
-  "summary": "Artificial intelligence cyberattacks targeting state systems have disrupted a slew of core services nationwide, ranging from health insurance marketplaces to unemployment portals to payroll and budgeting systems.",
-  "published": "2026-12-14T20:36:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "ttacks-ai-powered-cyberattacks-hit-arizona-other-states-disrupting-key-services-"
- },
- {
-  "title": "Tuesday deadline to sign up for ACA health insurance coverage for 2027",
-  "url": "https://www.tucsonsentinel.com/local/report/121426_aca_deadline/tuesday-deadline-sign-up-aca-health-insurance-coverage-2027/",
-  "summary": "Arizonans are facing a Tuesday deadline to apply for a 2027 health insurance plan through the Affordable Care Act’s online marketplace.",
-  "published": "2026-12-14T20:20:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "121426_aca_deadline-tuesday-deadline-sign-up-aca-health-insurance-coverage-2027-"
  },
  {
   "title": "Street Smarts: Tucson's Limberlost draws name from 1909 children's novel",

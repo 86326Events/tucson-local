@@ -1,5 +1,202 @@
 [
  {
+  "date": "2026-12-16",
+  "subject": "Tucson Local · Wednesday, Dec 16",
+  "weather": "Today: Sunny. High near 69, with temperatures falling to around 64 in the afternoon. East northeast wind around 3 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "ACA open enrollment ends as Arizona premiums rise 14.5% for 2027 coverage",
+    "url": "https://www.kgun9.com/news/local-news/aca-open-enrollment-ends-as-arizona-premiums-rise-14-5-for-2027-coverage",
+    "source": "KGUN 9",
+    "summary": "Arizona ACA Silver Plan premiums hit $609/month for 2027 — a 14.5% jump. Enrollment already fell 21% last year."
+   },
+   {
+    "title": "Pima County Board of Supervisors tightens data center regulations; public review now required",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/pima-county-board-of-supervisors-tightens-data-center-regulations-public-review-now-required",
+    "source": "KGUN 9",
+    "summary": "The Pima County Board of Supervisors has voted to approve new ordinance revisions that require data center developers to obtain special county approval before beginning any new project in the county."
+   },
+   {
+    "title": "Suspect faces attempted murder charge in stabbing before deputy shooting",
+    "url": "https://www.kgun9.com/news/local-news/suspect-faces-attempted-murder-charge-in-stabbing-before-deputy-shooting",
+    "source": "KGUN 9",
+    "summary": "The suspect in the stabbing that took place before a deputy-involved shooting on Monday has been charged with attempted first-degree murder and aggravated assault, according to the Pima County Sheriff's Department."
+   },
+   {
+    "title": "Pima Supes double-click data center rules; Marana OKs settlement with developer",
+    "url": "https://www.tucsonsentinel.com/local/report/121526_data_pima_marana/pima-supes-double-click-data-center-rules-marana-oks-settlement-with-developer/",
+    "source": "Tucson Sentinel",
+    "summary": "Pima County supervisors imposed new rules on data centers, including revocation of zoning as a right for data center developers."
+   },
+   {
+    "title": "Toy drive needs more toys for teens",
+    "url": "https://www.kgun9.com/news/local-news/toy-drive-needs-more-toys-for-teens",
+    "source": "KGUN 9",
+    "summary": "The Salvation Army tells us there’s one group people tend to not think of when it's time for toy donations and that’s teenagers."
+   },
+   {
+    "title": "Lawsuit challenges FAA ban on drone flights near U.S.-Mexico border",
+    "url": "https://www.tucsonsentinel.com/local/report/121526_drone_restriction_lawsuit/lawsuit-challenges-faa-ban-drone-flights-near-us-mexico-border/",
+    "source": "Tucson Sentinel",
+    "summary": "Five media outlets, including the Tucson-based Border Chronicle, filed a lawsuit against the Trump administration Tuesday, challenging temporary flight restrictions created to criminalize the use of drones near the U.S.-Mexico border."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Routes",
+    "url": "https://suntran.com/routes-services/alerts-detours/#routes",
+    "source": "Sun Tran alerts and detours"
+   },
+   {
+    "title": "Dollar scales new highs before economic data, Swedish crown slides",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "WORST OF THE WORST: ICE Arrests Kidnappers, Drive-by Shooters, and Violent Assailants",
+    "url": "https://www.dhs.gov/news/2026/12/15/worst-worst-ice-arrests-kidnappers-drive-shooters-and-violent-assailants",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
+    "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+    "source": "SEC"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "A. Mitchell McConnell, Jr.",
+    "state": "KY",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "purchase",
+    "amount": "$15,001 - $50,000",
+    "date": "2026-12-01",
+    "disclosed": "2026-12-15",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "AAPL",
+    "asset": "AAPL - Apple Inc. - Common Stock",
+    "type": "sale",
+    "amount": "$50,001 - $100,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "GOOGL",
+    "asset": "GOOGL - Alphabet Inc. - Class A Common Stock",
+    "type": "sale",
+    "amount": "$15,001 - $50,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "ORCL",
+    "asset": "ORCL - Oracle Corporation Common Stock",
+    "type": "sale",
+    "amount": "$1,001 - $15,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Rafael E Cruz",
+    "state": "TX",
+    "ticker": "GS",
+    "asset": "Goldman Sachs Group, Inc. (The) Common Stock",
+    "type": "sale",
+    "amount": "$250,001 - $500,000",
+    "date": "2026-11-11",
+    "disclosed": "2026-11-20",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Yuletide at Old Tucson",
+    "date": "2026-12-15",
+    "time": "5:00 – 10:00 PM, select nights",
+    "location": "Old Tucson, west side",
+    "url": "https://oldtucson.com/yuletide/"
+   },
+   {
+    "title": "ZooLights: Holiday Magic",
+    "date": "2026-12-15",
+    "time": "6:00 – 8:30 PM nightly",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "SnOV: An Oro Valley Holiday Event",
+    "date": "2026-12-17",
+    "time": "5:00 – 8:00 PM",
+    "location": "Oro Valley Community & Recreation Center",
+    "url": "https://tucsondailybrief.com/holidays-2026.html"
+   },
+   {
+    "title": "Lakeside Holiday Movie: \"Elf\"",
+    "date": "2026-12-18",
+    "time": "5:30 PM",
+    "location": "Sahuarita Lake Park",
+    "url": "https://tucsondailybrief.com/holidays-2026.html"
+   },
+   {
+    "title": "Holiday Nights at Tohono Chul",
+    "date": "2026-12-18",
+    "time": "6:00 – 9:00 PM",
+    "location": "Tohono Chul, 7366 Paseo del Norte",
+    "url": "https://tohonochul.org/series/holiday-nights/"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Wednesday, December 16.\n\n**Weather.** Today: Sunny. High near 69, with temperatures falling to around 64 in the afternoon. East northeast wind around 3 mph.\n\n## Around town\n- [ACA open enrollment ends as Arizona premiums rise 14.5% for 2027 coverage](https://www.kgun9.com/news/local-news/aca-open-enrollment-ends-as-arizona-premiums-rise-14-5-for-2027-coverage) (KGUN 9)\n- [Pima County Board of Supervisors tightens data center regulations; public review now required](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/pima-county-board-of-supervisors-tightens-data-center-regulations-public-review-now-required) (KGUN 9)\n- [Suspect faces attempted murder charge in stabbing before deputy shooting](https://www.kgun9.com/news/local-news/suspect-faces-attempted-murder-charge-in-stabbing-before-deputy-shooting) (KGUN 9)\n- [Pima Supes double-click data center rules; Marana OKs settlement with developer](https://www.tucsonsentinel.com/local/report/121526_data_pima_marana/pima-supes-double-click-data-center-rules-marana-oks-settlement-with-developer/) (Tucson Sentinel)\n- [Toy drive needs more toys for teens](https://www.kgun9.com/news/local-news/toy-drive-needs-more-toys-for-teens) (KGUN 9)\n- [Lawsuit challenges FAA ban on drone flights near U.S.-Mexico border](https://www.tucsonsentinel.com/local/report/121526_drone_restriction_lawsuit/lawsuit-challenges-faa-ban-drone-flights-near-us-mexico-border/) (Tucson Sentinel)\n\n## From Washington and Phoenix\n- **Sun Tran alerts and detours:** [Routes](https://suntran.com/routes-services/alerts-detours/#routes)\n- **Reuters:** [Dollar scales new highs before economic data, Swedish crown slides](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5)\n- **Homeland Security:** [WORST OF THE WORST: ICE Arrests Kidnappers, Drive-by Shooters, and Violent Assailants](https://www.dhs.gov/news/2026/12/15/worst-worst-ice-arrests-kidnappers-drive-shooters-and-violent-assailants)\n- **Department of Justice:** [Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme](https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme)\n- **SEC:** [SEC Hosts Examinations Summit With CFTC, FINRA and NFA](https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- A. Mitchell McConnell, Jr.: purchase WFC ($15,001 - $50,000)\n- Thomas H Tuberville: sale AAPL ($50,001 - $100,000)\n- Thomas H Tuberville: sale GOOGL ($15,001 - $50,000)\n- Thomas H Tuberville: sale ORCL ($1,001 - $15,000)\n- Rafael E Cruz: sale GS ($250,001 - $500,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Yuletide at Old Tucson](https://oldtucson.com/yuletide/) · Old Tucson, west side\n- **2026-12-15** [ZooLights: Holiday Magic](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-17** [SnOV: An Oro Valley Holiday Event](https://tucsondailybrief.com/holidays-2026.html) · Oro Valley Community & Recreation Center\n- **2026-12-18** [Lakeside Holiday Movie: \"Elf\"](https://tucsondailybrief.com/holidays-2026.html) · Sahuarita Lake Park\n- **2026-12-18** [Holiday Nights at Tohono Chul](https://tohonochul.org/series/holiday-nights/) · Tohono Chul, 7366 Paseo del Norte\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-15",
   "subject": "Tucson Local · Tuesday, Dec 15",
   "weather": "Today: Sunny. High near 65, with temperatures falling to around 60 in the afternoon. East wind 3 to 7 mph.",

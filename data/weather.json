@@ -4,7 +4,7 @@
    "name": "Today",
    "temp": 70,
    "short": "Sunny",
-   "detail": "Sunny. High near 70, with temperatures falling to around 65 in the afternoon. East southeast wind 3 to 10 mph."
+   "detail": "Sunny. High near 70, with temperatures falling to around 65 in the afternoon. East wind 3 to 10 mph."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Clear, with a low around 43."
   }
  ],
- "updated": "2026-12-17T13:57:01.923976+00:00"
+ "updated": "2026-12-17T15:54:20.024457+00:00"
 }

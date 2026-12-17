@@ -1,5 +1,207 @@
 [
  {
+  "date": "2026-12-17",
+  "subject": "Tucson Local · Thursday, Dec 17",
+  "weather": "Overnight: Clear, with a low around 38. Southeast wind 5 to 8 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Man arrested on felony charges after firing shots, fleeing from Tucson officers",
+    "url": "https://www.kgun9.com/news/local-news/man-arrested-on-felony-charges-after-firing-shots-fleeing-from-tucson-officers",
+    "source": "KGUN 9",
+    "summary": "Tucson Police Department says one person was arrested and charged with several felonies after shots fired led to a foot pursuit last week."
+   },
+   {
+    "title": "Turning Point opens AmericaFest in Phoenix as it confronts a post-Trump Republican Party",
+    "url": "https://www.kgun9.com/news/local-news/region-phoenix-metro/turning-point-opens-americafest-in-phoenix-as-it-confronts-a-post-trump-republican-party",
+    "source": "KGUN 9",
+    "summary": "Turning Point USA, cofounded by Charlie Kirk, faces a critical moment as it navigates a Republican Party grappling with a post-Trump future. The group is hosting its annual conference in Phoenix."
+   },
+   {
+    "title": "Tucson youth receive $93K to develop local climate solutions",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/tucson-youth-receive-93k-to-develop-local-climate-solutions",
+    "source": "KGUN 9",
+    "summary": "The Youth Climate Action Fund is giving nearly $100,000 to young adults around Tucson with grants of up to $5,000 each to develop 20+ youth climate solution projects for their community."
+   },
+   {
+    "title": "Trump vetoes Epstein files bill, rejecting demands for more transparency",
+    "url": "https://www.kgun9.com/us-news/crime/epstein-files/trump-vetoes-epstein-files-bill-rejecting-demands-for-more-transparency",
+    "source": "KGUN 9",
+    "summary": "President Donald Trump on Wednesday vetoed a bill that had sought to compel his administration to release more records on Jeffrey Epstein."
+   },
+   {
+    "title": "Judge considering if RJ Godfrey can play for UA",
+    "url": "https://www.kgun9.com/news/local-news/university-of-arizona-news/judge-considering-if-rj-godfrey-can-play-for-ua",
+    "source": "KGUN 9",
+    "summary": "RJ Godfrey and his teammates left Superior Court without an answer to the question hanging over him. Will he be eligible to play under NCAA rules?"
+   },
+   {
+    "title": "Guatemalan man sentenced to 4 years for slinging rock at CBP helicopter",
+    "url": "https://www.tucsonsentinel.com/local/report/121626_guatemalan_damages_helo/guatemalan-man-sentenced-4-years-slinging-rock-cbp-helicopter/",
+    "source": "Tucson Sentinel",
+    "summary": "A Guatemalan man was sentenced to four years in prison for throwing a rock at a U.S. Customs and Border Patrol helicopter, striking the main rotor and the windscreen during an incident in Southern Arizona last October."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Routes",
+    "url": "https://suntran.com/routes-services/alerts-detours/#routes",
+    "source": "Sun Tran alerts and detours"
+   },
+   {
+    "title": "France's Macron revives plan to ban social media for under-15s",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSnkwRGs1OXJ4eUhab3NOV3NSNTZYSmRPRm02ZnNWNTd4WTdRWWRueVNuV3RvMzIwbkhjQlUyV0FfWE1Id25rblNKQWJjVWs1SFNkOUFVWVp3bkRXRUEwbjJITnJ2RzNzemRDSWlJRmdpTU15SVBaWnY5MWlHWUpBVWxtZkJEcFF3ekVoRURQSjI0cnd6SmN1UER4M0xUOUxBMUVsWVZMMmFteTZhdmptbmVGUzlkQQ?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "ICE Lodges Detainer Against Illegal Alien from Mexico After He Burns Down a Nursing Home",
+    "url": "https://www.dhs.gov/news/2026/12/16/ice-lodges-detainer-against-illegal-alien-mexico-after-he-burns-down-nursing-home",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
+    "url": "https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+    "source": "SEC"
+   },
+   {
+    "title": "The Office of Religious Affairs Convenes Inaugural Summit With the Chiefs of Chaplains",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4679837/the-office-of-religious-affairs-convenes-inaugural-summit-with-the-chiefs-of-ch/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "Alan Armstrong",
+    "date": "11/25/2026",
+    "owner": "Joint",
+    "ticker": "",
+    "asset": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+    "type": "Purchase",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/15/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "A. Mitchell McConnell, Jr.",
+    "date": "12/01/2026",
+    "owner": "Spouse",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Purchase",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/15/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/13/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "type": "Sale (Full)",
+    "amount": "$250,001 - $500,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "type": "Sale (Full)",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "type": "Purchase",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Yuletide at Old Tucson",
+    "date": "2026-12-15",
+    "time": "5:00 – 10:00 PM, select nights",
+    "location": "Old Tucson, west side",
+    "url": "https://oldtucson.com/yuletide/"
+   },
+   {
+    "title": "ZooLights: Holiday Magic",
+    "date": "2026-12-15",
+    "time": "6:00 – 8:30 PM nightly",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "SnOV: An Oro Valley Holiday Event",
+    "date": "2026-12-17",
+    "time": "5:00 – 8:00 PM",
+    "location": "Oro Valley Community & Recreation Center",
+    "url": "https://tucsondailybrief.com/holidays-2026.html"
+   },
+   {
+    "title": "Lakeside Holiday Movie: \"Elf\"",
+    "date": "2026-12-18",
+    "time": "5:30 PM",
+    "location": "Sahuarita Lake Park",
+    "url": "https://tucsondailybrief.com/holidays-2026.html"
+   },
+   {
+    "title": "Holiday Nights at Tohono Chul",
+    "date": "2026-12-18",
+    "time": "6:00 – 9:00 PM",
+    "location": "Tohono Chul, 7366 Paseo del Norte",
+    "url": "https://tohonochul.org/series/holiday-nights/"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Thursday, December 17.\n\n**Weather.** Overnight: Clear, with a low around 38. Southeast wind 5 to 8 mph.\n\n## Around town\n- [Man arrested on felony charges after firing shots, fleeing from Tucson officers](https://www.kgun9.com/news/local-news/man-arrested-on-felony-charges-after-firing-shots-fleeing-from-tucson-officers) (KGUN 9)\n- [Turning Point opens AmericaFest in Phoenix as it confronts a post-Trump Republican Party](https://www.kgun9.com/news/local-news/region-phoenix-metro/turning-point-opens-americafest-in-phoenix-as-it-confronts-a-post-trump-republican-party) (KGUN 9)\n- [Tucson youth receive $93K to develop local climate solutions](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/tucson-youth-receive-93k-to-develop-local-climate-solutions) (KGUN 9)\n- [Trump vetoes Epstein files bill, rejecting demands for more transparency](https://www.kgun9.com/us-news/crime/epstein-files/trump-vetoes-epstein-files-bill-rejecting-demands-for-more-transparency) (KGUN 9)\n- [Judge considering if RJ Godfrey can play for UA](https://www.kgun9.com/news/local-news/university-of-arizona-news/judge-considering-if-rj-godfrey-can-play-for-ua) (KGUN 9)\n- [Guatemalan man sentenced to 4 years for slinging rock at CBP helicopter](https://www.tucsonsentinel.com/local/report/121626_guatemalan_damages_helo/guatemalan-man-sentenced-4-years-slinging-rock-cbp-helicopter/) (Tucson Sentinel)\n\n## From Washington and Phoenix\n- **Sun Tran alerts and detours:** [Routes](https://suntran.com/routes-services/alerts-detours/#routes)\n- **Reuters:** [France's Macron revives plan to ban social media for under-15s](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSnkwRGs1OXJ4eUhab3NOV3NSNTZYSmRPRm02ZnNWNTd4WTdRWWRueVNuV3RvMzIwbkhjQlUyV0FfWE1Id25rblNKQWJjVWs1SFNkOUFVWVp3bkRXRUEwbjJITnJ2RzNzemRDSWlJRmdpTU15SVBaWnY5MWlHWUpBVWxtZkJEcFF3ekVoRURQSjI0cnd6SmN1UER4M0xUOUxBMUVsWVZMMmFteTZhdmptbmVGUzlkQQ?oc=5)\n- **Homeland Security:** [ICE Lodges Detainer Against Illegal Alien from Mexico After He Burns Down a Nursing Home](https://www.dhs.gov/news/2026/12/16/ice-lodges-detainer-against-illegal-alien-mexico-after-he-burns-down-nursing-home)\n- **Department of Justice:** [Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays](https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding)\n- **SEC:** [SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election](https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested)\n- **Department of War:** [The Office of Religious Affairs Convenes Inaugural Summit With the Chiefs of Chaplains](https://www.war.gov/News/Releases/Release/Article/4679837/the-office-of-religious-affairs-convenes-inaugural-summit-with-the-chiefs-of-ch/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- Alan Armstrong: Purchase Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01 ($15,001 - $50,000)\n- A. Mitchell McConnell, Jr.: Purchase WFC ($15,001 - $50,000)\n- Rick Scott: Sale (Full) King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01 ($250,001 - $500,000)\n- Rick Scott: Sale (Full) Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15 ($100,001 - $250,000)\n- Rick Scott: Purchase Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01 ($100,001 - $250,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Yuletide at Old Tucson](https://oldtucson.com/yuletide/) · Old Tucson, west side\n- **2026-12-15** [ZooLights: Holiday Magic](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-17** [SnOV: An Oro Valley Holiday Event](https://tucsondailybrief.com/holidays-2026.html) · Oro Valley Community & Recreation Center\n- **2026-12-18** [Lakeside Holiday Movie: \"Elf\"](https://tucsondailybrief.com/holidays-2026.html) · Sahuarita Lake Park\n- **2026-12-18** [Holiday Nights at Tohono Chul](https://tohonochul.org/series/holiday-nights/) · Tohono Chul, 7366 Paseo del Norte\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-16",
   "subject": "Tucson Local · Wednesday, Dec 16",
   "weather": "Today: Sunny. High near 69, with temperatures falling to around 64 in the afternoon. East northeast wind around 3 mph.",

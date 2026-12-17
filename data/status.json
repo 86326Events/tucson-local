@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:56:13.416241+00:00",
+ "updated": "2026-12-17T07:18:12.819990+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -12,9 +12,9 @@
    "note": ""
   },
   "News: Arizona Daily Star": {
-   "ok": false,
-   "count": 0,
-   "note": "429 Client Error: Too Many Requests for url: https://tucson.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+   "ok": true,
+   "count": 12,
+   "note": ""
   },
   "News: City of Tucson": {
    "ok": false,

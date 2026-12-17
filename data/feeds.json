@@ -125,7 +125,7 @@
   {
    "title": "Routes",
    "url": "https://suntran.com/routes-services/alerts-detours/#routes",
-   "summary": "17 - Country Club/29th St. Route 26 - Construction Detour Due to construction, Route 26 is on detour until December 22. The following stops will not be serviced: Benson Hy / 3562 E Benson (WB) Benson Hy / Drexel (NW)…",
+   "summary": "25 - S. Park Ave. Route 17 - Event Detour, December 12 - 26 Due to the Winterhaven Festival of Lights, Route 17 will be on detour beginning December 12 at 5 p.m. through December 26 at 11 p.m. The following stops will…",
    "published": "2026-12-15T18:19:52.193682+00:00",
    "source": "suntran"
   },
@@ -193,74 +193,81 @@
    "source": "suntran"
   },
   {
-   "title": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+   "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
    "summary": "",
-   "published": "2026-12-17T15:28:29+00:00",
+   "published": "2026-12-17T18:39:14+00:00",
+   "source": "reuters"
+  },
+  {
+   "title": "Oil prices up more than $3 as Middle East tanker attacks fan supply concerns",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "summary": "",
+   "published": "2026-12-17T18:31:12+00:00",
+   "source": "reuters"
+  },
+  {
+   "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5",
+   "summary": "",
+   "published": "2026-12-17T18:27:24+00:00",
+   "source": "reuters"
+  },
+  {
+   "title": "Character.AI gets court approval to sell its business for $25 million",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5",
+   "summary": "",
+   "published": "2026-12-17T18:26:43+00:00",
+   "source": "reuters"
+  },
+  {
+   "title": "Nvidia shares jump as Lutnick defends China chip controls",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
+   "summary": "",
+   "published": "2026-12-17T18:24:10+00:00",
+   "source": "reuters"
+  },
+  {
+   "title": "Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGVtQ3hDdFhiand6ckxqMjhPN1ZYVTl2TFJ0MzlubzdMS3NHWDVDZUd3UzBjOTNqYUE5WDhkMDR1VlpsMm5NcGlRSXBHMlVrZDdTTGVWUkNCQmdkNThEZEFTa0h1UmM1QkxLTnl1UVV3d2REcDdVVmZ0MHp3YXFEa0RRU1lrRTF1dUo2X0dHUVhYd2cwbzZjLUpwbnd5Q0dXcTBaa1Nvaw?oc=5",
+   "summary": "",
+   "published": "2026-12-17T18:17:08+00:00",
    "source": "reuters"
   },
   {
    "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
    "summary": "",
-   "published": "2026-12-17T15:21:24+00:00",
+   "published": "2026-12-17T18:15:56+00:00",
    "source": "reuters"
   },
   {
-   "title": "Iran hits at least eight oil tankers in a day, sources say",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+   "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
    "summary": "",
-   "published": "2026-12-17T15:05:36+00:00",
+   "published": "2026-12-17T18:11:21+00:00",
    "source": "reuters"
   },
   {
-   "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
+   "title": "EXCLUSIVE: Canada's WestJet to cut flights, citing fuel costs and government loans to rivals",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWFN3cE85bXc4dXFxdVFZeFF0bmxFbTdOTEJrNHZUZHJSQjJROFpKWERuazMwVnhCRVNHcDZ3ODNVTzJnUG5LdlRsWXVqaE5waGVsOTduUjlTdHc4M0pZWXphQzJqRHFWek5SWnNDc3hKSUdMQ2lXV3hCd05mbklueU5UQmRnQzlZcUFIV1d3VmxyY0dObWtMWWVtSzFjQVFxNmNZVmF6aFZXWUlPUWRGNkEyVnJTYkFEZDRYRWNZbndzdXJsZlk4bmxXOTg?oc=5",
    "summary": "",
-   "published": "2026-12-17T15:04:14+00:00",
+   "published": "2026-12-17T18:10:07+00:00",
    "source": "reuters"
   },
   {
-   "title": "Micron deepens US chipmaking push with $25 billion New York investment",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5",
-   "summary": "",
-   "published": "2026-12-17T15:03:42+00:00",
-   "source": "reuters"
-  },
-  {
-   "title": "Congress races to override Epstein veto in unusual rebuke to Trump",
+   "title": "In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
    "summary": "",
-   "published": "2026-12-17T14:55:27+00:00",
+   "published": "2026-12-17T18:08:09+00:00",
    "source": "reuters"
   },
   {
-   "title": "Senators grill Commerce Secretary Lutnick over Nvidia chip smuggling",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
-   "summary": "",
-   "published": "2026-12-17T14:55:16+00:00",
-   "source": "reuters"
-  },
-  {
-   "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
-   "summary": "",
-   "published": "2026-12-17T14:54:23+00:00",
-   "source": "reuters"
-  },
-  {
-   "title": "ECB raises interest rates again under \"cloud of uncertainty\"",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
-   "summary": "",
-   "published": "2026-12-17T14:52:02+00:00",
-   "source": "reuters"
-  },
-  {
-   "title": "Lutnick's close friendship with Trump raises stakes of Senate hearing",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa09nN2NkVEFMc29vc0JTMlViQkRzdFo5dDFpa2JkeUNKM1BCb2NJek5oenVLY3dfbE9NOE1EcFRNREZNWU84a2VuNjhLWmtJRVpRcnN1azRodGZrMmdhb3VfYUM0LXhnUl9yMTJKOEY3cVk3QWFTNkljVEpwc2h4OTdIRlQzcFlIWlVFZXhaV3hxT185X1RhMmN1M0tIdFhhY0tOLW1kV2JESFIwS1J3?oc=5",
-   "summary": "",
-   "published": "2026-12-17T14:49:38+00:00",
-   "source": "reuters"
+   "title": "ICE Lodges Detainers for Two Indian Illegal Aliens Arrested in $200 Million NVIDIA Chip Cargo Theft in Southern California",
+   "url": "https://www.dhs.gov/news/2026/12/17/ice-lodges-detainers-two-indian-illegal-aliens-arrested-200-million-nvidia-chip",
+   "summary": "The United States Department of Homeland Security (DHS) released the following statement after U.S. Immigration and Customs Enforcement (ICE) lodged immigration detainers on two Indian illegal aliens who were arrested…",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "dhs"
   },
   {
    "title": "ARRESTED: ICE Arrests Child Rapist Released by Sanctuary Politicians in Fairfax County, Virginia",
@@ -326,11 +333,18 @@
    "source": "dhs"
   },
   {
-   "title": "Angel Family Advent: Remembering Nikki Rash",
-   "url": "https://www.dhs.gov/news/2026/12/14/angel-family-advent-remembering-nikki-rash",
-   "summary": "This Advent, DHS is remembering the Angel Families that have lost loved ones at the hands of preventable violence by illegal aliens. Had these illegal aliens not been allowed to enter or stay in this country, these…",
-   "published": "2026-12-14T12:00:00+00:00",
-   "source": "dhs"
+   "title": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
+   "url": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
+   "summary": "Former U.S. Marine Corps officer and pilot Daniel Edmund Duggan, 58, an Australian national and former U.S. national, was extradited today from the Commonwealth of Australia. Duggan was arrested in Australia in October 2022.",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "doj"
+  },
+  {
+   "title": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
+   "url": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+   "summary": "A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "doj"
   },
   {
    "title": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
@@ -385,20 +399,6 @@
    "title": "Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States",
    "url": "https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
    "summary": "Indian national Hiteshkumar Patel, 55, a lawful permanent resident, was arrested and arraigned on an indictment in the District of New Jersey charging him with conspiring to smuggle aliens into the United States and with five counts of alien smuggling for…",
-   "published": "2026-12-16T12:00:00+00:00",
-   "source": "doj"
-  },
-  {
-   "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
-   "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
-   "summary": "The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration…",
-   "published": "2026-12-16T12:00:00+00:00",
-   "source": "doj"
-  },
-  {
-   "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
-   "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
-   "summary": "A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either…",
    "published": "2026-12-16T12:00:00+00:00",
    "source": "doj"
   },
@@ -546,7 +546,7 @@
    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
    "url": "https://www.nhc.noaa.gov/",
    "summary": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
-   "published": "2026-12-17T15:52:02+00:00",
+   "published": "2026-12-17T18:50:14+00:00",
    "source": "nhc"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:15:31.637731+00:00",
+ "updated": "2026-12-17T13:57:01.923976+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -7,9 +7,9 @@
    "note": ""
   },
   "News: Tucson Sentinel": {
-   "ok": false,
-   "count": 0,
-   "note": "403 Client Error: Forbidden for url: https://www.tucsonsentinel.com/site/rss/"
+   "ok": true,
+   "count": 12,
+   "note": ""
   },
   "News: Arizona Daily Star": {
    "ok": true,
@@ -144,7 +144,7 @@
   "OpenStreetMap places": {
    "ok": false,
    "count": 0,
-   "note": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to estab"
+   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
   }
  }
 }

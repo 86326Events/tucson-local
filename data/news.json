@@ -1,5 +1,37 @@
 [
  {
+  "title": "Guatemalan man sentenced to 4 years for slinging rock at CBP helicopter",
+  "url": "https://www.tucsonsentinel.com/local/report/121626_guatemalan_damages_helo/guatemalan-man-sentenced-4-years-slinging-rock-cbp-helicopter/",
+  "summary": "A Guatemalan man was sentenced to four years in prison for throwing a rock at a U.S. Customs and Border Patrol helicopter, striking the main rotor and the windscreen during an incident in Southern Arizona last October.",
+  "published": "2026-12-17T02:50:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "alan_damages_helo-guatemalan-man-sentenced-4-years-slinging-rock-cbp-helicopter-"
+ },
+ {
+  "title": "Hang out with the Tucson Sentinel & enjoy other holiday happenings",
+  "url": "https://www.tucsonsentinel.com/arts/report/121726_to_do_list/hang-out-with-tucson-sentinel-enjoy-other-holiday-happenings/",
+  "summary": "It's the most wonderful time of the year... The annual Tucson Sentinel Holiday Shindig. Come party with us, ask us questions, give us news tips or yell at us at the Shanty!",
+  "published": "2026-12-17T02:43:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "-121726_to_do_list-hang-out-with-tucson-sentinel-enjoy-other-holiday-happenings-"
+ },
+ {
+  "title": "Pima: Drones not for our birds - Wildlife should prompt Zipline package pause",
+  "url": "https://www.tucsonsentinel.com/local/report/121626_lesher_zipline/pima-drones-not-our-birds-wildlife-should-prompt-zipline-package-pause/",
+  "summary": "Pima County is opposing a California company's plan to start making tens of thousands of drone deliveries ever day around Tucson, sending a letter to the FAA.",
+  "published": "2026-12-17T02:32:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "_zipline-pima-drones-not-our-birds-wildlife-should-prompt-zipline-package-pause-"
+ },
+ {
+  "title": "Community Food Bank of Southern Arizona to receive $5.5M from philanthropist MacKenzie Scott",
+  "url": "https://www.kgun9.com/news/local-news/community-food-bank-of-southern-arizona-to-receive-5-5m-from-philanthropist-mackenzie-scott",
+  "summary": "The Community Food Bank of Southern Arizona will receive $5.5 million as part of a donation from donor MacKenzie Scott to Feeding America, according to a news release.",
+  "published": "2026-12-17T01:26:15+00:00",
+  "source": "KGUN 9",
+  "id": "ood-bank-of-southern-arizona-to-receive-5-5m-from-philanthropist-mackenzie-scott"
+ },
+ {
   "title": "Judge to weigh Godfrey's eligibility after hearing at Pima County Superior Court",
   "url": "https://www.kgun9.com/sports/local-sports/judge-to-weigh-godfreys-eligibility-after-hearing-at-pima-county-superior-court",
   "summary": "Judge Jeffrey Bergin took the RJ Godfrey eligibility case under advisement after a two-hour evidentiary hearing Wednesday at Pima County Superior Court and is not expected to rule before Thursday at the earliest.",
@@ -30,14 +62,6 @@
   "published": "2026-12-16T23:05:16+00:00",
   "source": "KGUN 9",
   "id": "ta-center-proposal-could-bring-electric-bill-credits-to-cochise-county-residents"
- },
- {
-  "title": "Pima County opposes plan to bring Zipline commercial drone deliveries to the Tucson area over parks",
-  "url": "https://www.kgun9.com/news/local-news/pima-county-opposes-plan-to-bring-zipline-commercial-drone-deliveries-to-the-tucson-area-over-parks",
-  "summary": "Pima County asked the FAA to block Zipline's drone delivery plan, citing zoning conflicts and risks to birds, bats and other wildlife.",
-  "published": "2026-12-16T22:32:06+00:00",
-  "source": "KGUN 9",
-  "id": "-plan-to-bring-zipline-commercial-drone-deliveries-to-the-tucson-area-over-parks"
  },
  {
   "title": "Google to allow schools to opt out of its AI features in billion-dollar FTC settlement",
@@ -110,30 +134,6 @@
   "published": "2026-12-16T01:12:00+00:00",
   "source": "Tucson Sentinel",
   "id": "triction_lawsuit-lawsuit-challenges-faa-ban-drone-flights-near-us-mexico-border-"
- },
- {
-  "title": "Minnesota files charges against a federal agent in killing of Alex Pretti",
-  "url": "https://www.tucsonsentinel.com/nationworld/report/121526_pretti_charges/minnesota-files-charges-against-federal-agent-killing-alex-pretti/",
-  "summary": "A Border Patrol agent is charged with two counts of second-degree murder in the killing of Alex Pretti during the federal government’s immigration crackdown in Minnesota last winter.",
-  "published": "2026-12-15T21:22:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "retti_charges-minnesota-files-charges-against-federal-agent-killing-alex-pretti-"
- },
- {
-  "title": "Inside the smart wall: What it is & what it means to live next to it",
-  "url": "https://www.tucsonsentinel.com/local/report/121526_smart_wall/inside-smart-wall-what-it-what-it-means-live-next-it/",
-  "summary": "Billions of dollars are spent on surveillance technology along the U.S,-Mexico border. In Nogales, this technology has become part of many communities' landscapes.",
-  "published": "2026-12-15T18:46:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "l-report-121526_smart_wall-inside-smart-wall-what-it-what-it-means-live-next-it-"
- },
- {
-  "title": "Watchdog backs whistleblower: USPS was set to impose ‘zero-percent failure’ rate on mail ballots",
-  "url": "https://www.tucsonsentinel.com/nationworld/report/121526_usps_ballots/watchdog-backs-whistleblower-usps-was-set-impose-zero-percent-failure-rate-mail-ballots/",
-  "summary": "A watchdog found the USPS mail ballot rule would have blocked whole batches of ballots over a single error",
-  "published": "2026-12-15T18:23:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "-backs-whistleblower-usps-was-set-impose-zero-percent-failure-rate-mail-ballots-"
  },
  {
   "title": "Street Smarts: Tucson's Limberlost draws name from 1909 children's novel",

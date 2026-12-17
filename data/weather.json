@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "Today",
-   "temp": 69,
-   "short": "Sunny",
-   "detail": "Sunny. High near 69, with temperatures falling to around 63 in the afternoon. North northwest wind around 3 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 38,
    "short": "Clear",
@@ -34,8 +28,14 @@
    "name": "Friday Night",
    "temp": 40,
    "short": "Clear",
-   "detail": "Clear, with a low around 40."
+   "detail": "Clear, with a low around 40. East northeast wind around 6 mph."
+  },
+  {
+   "name": "Saturday",
+   "temp": 74,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 74."
   }
  ],
- "updated": "2026-12-16T21:54:34.319921+00:00"
+ "updated": "2026-12-17T01:18:01.571232+00:00"
 }

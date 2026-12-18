@@ -1,28 +1,28 @@
 {
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 37,
    "short": "Clear",
-   "detail": "Clear, with a low around 37. South southeast wind around 5 mph."
+   "detail": "Clear, with a low around 37. Southeast wind around 5 mph."
   },
   {
    "name": "Friday",
    "temp": 72,
    "short": "Sunny",
-   "detail": "Sunny. High near 72, with temperatures falling to around 67 in the afternoon. East wind around 5 mph."
+   "detail": "Sunny. High near 72, with temperatures falling to around 66 in the afternoon. East wind around 5 mph."
   },
   {
    "name": "Friday Night",
-   "temp": 41,
+   "temp": 40,
    "short": "Clear",
-   "detail": "Clear, with a low around 41. East wind 3 to 8 mph."
+   "detail": "Clear, with a low around 40. East southeast wind 5 to 8 mph."
   },
   {
    "name": "Saturday",
-   "temp": 74,
+   "temp": 73,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 74. East northeast wind 2 to 8 mph."
+   "detail": "Sunny, with a high near 73. East wind 2 to 8 mph."
   },
   {
    "name": "Saturday Night",
@@ -32,10 +32,10 @@
   },
   {
    "name": "Sunday",
-   "temp": 76,
+   "temp": 75,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 76."
+   "detail": "Sunny, with a high near 75."
   }
  ],
- "updated": "2026-12-18T04:00:00.718632+00:00"
+ "updated": "2026-12-18T07:22:36.220060+00:00"
 }

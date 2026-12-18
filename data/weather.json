@@ -4,38 +4,38 @@
    "name": "Today",
    "temp": 72,
    "short": "Sunny",
-   "detail": "Sunny. High near 72, with temperatures falling to around 66 in the afternoon. East wind around 5 mph."
+   "detail": "Sunny. High near 72, with temperatures falling to around 67 in the afternoon. North northeast wind around 3 mph."
   },
   {
    "name": "Tonight",
    "temp": 40,
    "short": "Clear",
-   "detail": "Clear, with a low around 40. East southeast wind 5 to 8 mph."
+   "detail": "Clear, with a low around 40. Southeast wind 3 to 7 mph."
   },
   {
    "name": "Saturday",
-   "temp": 73,
+   "temp": 74,
    "short": "Sunny",
-   "detail": "Sunny. High near 73, with temperatures falling to around 68 in the afternoon. East wind 2 to 8 mph."
+   "detail": "Sunny. High near 74, with temperatures falling to around 69 in the afternoon. East southeast wind 2 to 7 mph."
   },
   {
    "name": "Saturday Night",
-   "temp": 43,
+   "temp": 44,
    "short": "Clear",
-   "detail": "Clear, with a low around 43. East northeast wind around 5 mph."
+   "detail": "Clear, with a low around 44. East wind around 5 mph."
   },
   {
    "name": "Sunday",
-   "temp": 75,
+   "temp": 77,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 75. South wind around 5 mph."
+   "detail": "Sunny, with a high near 77. South wind around 5 mph."
   },
   {
    "name": "Sunday Night",
-   "temp": 45,
+   "temp": 46,
    "short": "Clear",
-   "detail": "Clear, with a low around 45."
+   "detail": "Clear, with a low around 46."
   }
  ],
- "updated": "2026-12-18T15:51:48.360726+00:00"
+ "updated": "2026-12-18T19:03:34.779871+00:00"
 }

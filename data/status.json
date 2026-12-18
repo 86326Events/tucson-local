@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:51:48.360726+00:00",
+ "updated": "2026-12-18T19:03:34.779871+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -7,14 +7,14 @@
    "note": ""
   },
   "News: Tucson Sentinel": {
-   "ok": true,
-   "count": 12,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.tucsonsentinel.com/site/rss/"
   },
   "News: Arizona Daily Star": {
-   "ok": true,
-   "count": 12,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://tucson.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
   },
   "News: City of Tucson": {
    "ok": false,
@@ -62,9 +62,9 @@
    "note": "520 Server Error: <none> for url: https://www.tusd1.org/news"
   },
   "Feed: Reuters": {
-   "ok": true,
-   "count": 10,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:reuters.com+Arizona+when:7d&hl=en-US&gl=US&ceid=US:en"
   },
   "Feed: NASA Roman Space Telescope": {
    "ok": false,
@@ -144,7 +144,7 @@
   "OpenStreetMap places": {
    "ok": false,
    "count": 470,
-   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+   "note": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to estab"
   }
  }
 }

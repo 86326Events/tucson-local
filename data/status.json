@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:16:36.428153+00:00",
+ "updated": "2026-12-19T03:55:29.743328+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -142,9 +142,9 @@
    "note": ""
   },
   "OpenStreetMap places": {
-   "ok": true,
+   "ok": false,
    "count": 470,
-   "note": ""
+   "note": "504 Server Error: Gateway Timeout for url: https://overpass-api.de/api/interpreter"
   }
  }
 }

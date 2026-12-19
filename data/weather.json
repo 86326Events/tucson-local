@@ -1,16 +1,10 @@
 {
  "periods": [
   {
-   "name": "Today",
-   "temp": 72,
-   "short": "Sunny",
-   "detail": "Sunny. High near 72, with temperatures falling to around 67 in the afternoon. North northeast wind around 3 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 40,
    "short": "Clear",
-   "detail": "Clear, with a low around 40. Southeast wind 3 to 7 mph."
+   "detail": "Clear, with a low around 40. Southeast wind around 7 mph."
   },
   {
    "name": "Saturday",
@@ -34,8 +28,14 @@
    "name": "Sunday Night",
    "temp": 46,
    "short": "Clear",
-   "detail": "Clear, with a low around 46."
+   "detail": "Clear, with a low around 46. South southeast wind 3 to 7 mph."
+  },
+  {
+   "name": "Monday",
+   "temp": 72,
+   "short": "Sunny then Showers And Thunderstorms",
+   "detail": "Showers and thunderstorms after 5pm. Sunny, with a high near 72. Chance of precipitation is 80%."
   }
  ],
- "updated": "2026-12-19T01:16:36.428153+00:00"
+ "updated": "2026-12-19T03:55:29.743328+00:00"
 }

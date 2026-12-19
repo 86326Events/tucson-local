@@ -4,38 +4,38 @@
    "name": "Today",
    "temp": 74,
    "short": "Sunny",
-   "detail": "Sunny. High near 74, with temperatures falling to around 69 in the afternoon. Southeast wind 2 to 6 mph."
+   "detail": "Sunny. High near 74, with temperatures falling to around 69 in the afternoon. North northeast wind around 3 mph."
   },
   {
    "name": "Tonight",
    "temp": 44,
    "short": "Clear",
-   "detail": "Clear, with a low around 44. South wind around 5 mph."
+   "detail": "Clear, with a low around 44. South southeast wind around 3 mph."
   },
   {
    "name": "Sunday",
-   "temp": 76,
+   "temp": 77,
    "short": "Sunny",
-   "detail": "Sunny. High near 76, with temperatures falling to around 71 in the afternoon. East southeast wind around 5 mph."
+   "detail": "Sunny. High near 77, with temperatures falling to around 72 in the afternoon. Southeast wind around 5 mph."
   },
   {
    "name": "Sunday Night",
-   "temp": 46,
+   "temp": 45,
    "short": "Clear",
-   "detail": "Clear, with a low around 46. South southeast wind 2 to 7 mph."
+   "detail": "Clear, with a low around 45. Southeast wind 2 to 7 mph."
   },
   {
    "name": "Monday",
-   "temp": 73,
-   "short": "Sunny then Rain Showers Likely",
-   "detail": "Rain showers likely after 5pm. Sunny, with a high near 73. South southwest wind 7 to 24 mph, with gusts as high as 38 mph. Chance of precipitation is 70%."
+   "temp": 74,
+   "short": "Sunny then Chance Rain Showers",
+   "detail": "A chance of rain showers after 5pm. Sunny, with a high near 74. South wind 7 to 23 mph, with gusts as high as 37 mph. Chance of precipitation is 50%."
   },
   {
    "name": "Monday Night",
-   "temp": 35,
-   "short": "Showers And Thunderstorms",
-   "detail": "Rain showers likely before 8pm, then showers and thunderstorms. Mostly cloudy, with a low around 35. Chance of precipitation is 80%."
+   "temp": 37,
+   "short": "Rain Showers",
+   "detail": "Rain showers before 5am. Mostly cloudy, with a low around 37. Chance of precipitation is 80%."
   }
  ],
- "updated": "2026-12-19T15:47:06.867526+00:00"
+ "updated": "2026-12-19T18:55:11.960000+00:00"
 }

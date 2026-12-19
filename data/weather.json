@@ -1,7 +1,7 @@
 {
  "periods": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "temp": 74,
    "short": "Sunny",
    "detail": "Sunny. High near 74, with temperatures falling to around 69 in the afternoon. North northeast wind around 3 mph."
@@ -37,5 +37,5 @@
    "detail": "Rain showers before 5am. Mostly cloudy, with a low around 37. Chance of precipitation is 80%."
   }
  ],
- "updated": "2026-12-19T18:55:11.960000+00:00"
+ "updated": "2026-12-19T21:45:27.472065+00:00"
 }

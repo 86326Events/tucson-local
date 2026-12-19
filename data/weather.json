@@ -4,7 +4,7 @@
    "name": "Tonight",
    "temp": 40,
    "short": "Clear",
-   "detail": "Clear, with a low around 40. Southeast wind around 7 mph."
+   "detail": "Clear, with a low around 40. Southeast wind 3 to 7 mph."
   },
   {
    "name": "Saturday",
@@ -37,5 +37,5 @@
    "detail": "Showers and thunderstorms after 5pm. Sunny, with a high near 72. Chance of precipitation is 80%."
   }
  ],
- "updated": "2026-12-19T03:55:29.743328+00:00"
+ "updated": "2026-12-19T07:06:41.796979+00:00"
 }

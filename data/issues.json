@@ -1,5 +1,202 @@
 [
  {
+  "date": "2026-12-19",
+  "subject": "Tucson Local · Saturday, Dec 19",
+  "weather": "Today: Sunny. High near 74, with temperatures falling to around 69 in the afternoon. Southeast wind 2 to 6 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Lutnick misleads on chip export controls in Senate hearing",
+    "url": "https://www.tucsonsentinel.com/opinion/report/121826_lutnick_nvidia/lutnick-misleads-chip-export-controls-senate-hearing/",
+    "source": "Tucson Sentinel",
+    "summary": "Embattled Commerce Secretary Howard Lutnick repeatedly told senators that Nvidia had added Megaspeed to an internal no-sell list in 2025, saying that it was “effectively the same.”"
+   },
+   {
+    "title": "Wood you believe it?: Tucson's 100 Acre Wood set to reopen as BMX park after yearlong renovation",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/wood-you-believe-it-tucsons-100-acre-wood-set-to-reopen-as-bmx-park-after-yearlong-renovation",
+    "source": "KGUN 9",
+    "summary": "The 100 Acre Wood, located in midtown Tucson just south of the Robert's neighborhood, is scheduled to officially open Saturday following a yearlong closure for renovations."
+   },
+   {
+    "title": "Pedestrian deaths a public health concern",
+    "url": "https://www.kgun9.com/news/local-news/pedestrian-deaths-a-public-health-concern",
+    "source": "KGUN 9",
+    "summary": "The Pima County Health Department regards pedestrian deaths as a public health hazard and it’s teamed up with other agencies to suggest ways to make things safer."
+   },
+   {
+    "title": "Dressed down: Pima County closes four sports fields after contaminated top dressing discovered",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/dressed-down-pima-county-closes-four-sports-fields-after-contaminated-top-dressing-discovered",
+    "source": "KGUN 9",
+    "summary": "The county temporarily closed four fields at two Tucson-area parks after maintenance crews discovered glass, scrap metal, rocks and other debris in material applied to the playing surfaces."
+   },
+   {
+    "title": "Waste Management uses cameras to cite Tucson-area customers for overloaded bins & contaminated recycling",
+    "url": "https://www.tucsonsentinel.com/local/report/121726_wmi_trash_cams/waste-management-uses-cameras-cite-tucson-area-customers-overloaded-bins-contaminated-recycling/",
+    "source": "Tucson Sentinel",
+    "summary": "Waste Management trucks use video cameras to track trash pickups and issue minor fines for customers who put overloaded containers or contaminated recycling out on the curb."
+   },
+   {
+    "title": "Not so lil' grant: Tucson bookshop uses $10,000 city grant to offset ongoing road construction impacts",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/not-so-lil-grant-tucson-bookshop-uses-10-000-city-grant-to-offset-ongoing-road-construction-impacts",
+    "source": "KGUN 9",
+    "summary": "Jesse Adcock and his wife own The Littlest Bookshop near the intersection of Rosemont Boulevard and Fifth Street... Adcock said roughly two years have been affected by road construction."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "ICE Arrests Violent Agitator Who Kicked ICE Officer in the Head During Legal Arrest",
+    "url": "https://www.dhs.gov/news/2026/12/18/ice-arrests-violent-agitator-who-kicked-ice-officer-head-during-legal-arrest",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+    "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+    "source": "SEC"
+   },
+   {
+    "title": "Teaching Victory: The Full Report of America's Senior Service College Task Force",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "Alan Armstrong",
+    "date": "11/25/2026",
+    "owner": "Joint",
+    "ticker": "",
+    "asset": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+    "type": "Purchase",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/15/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "A. Mitchell McConnell, Jr.",
+    "date": "12/01/2026",
+    "owner": "Spouse",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Purchase",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/15/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/13/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "type": "Sale (Full)",
+    "amount": "$250,001 - $500,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "type": "Sale (Full)",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "type": "Purchase",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Yuletide at Old Tucson",
+    "date": "2026-12-15",
+    "time": "5:00 – 10:00 PM, select nights",
+    "location": "Old Tucson, west side",
+    "url": "https://oldtucson.com/yuletide/"
+   },
+   {
+    "title": "ZooLights: Holiday Magic",
+    "date": "2026-12-15",
+    "time": "6:00 – 8:30 PM nightly",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "Holiday Nights at Tohono Chul",
+    "date": "2026-12-18",
+    "time": "6:00 – 9:00 PM",
+    "location": "Tohono Chul, 7366 Paseo del Norte",
+    "url": "https://tohonochul.org/series/holiday-nights/"
+   },
+   {
+    "title": "The Nutcracker: Ballet Tucson with the Tucson Symphony",
+    "date": "2026-12-18",
+    "time": "Fri 7 PM; Sat & Sun 1 PM and 6 PM",
+    "location": "Linda Ronstadt Music Hall, downtown",
+    "url": "https://ballettucson.org/performances/the-nutcracker/"
+   },
+   {
+    "title": "Messiah: Tucson Symphony Orchestra",
+    "date": "2026-12-19",
+    "time": "2:00 PM",
+    "location": "Catalina Foothills High School",
+    "url": "https://www.tucsonsymphony.org/event/messiah-2026/2026-12-19/"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Saturday, December 19.\n\n**Weather.** Today: Sunny. High near 74, with temperatures falling to around 69 in the afternoon. Southeast wind 2 to 6 mph.\n\n## Around town\n- [Lutnick misleads on chip export controls in Senate hearing](https://www.tucsonsentinel.com/opinion/report/121826_lutnick_nvidia/lutnick-misleads-chip-export-controls-senate-hearing/) (Tucson Sentinel)\n- [Wood you believe it?: Tucson's 100 Acre Wood set to reopen as BMX park after yearlong renovation](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/wood-you-believe-it-tucsons-100-acre-wood-set-to-reopen-as-bmx-park-after-yearlong-renovation) (KGUN 9)\n- [Pedestrian deaths a public health concern](https://www.kgun9.com/news/local-news/pedestrian-deaths-a-public-health-concern) (KGUN 9)\n- [Dressed down: Pima County closes four sports fields after contaminated top dressing discovered](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/dressed-down-pima-county-closes-four-sports-fields-after-contaminated-top-dressing-discovered) (KGUN 9)\n- [Waste Management uses cameras to cite Tucson-area customers for overloaded bins & contaminated recycling](https://www.tucsonsentinel.com/local/report/121726_wmi_trash_cams/waste-management-uses-cameras-cite-tucson-area-customers-overloaded-bins-contaminated-recycling/) (Tucson Sentinel)\n- [Not so lil' grant: Tucson bookshop uses $10,000 city grant to offset ongoing road construction impacts](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/not-so-lil-grant-tucson-bookshop-uses-10-000-city-grant-to-offset-ongoing-road-construction-impacts) (KGUN 9)\n\n## From Washington and Phoenix\n- **Reuters:** [Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5)\n- **Homeland Security:** [ICE Arrests Violent Agitator Who Kicked ICE Officer in the Head During Legal Arrest](https://www.dhs.gov/news/2026/12/18/ice-arrests-violent-agitator-who-kicked-ice-officer-head-during-legal-arrest)\n- **Department of Justice:** [Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare](https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare)\n- **SEC:** [SEC Rescinds Regulation NMS Rules 611 and 610(e)](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)\n- **Department of War:** [Teaching Victory: The Full Report of America's Senior Service College Task Force](https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- Alan Armstrong: Purchase Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01 ($15,001 - $50,000)\n- A. Mitchell McConnell, Jr.: Purchase WFC ($15,001 - $50,000)\n- Rick Scott: Sale (Full) King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01 ($250,001 - $500,000)\n- Rick Scott: Sale (Full) Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15 ($100,001 - $250,000)\n- Rick Scott: Purchase Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01 ($100,001 - $250,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Yuletide at Old Tucson](https://oldtucson.com/yuletide/) · Old Tucson, west side\n- **2026-12-15** [ZooLights: Holiday Magic](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-18** [Holiday Nights at Tohono Chul](https://tohonochul.org/series/holiday-nights/) · Tohono Chul, 7366 Paseo del Norte\n- **2026-12-18** [The Nutcracker: Ballet Tucson with the Tucson Symphony](https://ballettucson.org/performances/the-nutcracker/) · Linda Ronstadt Music Hall, downtown\n- **2026-12-19** [Messiah: Tucson Symphony Orchestra](https://www.tucsonsymphony.org/event/messiah-2026/2026-12-19/) · Catalina Foothills High School\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-18",
   "subject": "Tucson Local · Friday, Dec 18",
   "weather": "Tonight: Clear, with a low around 37. Southeast wind around 5 mph.",

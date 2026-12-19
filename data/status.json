@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:49:49.231236+00:00",
+ "updated": "2026-12-19T01:16:36.428153+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -123,7 +123,7 @@
   },
   "Trades: Senate eFD": {
    "ok": true,
-   "count": 138,
+   "count": 165,
    "note": ""
   },
   "NWS forecast": {
@@ -142,9 +142,9 @@
    "note": ""
   },
   "OpenStreetMap places": {
-   "ok": false,
+   "ok": true,
    "count": 470,
-   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+   "note": ""
   }
  }
 }

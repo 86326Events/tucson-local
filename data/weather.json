@@ -1,41 +1,41 @@
 {
  "periods": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "temp": 76,
    "short": "Sunny",
-   "detail": "Sunny. High near 76, with temperatures falling to around 71 in the afternoon. South southeast wind around 5 mph."
+   "detail": "Sunny. High near 76, with temperatures falling to around 71 in the afternoon. Northwest wind around 2 mph."
   },
   {
    "name": "Tonight",
-   "temp": 45,
+   "temp": 44,
    "short": "Clear",
-   "detail": "Clear, with a low around 45. South southeast wind 2 to 6 mph."
+   "detail": "Clear, with a low around 44. South wind 2 to 6 mph."
   },
   {
    "name": "Monday",
    "temp": 74,
-   "short": "Sunny then Slight Chance Rain Showers",
-   "detail": "A slight chance of rain showers after 5pm. Sunny. High near 74, with temperatures falling to around 69 in the afternoon. South wind 6 to 23 mph, with gusts as high as 36 mph. Chance of precipitation is 20%."
+   "short": "Sunny",
+   "detail": "Sunny. High near 74, with temperatures falling to around 69 in the afternoon. South wind 6 to 22 mph, with gusts as high as 35 mph."
   },
   {
    "name": "Monday Night",
-   "temp": 36,
-   "short": "Rain Showers",
-   "detail": "Rain showers before 5am. Mostly cloudy, with a low around 36. West southwest wind 10 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 80%."
+   "temp": 38,
+   "short": "Showers And Thunderstorms",
+   "detail": "A slight chance of rain showers between 8pm and 11pm, then showers and thunderstorms between 11pm and 5am. Partly cloudy, with a low around 38. West southwest wind 10 to 17 mph, with gusts as high as 31 mph. Chance of precipitation is 80%."
   },
   {
    "name": "Tuesday",
    "temp": 54,
    "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 54. West wind 7 to 18 mph, with gusts as high as 28 mph."
+   "detail": "Mostly sunny, with a high near 54. West wind 9 to 17 mph, with gusts as high as 28 mph."
   },
   {
    "name": "Tuesday Night",
    "temp": 26,
-   "short": "Clear",
-   "detail": "Clear, with a low around 26."
+   "short": "Mostly Clear",
+   "detail": "Mostly clear, with a low around 26."
   }
  ],
- "updated": "2026-12-20T15:51:53.641619+00:00"
+ "updated": "2026-12-20T19:00:16.541100+00:00"
 }

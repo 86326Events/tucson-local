@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:50:08.957814+00:00",
+ "updated": "2026-12-20T13:05:21.752290+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -142,9 +142,9 @@
    "note": ""
   },
   "OpenStreetMap places": {
-   "ok": true,
+   "ok": false,
    "count": 470,
-   "note": ""
+   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
   }
  }
 }

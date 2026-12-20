@@ -1,5 +1,197 @@
 [
  {
+  "date": "2026-12-20",
+  "subject": "Tucson Local · Sunday, Dec 20",
+  "weather": "Tonight: Clear, with a low around 44. Southeast wind around 3 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Krivas puts on low-post show with 32 points, 16 rebounds to lead No. 11 Arizona over Arkansas 81-72",
+    "url": "https://www.kgun9.com/sports/local-sports/krivas-puts-on-low-post-show-with-32-points-16-rebounds-to-lead-no-11-arizona-over-arkansas-81-72",
+    "source": "KGUN 9",
+    "summary": "Motiejus Krivas scored 32 points and grabbed 16 rebounds in a low-post display of dominance, Derek Dixon added 19 points and No. 11 Arizona earned a hard-fought 81-72 win over Arkansas on Saturday."
+   },
+   {
+    "title": "Emails: Az Sen. Finchem used gov't resources to push conservative voter list maintenance tool",
+    "url": "https://www.tucsonsentinel.com/local/report/121926_finchem_voting/emails-az-sen-finchem-used-govt-resources-push-conservative-voter-list-maintenance-tool/",
+    "source": "Tucson Sentinel",
+    "summary": "Records show Arizona Sen. Mark Finchem used official resources to promote ELLY, a voter list maintenance tool backed by conservatives."
+   },
+   {
+    "title": "¿Hasta qué punto el consumo de agua de la IA es un problema?",
+    "url": "https://www.tucsonsentinel.com/nationworld/report/121926_ai_water_esp/hasta-que-punto-el-consumo-de-agua-de-la-ia-es-un-problema/",
+    "source": "Tucson Sentinel",
+    "summary": "Depende. Aunque el consumo de agua de los centros de procesamiento de datos es insignificante en comparación con el de otros sectores, supone un problema en las regiones con escasez hídrica. Las tecnologías de refrigeración que ahorran agua podrían ser de…"
+   },
+   {
+    "title": "How much of a problem is AI’s water use?",
+    "url": "https://www.tucsonsentinel.com/nationworld/report/121926_ai_water/how-much-problem-ais-water-use/",
+    "source": "Tucson Sentinel",
+    "summary": "It depends. Though water consumption by data centers pales in comparison to that of some other industries, it’s a problem in water-stressed regions. Water-saving cooling technologies could help."
+   },
+   {
+    "title": "Lutnick misleads on chip export controls in Senate hearing",
+    "url": "https://www.tucsonsentinel.com/opinion/report/121826_lutnick_nvidia/lutnick-misleads-chip-export-controls-senate-hearing/",
+    "source": "Tucson Sentinel",
+    "summary": "Embattled Commerce Secretary Howard Lutnick repeatedly told senators that Nvidia had added Megaspeed to an internal no-sell list in 2025, saying that it was “effectively the same.”"
+   },
+   {
+    "title": "Wood you believe it?: Tucson's 100 Acre Wood set to reopen as BMX park after yearlong renovation",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/wood-you-believe-it-tucsons-100-acre-wood-set-to-reopen-as-bmx-park-after-yearlong-renovation",
+    "source": "KGUN 9",
+    "summary": "The 100 Acre Wood, located in midtown Tucson just south of the Robert's neighborhood, is scheduled to officially open Saturday following a yearlong closure for renovations."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Jets aim to complete two-game sweep of skidding Stars",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcERUdlhfNkF6bFRCTWdURzd3VVFnMEJMZGtadzY5QUROMW5fUnVDRFQxeUE0SkRsckF1MEVxSmhvM3dBajAxTVpRWU9OR3g2SkRZVWtUb2ROTklqbkI4dFNnVFIzZVVwc28zdGU3d28zRkQ0Q3FvdUE0UnFoZThyZTRwbmVkc2xseFQyNXFubUFkYzJOR0pDT2M1eFJkZmVS?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+    "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+    "source": "SEC"
+   },
+   {
+    "title": "Teaching Victory: The Full Report of America's Senior Service College Task Force",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "Alan Armstrong",
+    "date": "11/25/2026",
+    "owner": "Joint",
+    "ticker": "",
+    "asset": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+    "type": "Purchase",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/15/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "A. Mitchell McConnell, Jr.",
+    "date": "12/01/2026",
+    "owner": "Spouse",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Purchase",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/15/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/13/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "type": "Sale (Full)",
+    "amount": "$250,001 - $500,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "type": "Sale (Full)",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "type": "Purchase",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Yuletide at Old Tucson",
+    "date": "2026-12-15",
+    "time": "5:00 – 10:00 PM, select nights",
+    "location": "Old Tucson, west side",
+    "url": "https://oldtucson.com/yuletide/"
+   },
+   {
+    "title": "ZooLights: Holiday Magic",
+    "date": "2026-12-15",
+    "time": "6:00 – 8:30 PM nightly",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "Holiday Nights at Tohono Chul",
+    "date": "2026-12-18",
+    "time": "6:00 – 9:00 PM",
+    "location": "Tohono Chul, 7366 Paseo del Norte",
+    "url": "https://tohonochul.org/series/holiday-nights/"
+   },
+   {
+    "title": "The Nutcracker: Ballet Tucson with the Tucson Symphony",
+    "date": "2026-12-18",
+    "time": "Fri 7 PM; Sat & Sun 1 PM and 6 PM",
+    "location": "Linda Ronstadt Music Hall, downtown",
+    "url": "https://ballettucson.org/performances/the-nutcracker/"
+   },
+   {
+    "title": "Messiah: Tucson Symphony Orchestra",
+    "date": "2026-12-19",
+    "time": "2:00 PM",
+    "location": "Catalina Foothills High School",
+    "url": "https://www.tucsonsymphony.org/event/messiah-2026/2026-12-19/"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Sunday, December 20.\n\n**Weather.** Tonight: Clear, with a low around 44. Southeast wind around 3 mph.\n\n## Around town\n- [Krivas puts on low-post show with 32 points, 16 rebounds to lead No. 11 Arizona over Arkansas 81-72](https://www.kgun9.com/sports/local-sports/krivas-puts-on-low-post-show-with-32-points-16-rebounds-to-lead-no-11-arizona-over-arkansas-81-72) (KGUN 9)\n- [Emails: Az Sen. Finchem used gov't resources to push conservative voter list maintenance tool](https://www.tucsonsentinel.com/local/report/121926_finchem_voting/emails-az-sen-finchem-used-govt-resources-push-conservative-voter-list-maintenance-tool/) (Tucson Sentinel)\n- [¿Hasta qué punto el consumo de agua de la IA es un problema?](https://www.tucsonsentinel.com/nationworld/report/121926_ai_water_esp/hasta-que-punto-el-consumo-de-agua-de-la-ia-es-un-problema/) (Tucson Sentinel)\n- [How much of a problem is AI’s water use?](https://www.tucsonsentinel.com/nationworld/report/121926_ai_water/how-much-problem-ais-water-use/) (Tucson Sentinel)\n- [Lutnick misleads on chip export controls in Senate hearing](https://www.tucsonsentinel.com/opinion/report/121826_lutnick_nvidia/lutnick-misleads-chip-export-controls-senate-hearing/) (Tucson Sentinel)\n- [Wood you believe it?: Tucson's 100 Acre Wood set to reopen as BMX park after yearlong renovation](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/wood-you-believe-it-tucsons-100-acre-wood-set-to-reopen-as-bmx-park-after-yearlong-renovation) (KGUN 9)\n\n## From Washington and Phoenix\n- **Reuters:** [Jets aim to complete two-game sweep of skidding Stars](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcERUdlhfNkF6bFRCTWdURzd3VVFnMEJMZGtadzY5QUROMW5fUnVDRFQxeUE0SkRsckF1MEVxSmhvM3dBajAxTVpRWU9OR3g2SkRZVWtUb2ROTklqbkI4dFNnVFIzZVVwc28zdGU3d28zRkQ0Q3FvdUE0UnFoZThyZTRwbmVkc2xseFQyNXFubUFkYzJOR0pDT2M1eFJkZmVS?oc=5)\n- **Department of Justice:** [Nigerian National Charged with Three Counts of Naturalization Fraud](https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud)\n- **SEC:** [SEC Rescinds Regulation NMS Rules 611 and 610(e)](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)\n- **Department of War:** [Teaching Victory: The Full Report of America's Senior Service College Task Force](https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- Alan Armstrong: Purchase Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01 ($15,001 - $50,000)\n- A. Mitchell McConnell, Jr.: Purchase WFC ($15,001 - $50,000)\n- Rick Scott: Sale (Full) King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01 ($250,001 - $500,000)\n- Rick Scott: Sale (Full) Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15 ($100,001 - $250,000)\n- Rick Scott: Purchase Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01 ($100,001 - $250,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Yuletide at Old Tucson](https://oldtucson.com/yuletide/) · Old Tucson, west side\n- **2026-12-15** [ZooLights: Holiday Magic](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-18** [Holiday Nights at Tohono Chul](https://tohonochul.org/series/holiday-nights/) · Tohono Chul, 7366 Paseo del Norte\n- **2026-12-18** [The Nutcracker: Ballet Tucson with the Tucson Symphony](https://ballettucson.org/performances/the-nutcracker/) · Linda Ronstadt Music Hall, downtown\n- **2026-12-19** [Messiah: Tucson Symphony Orchestra](https://www.tucsonsymphony.org/event/messiah-2026/2026-12-19/) · Catalina Foothills High School\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-19",
   "subject": "Tucson Local · Saturday, Dec 19",
   "weather": "Today: Sunny. High near 74, with temperatures falling to around 69 in the afternoon. Southeast wind 2 to 6 mph.",

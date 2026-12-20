@@ -4,31 +4,31 @@
    "name": "Tonight",
    "temp": 44,
    "short": "Clear",
-   "detail": "Clear, with a low around 44. South southeast wind around 3 mph."
+   "detail": "Clear, with a low around 44. Southeast wind around 3 mph."
   },
   {
    "name": "Sunday",
-   "temp": 77,
+   "temp": 76,
    "short": "Sunny",
-   "detail": "Sunny. High near 77, with temperatures falling to around 72 in the afternoon. Southeast wind around 5 mph."
+   "detail": "Sunny. High near 76, with temperatures falling to around 71 in the afternoon. South southeast wind around 5 mph."
   },
   {
    "name": "Sunday Night",
    "temp": 45,
    "short": "Clear",
-   "detail": "Clear, with a low around 45. Southeast wind 2 to 7 mph."
+   "detail": "Clear, with a low around 45. South southeast wind 2 to 6 mph."
   },
   {
    "name": "Monday",
    "temp": 74,
-   "short": "Sunny then Chance Rain Showers",
-   "detail": "A chance of rain showers after 5pm. Sunny, with a high near 74. South wind 7 to 23 mph, with gusts as high as 37 mph. Chance of precipitation is 50%."
+   "short": "Sunny then Slight Chance Rain Showers",
+   "detail": "A slight chance of rain showers after 5pm. Sunny, with a high near 74. South wind 6 to 23 mph, with gusts as high as 36 mph. Chance of precipitation is 20%."
   },
   {
    "name": "Monday Night",
-   "temp": 37,
+   "temp": 36,
    "short": "Rain Showers",
-   "detail": "Rain showers before 5am. Mostly cloudy, with a low around 37. West southwest wind 10 to 18 mph, with gusts as high as 33 mph. Chance of precipitation is 80%."
+   "detail": "Rain showers before 5am. Mostly cloudy, with a low around 36. West southwest wind 10 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 80%."
   },
   {
    "name": "Tuesday",
@@ -37,5 +37,5 @@
    "detail": "Mostly sunny, with a high near 54."
   }
  ],
- "updated": "2026-12-20T03:55:40.348067+00:00"
+ "updated": "2026-12-20T07:11:24.319603+00:00"
 }

@@ -96,18 +96,6 @@
   "description": "Handel's Messiah. Tickets about $47–$105."
  },
  {
-  "id": "santa-starrpass",
-  "title": "Breakfast with Santa at Starr Pass",
-  "date": "2026-12-19",
-  "end_date": null,
-  "time": "8:00 AM – 2:00 PM",
-  "location": "JW Marriott Starr Pass",
-  "url": "https://jwstarrpass.ipoolside.com/services/holidays_at_starr_pass/winterwonderlandstarrpass",
-  "source": "JW Marriott Starr Pass",
-  "category": "Family",
-  "description": "$55 adults, $25 ages 5–12. Other resorts host Santa breakfasts Dec. 19–20 too."
- },
- {
   "id": "seed-xmas",
   "title": "Christmas Day",
   "date": "2026-12-25",

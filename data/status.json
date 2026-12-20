@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:11:24.319603+00:00",
+ "updated": "2026-12-20T09:50:08.957814+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -12,9 +12,9 @@
    "note": ""
   },
   "News: Arizona Daily Star": {
-   "ok": true,
-   "count": 12,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://tucson.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
   },
   "News: City of Tucson": {
    "ok": false,
@@ -142,9 +142,9 @@
    "note": ""
   },
   "OpenStreetMap places": {
-   "ok": false,
+   "ok": true,
    "count": 470,
-   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+   "note": ""
   }
  }
 }

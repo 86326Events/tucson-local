@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 74,
-   "short": "Sunny",
-   "detail": "Sunny. High near 74, with temperatures falling to around 69 in the afternoon. Northwest wind around 3 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 44,
    "short": "Clear",
@@ -34,8 +28,14 @@
    "name": "Monday Night",
    "temp": 37,
    "short": "Rain Showers",
-   "detail": "Rain showers before 5am. Mostly cloudy, with a low around 37. Chance of precipitation is 80%."
+   "detail": "Rain showers before 5am. Mostly cloudy, with a low around 37. West southwest wind 10 to 18 mph, with gusts as high as 33 mph. Chance of precipitation is 80%."
+  },
+  {
+   "name": "Tuesday",
+   "temp": 54,
+   "short": "Mostly Sunny",
+   "detail": "Mostly sunny, with a high near 54."
   }
  ],
- "updated": "2026-12-20T01:14:55.813324+00:00"
+ "updated": "2026-12-20T03:55:40.348067+00:00"
 }

@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Tonight",
-   "temp": 44,
-   "short": "Clear",
-   "detail": "Clear, with a low around 44. Southeast wind around 3 mph."
-  },
-  {
-   "name": "Sunday",
+   "name": "Today",
    "temp": 76,
    "short": "Sunny",
    "detail": "Sunny. High near 76, with temperatures falling to around 71 in the afternoon. South southeast wind around 5 mph."
   },
   {
-   "name": "Sunday Night",
+   "name": "Tonight",
    "temp": 45,
    "short": "Clear",
    "detail": "Clear, with a low around 45. South southeast wind 2 to 6 mph."
@@ -22,7 +16,7 @@
    "name": "Monday",
    "temp": 74,
    "short": "Sunny then Slight Chance Rain Showers",
-   "detail": "A slight chance of rain showers after 5pm. Sunny, with a high near 74. South wind 6 to 23 mph, with gusts as high as 36 mph. Chance of precipitation is 20%."
+   "detail": "A slight chance of rain showers after 5pm. Sunny. High near 74, with temperatures falling to around 69 in the afternoon. South wind 6 to 23 mph, with gusts as high as 36 mph. Chance of precipitation is 20%."
   },
   {
    "name": "Monday Night",
@@ -34,8 +28,14 @@
    "name": "Tuesday",
    "temp": 54,
    "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 54."
+   "detail": "Mostly sunny, with a high near 54. West wind 7 to 18 mph, with gusts as high as 28 mph."
+  },
+  {
+   "name": "Tuesday Night",
+   "temp": 26,
+   "short": "Clear",
+   "detail": "Clear, with a low around 26."
   }
  ],
- "updated": "2026-12-20T13:05:21.752290+00:00"
+ "updated": "2026-12-20T13:52:50.785623+00:00"
 }

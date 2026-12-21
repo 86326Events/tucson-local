@@ -1,5 +1,182 @@
 [
  {
+  "date": "2026-12-21",
+  "subject": "Tucson Local · Monday, Dec 21",
+  "weather": "Overnight: Clear, with a low around 44. East southeast wind around 6 mph.",
+  "alerts": [
+   {
+    "title": "Freeze Warning issued December 21 at 3:25AM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
+    "url": "https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265",
+    "source": "National Weather Service",
+    "severity": "Severe"
+   }
+  ],
+  "news": [
+   {
+    "title": "Frankie Valli, frontman of the Four Seasons, dies at 92",
+    "url": "https://www.kgun9.com/obituaries/frankie-valli-frontman-of-the-four-seasons-dies-at-92",
+    "source": "KGUN 9",
+    "summary": "Frankie Valli, the high-pitched frontman of the Four Seasons who branded such rock ’n’ roll standards as “Sherry” and “Big Girls Don’t Cry” with his piercing falsetto, died Sunday at age 92."
+   },
+   {
+    "title": "Arizona Red Kettle Campaign less than halfway to $2.3M goal",
+    "url": "https://www.kgun9.com/news/local-news/arizona-red-kettle-campaign-less-than-halfway-to-2-3m-goal",
+    "source": "KGUN 9",
+    "summary": "The Salvation Army Southwest Division says its Arizona Red Kettle Campaign is at about $1 million of its $2.3 million goal, as need rises and the MASA Project of Arizona reports fewer meals served."
+   },
+   {
+    "title": "Sign up for 2027 ACA health insurance before Tuesday deadline",
+    "url": "https://www.tucsonsentinel.com/local/report/122026_aca_deadline/sign-up-2027-aca-health-insurance-before-tuesday-deadline/",
+    "source": "Tucson Sentinel",
+    "summary": "The extended deadline to apply for for a 2027 health insurance plan through the Affordable Care Act’s online marketplace is Tuesday."
+   },
+   {
+    "title": "'Is this even a real company?': The little-known shippers behind your late packages",
+    "url": "https://www.kgun9.com/news/is-this-even-a-real-company-the-little-known-shippers-behind-your-late-packages",
+    "source": "KGUN 9",
+    "summary": "Budget last-mile delivery carriers like SpeedX, GOFO and UniUni have grown rapidly, but that has led to consumer complaints like long wait times and missing packages."
+   },
+   {
+    "title": "A new rule bans sexual relations between US senators and staff",
+    "url": "https://www.kgun9.com/news/a-new-rule-bans-sexual-relations-between-us-senators-and-staff",
+    "source": "KGUN 9",
+    "summary": "The resolution is the latest effort by Congress to modernize its workplace policies in the aftermath of a series of misconduct scandals."
+   },
+   {
+    "title": "Americans have moved on from hating Walmart. Here’s why",
+    "url": "https://www.kgun9.com/news/americans-have-moved-on-from-hating-walmart-heres-why",
+    "source": "KGUN 9",
+    "summary": "Americans have moved on from hating Walmart. The company is no longer a vessel for public fears about the economy and corporate power."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Imperial Brands considers sweetened $38 billion takeover bid",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "Alan Armstrong",
+    "date": "11/25/2026",
+    "owner": "Joint",
+    "ticker": "",
+    "asset": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+    "type": "Purchase",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/15/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "A. Mitchell McConnell, Jr.",
+    "date": "12/01/2026",
+    "owner": "Spouse",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Purchase",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/15/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/13/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "type": "Sale (Full)",
+    "amount": "$250,001 - $500,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "type": "Sale (Full)",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Rick Scott",
+    "date": "11/10/2026",
+    "owner": "Self",
+    "ticker": "",
+    "asset": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "type": "Purchase",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/09/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Yuletide at Old Tucson",
+    "date": "2026-12-15",
+    "time": "5:00 – 10:00 PM, select nights",
+    "location": "Old Tucson, west side",
+    "url": "https://oldtucson.com/yuletide/"
+   },
+   {
+    "title": "ZooLights: Holiday Magic",
+    "date": "2026-12-15",
+    "time": "6:00 – 8:30 PM nightly",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "Christmas Day",
+    "date": "2026-12-25",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Monday, December 21.\n\n**Weather.** Overnight: Clear, with a low around 44. East southeast wind around 6 mph.\n\n**Alert:** [Freeze Warning issued December 21 at 3:25AM MST until December 25 at 9:00AM MST by NWS Tucson AZ](https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265)\n\n## Around town\n- [Frankie Valli, frontman of the Four Seasons, dies at 92](https://www.kgun9.com/obituaries/frankie-valli-frontman-of-the-four-seasons-dies-at-92) (KGUN 9)\n- [Arizona Red Kettle Campaign less than halfway to $2.3M goal](https://www.kgun9.com/news/local-news/arizona-red-kettle-campaign-less-than-halfway-to-2-3m-goal) (KGUN 9)\n- [Sign up for 2027 ACA health insurance before Tuesday deadline](https://www.tucsonsentinel.com/local/report/122026_aca_deadline/sign-up-2027-aca-health-insurance-before-tuesday-deadline/) (Tucson Sentinel)\n- ['Is this even a real company?': The little-known shippers behind your late packages](https://www.kgun9.com/news/is-this-even-a-real-company-the-little-known-shippers-behind-your-late-packages) (KGUN 9)\n- [A new rule bans sexual relations between US senators and staff](https://www.kgun9.com/news/a-new-rule-bans-sexual-relations-between-us-senators-and-staff) (KGUN 9)\n- [Americans have moved on from hating Walmart. Here’s why](https://www.kgun9.com/news/americans-have-moved-on-from-hating-walmart-heres-why) (KGUN 9)\n\n## From Washington and Phoenix\n- **Reuters:** [Imperial Brands considers sweetened $38 billion takeover bid](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- Alan Armstrong: Purchase Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01 ($15,001 - $50,000)\n- A. Mitchell McConnell, Jr.: Purchase WFC ($15,001 - $50,000)\n- Rick Scott: Sale (Full) King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01 ($250,001 - $500,000)\n- Rick Scott: Sale (Full) Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15 ($100,001 - $250,000)\n- Rick Scott: Purchase Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01 ($100,001 - $250,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Yuletide at Old Tucson](https://oldtucson.com/yuletide/) · Old Tucson, west side\n- **2026-12-15** [ZooLights: Holiday Magic](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-25** [Christmas Day](https://www.tucsonaz.gov/)\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-20",
   "subject": "Tucson Local · Sunday, Dec 20",
   "weather": "Tonight: Clear, with a low around 44. Southeast wind around 3 mph.",

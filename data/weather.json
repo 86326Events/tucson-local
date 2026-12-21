@@ -4,7 +4,7 @@
    "name": "Today",
    "temp": 74,
    "short": "Sunny then Patchy Blowing Dust",
-   "detail": "Patchy blowing dust between 4pm and 5pm. Sunny. High near 74, with temperatures falling to around 69 in the afternoon. South wind 6 to 22 mph, with gusts as high as 35 mph."
+   "detail": "Patchy blowing dust between 4pm and 5pm. Sunny. High near 74, with temperatures falling to around 69 in the afternoon. South wind 8 to 22 mph, with gusts as high as 35 mph."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Clear, with a low around 24."
   }
  ],
- "updated": "2026-12-21T14:00:40.570643+00:00"
+ "updated": "2026-12-21T16:00:08.820581+00:00"
 }

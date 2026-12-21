@@ -60,42 +60,6 @@
   "description": "Free."
  },
  {
-  "id": "tohono-chul",
-  "title": "Holiday Nights at Tohono Chul",
-  "date": "2026-12-18",
-  "end_date": "2026-12-20",
-  "time": "6:00 – 9:00 PM",
-  "location": "Tohono Chul, 7366 Paseo del Norte",
-  "url": "https://tohonochul.org/series/holiday-nights/",
-  "source": "Tohono Chul",
-  "category": "Holiday lights",
-  "description": "$25; $10 ages 2–17."
- },
- {
-  "id": "nutcracker-2026",
-  "title": "The Nutcracker: Ballet Tucson with the Tucson Symphony",
-  "date": "2026-12-18",
-  "end_date": "2026-12-20",
-  "time": "Fri 7 PM; Sat & Sun 1 PM and 6 PM",
-  "location": "Linda Ronstadt Music Hall, downtown",
-  "url": "https://ballettucson.org/performances/the-nutcracker/",
-  "source": "Ballet Tucson",
-  "category": "Music & theater",
-  "description": "The holiday classic with live orchestra. Ticketed."
- },
- {
-  "id": "messiah-2026",
-  "title": "Messiah: Tucson Symphony Orchestra",
-  "date": "2026-12-19",
-  "end_date": "2026-12-20",
-  "time": "2:00 PM",
-  "location": "Catalina Foothills High School",
-  "url": "https://www.tucsonsymphony.org/event/messiah-2026/2026-12-19/",
-  "source": "Tucson Symphony",
-  "category": "Music & theater",
-  "description": "Handel's Messiah. Tickets about $47–$105."
- },
- {
   "id": "seed-xmas",
   "title": "Christmas Day",
   "date": "2026-12-25",

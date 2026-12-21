@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Overnight",
-   "temp": 44,
-   "short": "Clear",
-   "detail": "Clear, with a low around 44. East southeast wind around 6 mph."
-  },
-  {
-   "name": "Monday",
+   "name": "Today",
    "temp": 74,
    "short": "Sunny then Patchy Blowing Dust",
    "detail": "Patchy blowing dust between 4pm and 5pm. Sunny. High near 74, with temperatures falling to around 69 in the afternoon. South wind 6 to 22 mph, with gusts as high as 35 mph."
   },
   {
-   "name": "Monday Night",
+   "name": "Tonight",
    "temp": 36,
    "short": "Showers And Thunderstorms Likely",
    "detail": "A slight chance of rain showers between 9pm and 11pm, then showers and thunderstorms likely. Mostly cloudy, with a low around 36. West southwest wind 10 to 16 mph, with gusts as high as 31 mph. Chance of precipitation is 70%."
@@ -34,8 +28,14 @@
    "name": "Wednesday",
    "temp": 48,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 48."
+   "detail": "Sunny, with a high near 48. Northwest wind 2 to 9 mph."
+  },
+  {
+   "name": "Wednesday Night",
+   "temp": 24,
+   "short": "Clear",
+   "detail": "Clear, with a low around 24."
   }
  ],
- "updated": "2026-12-21T13:21:44.195057+00:00"
+ "updated": "2026-12-21T14:00:40.570643+00:00"
 }

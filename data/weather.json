@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Tonight",
-   "temp": 41,
-   "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms. Mostly cloudy, with a low around 41. West wind 9 to 15 mph. Chance of precipitation is 80%."
-  },
-  {
-   "name": "Tuesday",
+   "name": "Today",
    "temp": 53,
    "short": "Slight Chance Rain Showers then Mostly Sunny",
    "detail": "A slight chance of rain showers before 9am. Mostly sunny, with a high near 53. West wind 10 to 21 mph, with gusts as high as 31 mph. Chance of precipitation is 20%."
   },
   {
-   "name": "Tuesday Night",
+   "name": "Tonight",
    "temp": 26,
    "short": "Clear",
    "detail": "Clear, with a low around 26. West wind 5 to 15 mph, with gusts as high as 26 mph."
@@ -34,8 +28,14 @@
    "name": "Thursday",
    "temp": 56,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 56."
+   "detail": "Sunny, with a high near 56. East northeast wind around 3 mph."
+  },
+  {
+   "name": "Thursday Night",
+   "temp": 28,
+   "short": "Mostly Clear",
+   "detail": "Mostly clear, with a low around 28."
   }
  ],
- "updated": "2026-12-22T10:02:00.887862+00:00"
+ "updated": "2026-12-22T13:18:35.697617+00:00"
 }

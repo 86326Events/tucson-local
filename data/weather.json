@@ -1,34 +1,34 @@
 {
  "periods": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "temp": 53,
-   "short": "Slight Chance Rain Showers then Sunny",
-   "detail": "A slight chance of rain showers before 9am. Sunny, with a high near 53. West wind 10 to 21 mph, with gusts as high as 31 mph. Chance of precipitation is 20%."
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 53. West northwest wind 18 to 23 mph, with gusts as high as 33 mph."
   },
   {
    "name": "Tonight",
-   "temp": 26,
+   "temp": 25,
    "short": "Clear",
-   "detail": "Clear, with a low around 26. West wind 5 to 15 mph, with gusts as high as 26 mph."
+   "detail": "Clear, with a low around 25. West northwest wind 5 to 17 mph, with gusts as high as 30 mph."
   },
   {
    "name": "Wednesday",
    "temp": 48,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 48. Northwest wind 3 to 9 mph."
+   "detail": "Sunny, with a high near 48. West northwest wind 3 to 9 mph."
   },
   {
    "name": "Wednesday Night",
-   "temp": 23,
+   "temp": 24,
    "short": "Clear",
-   "detail": "Clear, with a low around 23. Northeast wind 3 to 7 mph."
+   "detail": "Clear, with a low around 24. Northeast wind 3 to 8 mph."
   },
   {
    "name": "Thursday",
    "temp": 56,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 56. East northeast wind around 3 mph."
+   "detail": "Sunny, with a high near 56. Northeast wind around 3 mph."
   },
   {
    "name": "Thursday Night",
@@ -37,5 +37,5 @@
    "detail": "Mostly clear, with a low around 28."
   }
  ],
- "updated": "2026-12-22T16:00:52.476515+00:00"
+ "updated": "2026-12-22T19:10:27.210057+00:00"
 }

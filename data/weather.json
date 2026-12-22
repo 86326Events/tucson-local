@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 74,
-   "short": "Patchy Blowing Dust",
-   "detail": "Patchy blowing dust between 4pm and 5pm. Sunny. High near 74, with temperatures falling to around 69 in the afternoon. Southwest wind 14 to 23 mph, with gusts as high as 35 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 36,
    "short": "Showers And Thunderstorms Likely",
@@ -34,8 +28,14 @@
    "name": "Wednesday Night",
    "temp": 24,
    "short": "Clear",
-   "detail": "Clear, with a low around 24."
+   "detail": "Clear, with a low around 24. Northeast wind 3 to 8 mph."
+  },
+  {
+   "name": "Thursday",
+   "temp": 55,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 55."
   }
  ],
- "updated": "2026-12-21T21:53:59.754758+00:00"
+ "updated": "2026-12-22T01:23:02.149688+00:00"
 }

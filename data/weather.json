@@ -4,7 +4,7 @@
    "name": "Today",
    "temp": 53,
    "short": "Slight Chance Rain Showers then Sunny",
-   "detail": "A slight chance of rain showers between 8am and 9am. Sunny, with a high near 53. West wind 10 to 21 mph, with gusts as high as 31 mph. Chance of precipitation is 20%."
+   "detail": "A slight chance of rain showers before 9am. Sunny, with a high near 53. West wind 10 to 21 mph, with gusts as high as 31 mph. Chance of precipitation is 20%."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Mostly clear, with a low around 28."
   }
  ],
- "updated": "2026-12-22T14:00:18.670871+00:00"
+ "updated": "2026-12-22T16:00:52.476515+00:00"
 }

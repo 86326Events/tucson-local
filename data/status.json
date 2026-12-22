@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:28:00.616657+00:00",
+ "updated": "2026-12-22T10:02:00.887862+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -7,14 +7,14 @@
    "note": ""
   },
   "News: Tucson Sentinel": {
-   "ok": true,
-   "count": 12,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.tucsonsentinel.com/site/rss/"
   },
   "News: Arizona Daily Star": {
-   "ok": true,
-   "count": 12,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://tucson.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
   },
   "News: City of Tucson": {
    "ok": false,

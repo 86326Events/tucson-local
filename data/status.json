@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:03:17.159771+00:00",
+ "updated": "2026-12-22T07:28:00.616657+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -144,7 +144,7 @@
   "OpenStreetMap places": {
    "ok": false,
    "count": 470,
-   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+   "note": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to estab"
   }
  }
 }

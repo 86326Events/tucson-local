@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:00:26.609042+00:00",
+ "updated": "2026-12-23T19:09:26.805243+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -122,13 +122,8 @@
    "note": "403 Client Error: Forbidden for url: https://www.usda.gov/rss/latest-releases.xml"
   },
   "Trades: Senate eFD": {
-   "ok": false,
-   "count": 0,
-   "note": "403 Client Error: Forbidden for url: https://efdsearch.senate.gov/search/home/"
-  },
-  "Trades: Bargo (fallback)": {
    "ok": true,
-   "count": 40,
+   "count": 195,
    "note": ""
   },
   "NWS forecast": {

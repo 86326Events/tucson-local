@@ -1,34 +1,34 @@
 {
  "periods": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "temp": 47,
    "short": "Sunny",
    "detail": "Sunny, with a high near 47. Northwest wind 3 to 12 mph."
   },
   {
    "name": "Tonight",
-   "temp": 22,
+   "temp": 23,
    "short": "Clear",
-   "detail": "Clear, with a low around 22. Southwest wind 3 to 8 mph."
+   "detail": "Clear, with a low around 23. South southwest wind 3 to 9 mph."
   },
   {
    "name": "Thursday",
-   "temp": 56,
+   "temp": 57,
    "short": "Sunny",
-   "detail": "Sunny. High near 56, with temperatures falling to around 52 in the afternoon. East wind around 3 mph."
+   "detail": "Sunny. High near 57, with temperatures falling to around 52 in the afternoon. East northeast wind around 3 mph."
   },
   {
    "name": "Thursday Night",
    "temp": 28,
    "short": "Partly Cloudy",
-   "detail": "Partly cloudy, with a low around 28. East northeast wind around 3 mph."
+   "detail": "Partly cloudy, with a low around 28. East wind around 3 mph."
   },
   {
    "name": "Christmas Day",
-   "temp": 67,
+   "temp": 68,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 67. South southeast wind around 5 mph."
+   "detail": "Sunny, with a high near 68. South wind around 5 mph."
   },
   {
    "name": "Friday Night",
@@ -37,5 +37,5 @@
    "detail": "Clear, with a low around 32."
   }
  ],
- "updated": "2026-12-23T16:00:26.609042+00:00"
+ "updated": "2026-12-23T19:09:26.805243+00:00"
 }

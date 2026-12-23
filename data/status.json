@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:59:18.346690+00:00",
+ "updated": "2026-12-23T16:00:26.609042+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -12,9 +12,9 @@
    "note": ""
   },
   "News: Arizona Daily Star": {
-   "ok": false,
-   "count": 0,
-   "note": "429 Client Error: Too Many Requests for url: https://tucson.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+   "ok": true,
+   "count": 12,
+   "note": ""
   },
   "News: City of Tucson": {
    "ok": false,
@@ -122,8 +122,13 @@
    "note": "403 Client Error: Forbidden for url: https://www.usda.gov/rss/latest-releases.xml"
   },
   "Trades: Senate eFD": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://efdsearch.senate.gov/search/home/"
+  },
+  "Trades: Bargo (fallback)": {
    "ok": true,
-   "count": 195,
+   "count": 40,
    "note": ""
   },
   "NWS forecast": {

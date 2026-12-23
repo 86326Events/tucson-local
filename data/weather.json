@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 53,
-   "short": "Sunny",
-   "detail": "Sunny, with a high near 53. West northwest wind 18 to 23 mph, with gusts as high as 33 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 25,
    "short": "Clear",
@@ -34,8 +28,14 @@
    "name": "Thursday Night",
    "temp": 28,
    "short": "Mostly Clear",
-   "detail": "Mostly clear, with a low around 28."
+   "detail": "Mostly clear, with a low around 28. East northeast wind around 3 mph."
+  },
+  {
+   "name": "Christmas Day",
+   "temp": 67,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 67."
   }
  ],
- "updated": "2026-12-23T01:24:36.443112+00:00"
+ "updated": "2026-12-23T04:05:22.975087+00:00"
 }

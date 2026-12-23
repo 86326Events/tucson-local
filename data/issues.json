@@ -1,5 +1,202 @@
 [
  {
+  "date": "2026-12-23",
+  "subject": "Tucson Local · Wednesday, Dec 23",
+  "weather": "Today: Sunny, with a high near 47. Northwest wind 3 to 12 mph.",
+  "alerts": [
+   {
+    "title": "Freeze Warning issued December 23 at 2:41AM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
+    "url": "https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265",
+    "source": "National Weather Service",
+    "severity": "Severe"
+   }
+  ],
+  "news": [
+   {
+    "title": "FAA sets Xmas Eve deadline for comments on Tucson drone delivery plan",
+    "url": "https://www.tucsonsentinel.com/local/report/120726_zipline_drones/faa-sets-xmas-eve-deadline-comments-tucson-drone-delivery-plan/",
+    "source": "Tucson Sentinel",
+    "summary": "People living in the Tucson and Phoenix areas now have until Christmas Eve to respond to a company's plans to implement drone package deliveries in Arizona."
+   },
+   {
+    "title": "Arizona basketball's RJ Godfrey moves closer to court debut as Protect College Sports Act nears approval",
+    "url": "https://www.kgun9.com/news/local-news/arizona-basketballs-rj-godfrey-moves-closer-to-court-debut-as-protect-college-sports-act-nears-approval",
+    "source": "KGUN 9",
+    "summary": "The NCAA has told universities that the Protect College Sports Act will clear disputed athletes, including Arizona's RJ Godfrey, to play a fifth season."
+   },
+   {
+    "title": "Frozen Christmas week for Tucson: Freeze warnings nightly Tues-Thurs",
+    "url": "https://www.tucsonsentinel.com/local/report/122226_freeze_warning/frozen-christmas-week-tucson-freeze-warnings-nightly-tues-thurs/",
+    "source": "Tucson Sentinel",
+    "summary": "Overnight temperatures this week could drop as low as 10 degrees in the valleys south and east of Tucson, and as low as 20 in the metro area, National Weather Service forecasters said."
+   },
+   {
+    "title": "Free meals available on Christmas Eve & Day; Where to find food help in Tucson",
+    "url": "https://www.tucsonsentinel.com/local/report/122126_food_calendar/free-meals-available-christmas-eve-day-where-find-food-help-tucson/",
+    "source": "Tucson Sentinel",
+    "summary": "Free meals for Tucsonans on Christmas Eve and Christmas Day, while the Community Food Bank will shut down for the holidays starting Dec. 25."
+   },
+   {
+    "title": "Tucson man continues 33-year Christmas tradition of helping those in need",
+    "url": "https://www.kgun9.com/community-news/tucson-man-continues-33-year-christmas-tradition-of-helping-those-in-need",
+    "source": "KGUN 9",
+    "summary": "For 33 years, one Tucson man has made it his mission to ensure people in need have food on the table and a way to stay warm during the Christmas holiday."
+   },
+   {
+    "title": "Christmas playlist: The all-time best holiday songs",
+    "url": "https://www.tucsonsentinel.com/arts/report/122226_christmas_songs/christmas-playlist-all-time-best-holiday-songs/",
+    "source": "Tucson Sentinel",
+    "summary": "It might be just cold enough in Tucson to gather around the hearth, but here are some holiday songs to warm your heart whether you have a fireplace or not — and some to make you bang your head and play air guitar. With hours of music spread over dozens of…"
+   }
+  ],
+  "federal": [
+   {
+    "title": "Gold holds steady ahead of key US inflation data",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Violent and Domestic Assailants, and Other Public Safety Threats",
+    "url": "https://www.dhs.gov/news/2026/12/22/worst-worst-ice-arrests-pedophiles-violent-and-domestic-assailants-and-other-public",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
+    "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+    "source": "SEC"
+   },
+   {
+    "title": "Department of War Completes Exercise to Bolster U.S. Government Preparedness to Attribute Nuclear Attacks",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4684423/department-of-war-completes-exercise-to-bolster-us-government-preparedness-to-a/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "ETN",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "DVN",
+    "asset": "Devon Energy Corporation Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/19/2026",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/10/2026",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "type": "Sale (Partial)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Yuletide at Old Tucson",
+    "date": "2026-12-15",
+    "time": "5:00 – 10:00 PM, select nights",
+    "location": "Old Tucson, west side",
+    "url": "https://oldtucson.com/yuletide/"
+   },
+   {
+    "title": "ZooLights: Holiday Magic",
+    "date": "2026-12-15",
+    "time": "6:00 – 8:30 PM nightly",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "Christmas Day",
+    "date": "2026-12-25",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Wednesday, December 23.\n\n**Weather.** Today: Sunny, with a high near 47. Northwest wind 3 to 12 mph.\n\n**Alert:** [Freeze Warning issued December 23 at 2:41AM MST until December 25 at 9:00AM MST by NWS Tucson AZ](https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265)\n\n## Around town\n- [FAA sets Xmas Eve deadline for comments on Tucson drone delivery plan](https://www.tucsonsentinel.com/local/report/120726_zipline_drones/faa-sets-xmas-eve-deadline-comments-tucson-drone-delivery-plan/) (Tucson Sentinel)\n- [Arizona basketball's RJ Godfrey moves closer to court debut as Protect College Sports Act nears approval](https://www.kgun9.com/news/local-news/arizona-basketballs-rj-godfrey-moves-closer-to-court-debut-as-protect-college-sports-act-nears-approval) (KGUN 9)\n- [Frozen Christmas week for Tucson: Freeze warnings nightly Tues-Thurs](https://www.tucsonsentinel.com/local/report/122226_freeze_warning/frozen-christmas-week-tucson-freeze-warnings-nightly-tues-thurs/) (Tucson Sentinel)\n- [Free meals available on Christmas Eve & Day; Where to find food help in Tucson](https://www.tucsonsentinel.com/local/report/122126_food_calendar/free-meals-available-christmas-eve-day-where-find-food-help-tucson/) (Tucson Sentinel)\n- [Tucson man continues 33-year Christmas tradition of helping those in need](https://www.kgun9.com/community-news/tucson-man-continues-33-year-christmas-tradition-of-helping-those-in-need) (KGUN 9)\n- [Christmas playlist: The all-time best holiday songs](https://www.tucsonsentinel.com/arts/report/122226_christmas_songs/christmas-playlist-all-time-best-holiday-songs/) (Tucson Sentinel)\n\n## From Washington and Phoenix\n- **Reuters:** [Gold holds steady ahead of key US inflation data](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5)\n- **Homeland Security:** [WORST OF THE WORST: ICE Arrests Pedophiles, Violent and Domestic Assailants, and Other Public Safety Threats](https://www.dhs.gov/news/2026/12/22/worst-worst-ice-arrests-pedophiles-violent-and-domestic-assailants-and-other-public)\n- **Department of Justice:** [Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program](https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program)\n- **SEC:** [SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million)\n- **Department of War:** [Department of War Completes Exercise to Bolster U.S. Government Preparedness to Attribute Nuclear Attacks](https://www.war.gov/News/Releases/Release/Article/4684423/department-of-war-completes-exercise-to-bolster-us-government-preparedness-to-a/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- John Boozman: Sale (Full) WFC ($1,001 - $15,000)\n- John Boozman: Sale (Full) ETN ($1,001 - $15,000)\n- John Boozman: Sale (Full) DVN ($1,001 - $15,000)\n- John Boozman: Sale (Full) MSI ($1,001 - $15,000)\n- John Boozman: Sale (Partial) VEA ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Yuletide at Old Tucson](https://oldtucson.com/yuletide/) · Old Tucson, west side\n- **2026-12-15** [ZooLights: Holiday Magic](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-25** [Christmas Day](https://www.tucsonaz.gov/)\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-22",
   "subject": "Tucson Local · Tuesday, Dec 22",
   "weather": "Today: A slight chance of rain showers before 9am. Mostly sunny, with a high near 53. West wind 10 to 21 mph, with gusts as high as 31 mph. Chance of precipitation is 20%.",

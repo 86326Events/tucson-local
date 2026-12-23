@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:52:06.078623+00:00",
+ "updated": "2026-12-23T01:24:36.443112+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -122,8 +122,13 @@
    "note": "403 Client Error: Forbidden for url: https://www.usda.gov/rss/latest-releases.xml"
   },
   "Trades: Senate eFD": {
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://efdsearch.senate.gov/search/home/"
+  },
+  "Trades: Bargo (fallback)": {
    "ok": true,
-   "count": 195,
+   "count": 28,
    "note": ""
   },
   "NWS forecast": {
@@ -144,7 +149,7 @@
   "OpenStreetMap places": {
    "ok": false,
    "count": 470,
-   "note": "429 Client Error: Too Many Requests for url: https://overpass-api.de/api/interpreter"
+   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
   }
  }
 }

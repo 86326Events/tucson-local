@@ -4,7 +4,7 @@
    "name": "This Afternoon",
    "temp": 47,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 47. Northwest wind 3 to 12 mph."
+   "detail": "Sunny, with a high near 47. Northwest wind 8 to 12 mph."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Clear, with a low around 32."
   }
  ],
- "updated": "2026-12-23T19:09:26.805243+00:00"
+ "updated": "2026-12-23T21:53:13.885451+00:00"
 }

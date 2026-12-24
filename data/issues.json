@@ -1,5 +1,190 @@
 [
  {
+  "date": "2026-12-24",
+  "subject": "Tucson Local · Thursday, Dec 24",
+  "weather": "Today: Sunny. High near 57, with temperatures falling to around 52 in the afternoon. East northeast wind around 3 mph.",
+  "alerts": [
+   {
+    "title": "Freeze Warning issued December 24 at 2:04AM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
+    "url": "https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265",
+    "source": "National Weather Service",
+    "severity": "Severe"
+   }
+  ],
+  "news": [
+   {
+    "title": "A Christmas Eve tradition: Track Santa's progress around the globe with NORAD",
+    "url": "https://www.kgun9.com/life/holidays-and-celebrations/a-christmas-eve-tradition-track-santas-progress-around-the-globe-with-norad",
+    "source": "KGUN 9",
+    "summary": "Every year, NORAD provides a tongue-in-cheek live stream that shows exactly where it has detected Santa as he crisscrosses the globe on Christmas Eve."
+   },
+   {
+    "title": "Marana organizations help families put food on the table this Christmas",
+    "url": "https://www.kgun9.com/news/local-news/marana-organizations-help-families-put-food-on-the-table-this-christmas",
+    "source": "KGUN 9",
+    "summary": "As Christmas approaches, many families are feeling the financial strain of the holiday season and one group is trying to help."
+   },
+   {
+    "title": "Number of homeless Tucsonans expected to increase in 2027",
+    "url": "https://www.tucsonsentinel.com/local/report/122326_pit_count_homeless/number-homeless-tucsonans-expected-increase-2027/",
+    "source": "Tucson Sentinel",
+    "summary": "A coalition of government agencies, nonprofits and faith-based groups is preparing for its annual count of the local homeless population, using new data gathering methods."
+   },
+   {
+    "title": "'Twas the night before Christmas' helped make the modern Santa – and led to a literary whodunit",
+    "url": "https://www.tucsonsentinel.com/arts/report/121721_christmas_poem_mystery/twas-night-before-christmas-helped-make-modern-santa-led-literary-whodunit/",
+    "source": "Tucson Sentinel",
+    "summary": "The poem “A Visit from St. Nicholas,” better known as “‘Twas the Night before Christmas,” has inspired the modern image of Santa Claus as a jolly old man sporting red and a round belly - but the poem has been steeped in controversy, leading to a literary…"
+   },
+   {
+    "title": "Get out for some holiday joy this week",
+    "url": "https://www.tucsonsentinel.com/arts/report/122326_to_do/get-out-some-holiday-joy-this-week/",
+    "source": "Tucson Sentinel",
+    "summary": "There's still plenty of holiday cheer to experience in Tucson this week as Christmas arrives."
+   },
+   {
+    "title": "No snow, no problem: Families head to Mount Lemmon Ski Valley for holiday fun",
+    "url": "https://www.kgun9.com/news/local-news/no-snow-no-problem-families-head-to-mount-lemmon-ski-valley-for-holiday-fun",
+    "source": "KGUN 9",
+    "summary": "The temperatures are dropping, the holiday break is underway, and families are heading up Mount Lemmon to enjoy some winter fun."
+   }
+  ],
+  "federal": [
+   {
+    "title": "US, China agree to extend trade truce for six months despite chip tensions",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "ICE Lodges Detainer for Illegal Immigrant Admitted Under Biden Arrested for Nearly Decapitating a 17-Year-Old Girl in Michigan",
+    "url": "https://www.dhs.gov/news/2026/12/23/ice-lodges-detainer-illegal-immigrant-admitted-under-biden-arrested-nearly",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
+    "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "Department of War Awards $115.2M Grant to State of Hawaii Department of Education for Major General William R. Shafter Elementary",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4685743/department-of-war-awards-1152m-grant-to-state-of-hawaii-department-of-education/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "ETN",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "DVN",
+    "asset": "Devon Energy Corporation Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/19/2026",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/10/2026",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "type": "Sale (Partial)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "Christmas Day",
+    "date": "2026-12-25",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 1:00 AM",
+    "location": "Jácome Plaza, 101 N Stone Ave",
+    "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Thursday, December 24.\n\n**Weather.** Today: Sunny. High near 57, with temperatures falling to around 52 in the afternoon. East northeast wind around 3 mph.\n\n**Alert:** [Freeze Warning issued December 24 at 2:04AM MST until December 25 at 9:00AM MST by NWS Tucson AZ](https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265)\n\n## Around town\n- [A Christmas Eve tradition: Track Santa's progress around the globe with NORAD](https://www.kgun9.com/life/holidays-and-celebrations/a-christmas-eve-tradition-track-santas-progress-around-the-globe-with-norad) (KGUN 9)\n- [Marana organizations help families put food on the table this Christmas](https://www.kgun9.com/news/local-news/marana-organizations-help-families-put-food-on-the-table-this-christmas) (KGUN 9)\n- [Number of homeless Tucsonans expected to increase in 2027](https://www.tucsonsentinel.com/local/report/122326_pit_count_homeless/number-homeless-tucsonans-expected-increase-2027/) (Tucson Sentinel)\n- ['Twas the night before Christmas' helped make the modern Santa – and led to a literary whodunit](https://www.tucsonsentinel.com/arts/report/121721_christmas_poem_mystery/twas-night-before-christmas-helped-make-modern-santa-led-literary-whodunit/) (Tucson Sentinel)\n- [Get out for some holiday joy this week](https://www.tucsonsentinel.com/arts/report/122326_to_do/get-out-some-holiday-joy-this-week/) (Tucson Sentinel)\n- [No snow, no problem: Families head to Mount Lemmon Ski Valley for holiday fun](https://www.kgun9.com/news/local-news/no-snow-no-problem-families-head-to-mount-lemmon-ski-valley-for-holiday-fun) (KGUN 9)\n\n## From Washington and Phoenix\n- **Reuters:** [US, China agree to extend trade truce for six months despite chip tensions](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5)\n- **Homeland Security:** [ICE Lodges Detainer for Illegal Immigrant Admitted Under Biden Arrested for Nearly Decapitating a 17-Year-Old Girl in Michigan](https://www.dhs.gov/news/2026/12/23/ice-lodges-detainer-illegal-immigrant-admitted-under-biden-arrested-nearly)\n- **Department of Justice:** [Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law](https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law)\n- **Department of War:** [Department of War Awards $115.2M Grant to State of Hawaii Department of Education for Major General William R. Shafter Elementary](https://www.war.gov/News/Releases/Release/Article/4685743/department-of-war-awards-1152m-grant-to-state-of-hawaii-department-of-education/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- John Boozman: Sale (Full) WFC ($1,001 - $15,000)\n- John Boozman: Sale (Full) ETN ($1,001 - $15,000)\n- John Boozman: Sale (Full) DVN ($1,001 - $15,000)\n- John Boozman: Sale (Full) MSI ($1,001 - $15,000)\n- John Boozman: Sale (Partial) VEA ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-25** [Christmas Day](https://www.tucsonaz.gov/)\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-31** [New Year's Eve Downtown Bowl Bash & Taco Drop](https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash) · Jácome Plaza, 101 N Stone Ave\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-23",
   "subject": "Tucson Local · Wednesday, Dec 23",
   "weather": "Today: Sunny, with a high near 47. Northwest wind 3 to 12 mph.",

@@ -24,30 +24,6 @@
   "description": "77th year. Bring food or cash donations for the Community Food Bank of Southern Arizona."
  },
  {
-  "id": "yuletide-oldtucson",
-  "title": "Yuletide at Old Tucson",
-  "date": "2026-12-15",
-  "end_date": "2026-12-23",
-  "time": "5:00 – 10:00 PM, select nights",
-  "location": "Old Tucson, west side",
-  "url": "https://oldtucson.com/yuletide/",
-  "source": "Old Tucson",
-  "category": "Holiday lights",
-  "description": "Tickets from $36. Check the site for which nights are open."
- },
- {
-  "id": "zoolights-2026",
-  "title": "ZooLights: Holiday Magic",
-  "date": "2026-12-15",
-  "end_date": "2026-12-23",
-  "time": "6:00 – 8:30 PM nightly",
-  "location": "Reid Park Zoo, 3400 E Zoo Ct",
-  "url": "https://reidparkzoo.org/event/zoolights-2026/",
-  "source": "Reid Park Zoo",
-  "category": "Holiday lights",
-  "description": "$15 adults, $13 seniors, $10 ages 2–14. Timed tickets online."
- },
- {
   "id": "marana-tree",
   "title": "Marana's Nightly Tree & Musical Light Show",
   "date": "2026-12-15",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:26:56.190593+00:00",
+ "updated": "2026-12-24T10:02:26.742468+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -123,7 +123,7 @@
   },
   "Trades: Senate eFD": {
    "ok": true,
-   "count": 195,
+   "count": 156,
    "note": ""
   },
   "NWS forecast": {

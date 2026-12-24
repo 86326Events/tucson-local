@@ -1,10 +1,10 @@
 {
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 23,
    "short": "Clear",
-   "detail": "Clear, with a low around 23. South southeast wind around 6 mph."
+   "detail": "Clear, with a low around 23. Southeast wind around 3 mph."
   },
   {
    "name": "Thursday",
@@ -14,9 +14,9 @@
   },
   {
    "name": "Thursday Night",
-   "temp": 28,
+   "temp": 27,
    "short": "Partly Cloudy",
-   "detail": "Partly cloudy, with a low around 28. South southeast wind around 3 mph."
+   "detail": "Partly cloudy, with a low around 27. South southeast wind around 3 mph."
   },
   {
    "name": "Christmas Day",
@@ -37,5 +37,5 @@
    "detail": "Sunny, with a high near 69."
   }
  ],
- "updated": "2026-12-24T07:26:56.190593+00:00"
+ "updated": "2026-12-24T10:02:26.742468+00:00"
 }

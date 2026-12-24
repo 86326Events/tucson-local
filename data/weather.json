@@ -1,16 +1,10 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 47,
-   "short": "Sunny",
-   "detail": "Sunny, with a high near 47. Northwest wind 6 to 12 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 23,
    "short": "Clear",
-   "detail": "Clear, with a low around 23. South southwest wind 3 to 9 mph."
+   "detail": "Clear, with a low around 23. South wind around 6 mph."
   },
   {
    "name": "Thursday",
@@ -34,8 +28,14 @@
    "name": "Friday Night",
    "temp": 32,
    "short": "Clear",
-   "detail": "Clear, with a low around 32."
+   "detail": "Clear, with a low around 32. South wind 1 to 5 mph."
+  },
+  {
+   "name": "Saturday",
+   "temp": 69,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 69."
   }
  ],
- "updated": "2026-12-24T01:22:08.042549+00:00"
+ "updated": "2026-12-24T04:05:42.265033+00:00"
 }

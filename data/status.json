@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:51:59.889527+00:00",
+ "updated": "2026-12-25T01:23:28.362659+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -144,7 +144,7 @@
   "OpenStreetMap places": {
    "ok": false,
    "count": 470,
-   "note": "429 Client Error: Too Many Requests for url: https://overpass-api.de/api/interpreter"
+   "note": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
   }
  }
 }

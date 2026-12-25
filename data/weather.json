@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 57,
-   "short": "Sunny",
-   "detail": "Sunny, with a high near 57. North northwest wind around 3 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 28,
    "short": "Clear",
@@ -34,8 +28,14 @@
    "name": "Saturday Night",
    "temp": 38,
    "short": "Mostly Clear",
-   "detail": "Mostly clear, with a low around 38."
+   "detail": "Mostly clear, with a low around 38. East wind around 5 mph."
+  },
+  {
+   "name": "Sunday",
+   "temp": 71,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 71."
   }
  ],
- "updated": "2026-12-24T21:51:59.889527+00:00"
+ "updated": "2026-12-25T01:23:28.362659+00:00"
 }

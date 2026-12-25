@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-25",
+  "subject": "Tucson Local · Friday, Dec 25",
+  "weather": "Overnight: Clear, with a low around 28. East southeast wind around 3 mph.",
+  "alerts": [
+   {
+    "title": "Freeze Warning issued December 24 at 1:59PM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
+    "url": "https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265",
+    "source": "National Weather Service",
+    "severity": "Severe"
+   }
+  ],
+  "news": [
+   {
+    "title": "Market on the Move is back: How a community kept a food bank alive after a fire",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/market-on-the-move-is-back-how-a-community-kept-a-food-bank-alive-after-a-fire",
+    "source": "KGUN 9",
+    "summary": "More than a year after a fire destroyed Market on the Move, Executive Director Pam Boyer and her volunteers have rebuilt — and a grand opening is set for January"
+   },
+   {
+    "title": "Tucson's Roman Fina faces hometown Arizona in The Onion Holiday Bowl — but from the sideline",
+    "url": "https://www.kgun9.com/sports/local-sports/tucsons-roman-fina-faces-hometown-arizona-in-the-onion-holiday-bowl-but-from-the-sideline",
+    "source": "KGUN 9",
+    "summary": "When No. 14 Arizona (9-3) meets Duke (7-5) in The Onion Holiday Bowl on Monday, Dec. 28, at Snapdragon Stadium in San Diego, one Tucson product will be in the opposing locker room with a unique perspective on the matchup."
+   },
+   {
+    "title": "University of Arizona professor uses sports to make science and math fun for students nationwide",
+    "url": "https://www.kgun9.com/news/local-news/university-of-arizona-news/university-of-arizona-professor-uses-sports-to-make-science-and-math-fun-for-students-nationwide",
+    "source": "KGUN 9",
+    "summary": "What started with a book about baseball has turned into a nationwide educational program helping hundreds of thousands of students discover a love for science, technology, engineering and math."
+   },
+   {
+    "title": "Winterhaven glows bright: Tucson's beloved holiday tradition is back",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/northside-news/winterhaven-glows-bright-tucsons-beloved-holiday-tradition-is-back",
+    "source": "KGUN 9",
+    "summary": "Tucson's Winterhaven is back! Thousands of visitors are strolling down Candy Cane Lane past more than 200 decorated homes — all free to enjoy."
+   },
+   {
+    "title": "Happy holidays, Merry Christmas & Happy New Year from the Tucson Sentinel!",
+    "url": "https://www.tucsonsentinel.com/opinion/report/122426_happy_holidays/happy-holidays-merry-christmas-happy-new-year-from-tucson-sentinel/",
+    "source": "Tucson Sentinel",
+    "summary": "Whether you celebrate a specific holiday or prefer to mark the longer nights and (somewhat) chillier days of winter in some other way, as we near the end of the year, you have the best wishes of all of us at the Tucson Sentinel."
+   },
+   {
+    "title": "Ending 2026 on a positive note: KGUN9's feel-good story of the year",
+    "url": "https://www.kgun9.com/news/local-news/ending-2026-on-a-positive-note-kgun9s-feel-good-story-of-the-year",
+    "source": "KGUN 9",
+    "summary": "As we look back on a year filled with big headlines, we wanted to take a moment to celebrate a story that made us smile. Here's our feel-good story of 2026."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "The Department Announces ORA Director to Fortify Warfighter Readiness",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4685878/the-department-announces-ora-director-to-fortify-warfighter-readiness/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "ETN",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "DVN",
+    "asset": "Devon Energy Corporation Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/19/2026",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/10/2026",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "type": "Sale (Partial)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "Christmas Day",
+    "date": "2026-12-25",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 1:00 AM",
+    "location": "Jácome Plaza, 101 N Stone Ave",
+    "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2027-01-01",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Friday, December 25.\n\n**Weather.** Overnight: Clear, with a low around 28. East southeast wind around 3 mph.\n\n**Alert:** [Freeze Warning issued December 24 at 1:59PM MST until December 25 at 9:00AM MST by NWS Tucson AZ](https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265)\n\n## Around town\n- [Market on the Move is back: How a community kept a food bank alive after a fire](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/market-on-the-move-is-back-how-a-community-kept-a-food-bank-alive-after-a-fire) (KGUN 9)\n- [Tucson's Roman Fina faces hometown Arizona in The Onion Holiday Bowl — but from the sideline](https://www.kgun9.com/sports/local-sports/tucsons-roman-fina-faces-hometown-arizona-in-the-onion-holiday-bowl-but-from-the-sideline) (KGUN 9)\n- [University of Arizona professor uses sports to make science and math fun for students nationwide](https://www.kgun9.com/news/local-news/university-of-arizona-news/university-of-arizona-professor-uses-sports-to-make-science-and-math-fun-for-students-nationwide) (KGUN 9)\n- [Winterhaven glows bright: Tucson's beloved holiday tradition is back](https://www.kgun9.com/news/community-inspired-journalism/northside-news/winterhaven-glows-bright-tucsons-beloved-holiday-tradition-is-back) (KGUN 9)\n- [Happy holidays, Merry Christmas & Happy New Year from the Tucson Sentinel!](https://www.tucsonsentinel.com/opinion/report/122426_happy_holidays/happy-holidays-merry-christmas-happy-new-year-from-tucson-sentinel/) (Tucson Sentinel)\n- [Ending 2026 on a positive note: KGUN9's feel-good story of the year](https://www.kgun9.com/news/local-news/ending-2026-on-a-positive-note-kgun9s-feel-good-story-of-the-year) (KGUN 9)\n\n## From Washington and Phoenix\n- **Reuters:** [Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5)\n- **Department of War:** [The Department Announces ORA Director to Fortify Warfighter Readiness](https://www.war.gov/News/Releases/Release/Article/4685878/the-department-announces-ora-director-to-fortify-warfighter-readiness/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- John Boozman: Sale (Full) WFC ($1,001 - $15,000)\n- John Boozman: Sale (Full) ETN ($1,001 - $15,000)\n- John Boozman: Sale (Full) DVN ($1,001 - $15,000)\n- John Boozman: Sale (Full) MSI ($1,001 - $15,000)\n- John Boozman: Sale (Partial) VEA ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-25** [Christmas Day](https://www.tucsonaz.gov/)\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-31** [New Year's Eve Downtown Bowl Bash & Taco Drop](https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash) · Jácome Plaza, 101 N Stone Ave\n- **2027-01-01** [New Year's Day](https://www.tucsonaz.gov/)\n- **2027-01-01** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-24",
   "subject": "Tucson Local · Thursday, Dec 24",
   "weather": "Today: Sunny. High near 57, with temperatures falling to around 52 in the afternoon. East northeast wind around 3 mph.",

@@ -1,5 +1,187 @@
 [
  {
+  "date": "2026-12-26",
+  "subject": "Tucson Local · Saturday, Dec 26",
+  "weather": "Today: Sunny. High near 69, with temperatures falling to around 65 in the afternoon. East wind around 3 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "What’s the healthiest temperature for drinking water? You’re getting warmer …",
+    "url": "https://www.kgun9.com/news/whats-the-healthiest-temperature-for-drinking-water-youre-getting-warmer",
+    "source": "KGUN 9",
+    "summary": "On TikTok, users are drawing on traditional Chinese medicine and drinking warm water for better digestion and other health benefits. Experts weigh in."
+   },
+   {
+    "title": "Pedestrian dies days after being struck by a vehicle on North Alvernon Way in Tucson",
+    "url": "https://www.kgun9.com/news/local-news/pedestrian-dies-days-after-being-struck-by-a-vehicle-on-north-alvernon-way-in-tucson",
+    "source": "KGUN 9",
+    "summary": "A pedestrian has died days after he was struck by a vehicle on North Alvernon Way in Tucson, police said."
+   },
+   {
+    "title": "Driver killed in single-vehicle crash in Pima County's Tucson Mountain District",
+    "url": "https://www.kgun9.com/news/local-news/driver-killed-in-single-vehicle-crash-in-pima-countys-tucson-mountain-district",
+    "source": "KGUN 9",
+    "summary": "A man was killed in a single-vehicle crash in Pima County on Wednesday evening after his vehicle went off the road and struck a fixed pole."
+   },
+   {
+    "title": "Teen e-bike rider killed in Pima County crash; deputies search for silver Jeep Wrangler",
+    "url": "https://www.kgun9.com/news/local-news/teen-e-bike-rider-killed-in-pima-county-crash-deputies-search-for-silver-jeep-wrangler",
+    "source": "KGUN 9",
+    "summary": "A 17-year-old was killed in a crash involving an e-bike and a vehicle in Pima County on Wednesday evening, and detectives are now investigating whether the teen was struck by more than one vehicle."
+   },
+   {
+    "title": "Market on the Move is back: How a community kept a food bank alive after a fire",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/market-on-the-move-is-back-how-a-community-kept-a-food-bank-alive-after-a-fire",
+    "source": "KGUN 9",
+    "summary": "More than a year after a fire destroyed Market on the Move, Executive Director Pam Boyer and her volunteers have rebuilt — and a grand opening is set for January"
+   },
+   {
+    "title": "Happy holidays, Merry Christmas & Happy New Year from the Tucson Sentinel!",
+    "url": "https://www.tucsonsentinel.com/opinion/report/122426_happy_holidays/happy-holidays-merry-christmas-happy-new-year-from-tucson-sentinel/",
+    "source": "Tucson Sentinel",
+    "summary": "Whether you celebrate a specific holiday or prefer to mark the longer nights and (somewhat) chillier days of winter in some other way, as we near the end of the year, you have the best wishes of all of us at the Tucson Sentinel."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "The Department Announces ORA Director to Fortify Warfighter Readiness",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4685878/the-department-announces-ora-director-to-fortify-warfighter-readiness/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "ETN",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "DVN",
+    "asset": "Devon Energy Corporation Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/19/2026",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/10/2026",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "type": "Sale (Partial)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Winterhaven Festival of Lights",
+    "date": "2026-12-12",
+    "time": "6:00 PM – 10:00 PM",
+    "location": "Winterhaven neighborhood",
+    "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 1:00 AM",
+    "location": "Jácome Plaza, 101 N Stone Ave",
+    "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2027-01-01",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State",
+    "date": "2027-01-02",
+    "time": "2:30 PM",
+    "location": "Casino Del Sol Stadium (Arizona Stadium)",
+    "url": "https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Saturday, December 26.\n\n**Weather.** Today: Sunny. High near 69, with temperatures falling to around 65 in the afternoon. East wind around 3 mph.\n\n## Around town\n- [What’s the healthiest temperature for drinking water? You’re getting warmer …](https://www.kgun9.com/news/whats-the-healthiest-temperature-for-drinking-water-youre-getting-warmer) (KGUN 9)\n- [Pedestrian dies days after being struck by a vehicle on North Alvernon Way in Tucson](https://www.kgun9.com/news/local-news/pedestrian-dies-days-after-being-struck-by-a-vehicle-on-north-alvernon-way-in-tucson) (KGUN 9)\n- [Driver killed in single-vehicle crash in Pima County's Tucson Mountain District](https://www.kgun9.com/news/local-news/driver-killed-in-single-vehicle-crash-in-pima-countys-tucson-mountain-district) (KGUN 9)\n- [Teen e-bike rider killed in Pima County crash; deputies search for silver Jeep Wrangler](https://www.kgun9.com/news/local-news/teen-e-bike-rider-killed-in-pima-county-crash-deputies-search-for-silver-jeep-wrangler) (KGUN 9)\n- [Market on the Move is back: How a community kept a food bank alive after a fire](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/market-on-the-move-is-back-how-a-community-kept-a-food-bank-alive-after-a-fire) (KGUN 9)\n- [Happy holidays, Merry Christmas & Happy New Year from the Tucson Sentinel!](https://www.tucsonsentinel.com/opinion/report/122426_happy_holidays/happy-holidays-merry-christmas-happy-new-year-from-tucson-sentinel/) (Tucson Sentinel)\n\n## From Washington and Phoenix\n- **Reuters:** [Iraq's Kataib Hezbollah warns residents near US embassy to move away](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5)\n- **Department of War:** [The Department Announces ORA Director to Fortify Warfighter Readiness](https://www.war.gov/News/Releases/Release/Article/4685878/the-department-announces-ora-director-to-fortify-warfighter-readiness/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- John Boozman: Sale (Full) WFC ($1,001 - $15,000)\n- John Boozman: Sale (Full) ETN ($1,001 - $15,000)\n- John Boozman: Sale (Full) DVN ($1,001 - $15,000)\n- John Boozman: Sale (Full) MSI ($1,001 - $15,000)\n- John Boozman: Sale (Partial) VEA ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-12** [Winterhaven Festival of Lights](https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving) · Winterhaven neighborhood\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-31** [New Year's Eve Downtown Bowl Bash & Taco Drop](https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash) · Jácome Plaza, 101 N Stone Ave\n- **2027-01-01** [New Year's Day](https://www.tucsonaz.gov/)\n- **2027-01-01** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2027-01-02** [Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State](https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson) · Casino Del Sol Stadium (Arizona Stadium)\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-25",
   "subject": "Tucson Local · Friday, Dec 25",
   "weather": "Overnight: Clear, with a low around 28. East southeast wind around 3 mph.",

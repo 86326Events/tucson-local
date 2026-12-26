@@ -1,41 +1,41 @@
 {
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 34,
    "short": "Clear",
-   "detail": "Clear, with a low around 34. South southeast wind 1 to 5 mph."
+   "detail": "Clear, with a low around 34. Southeast wind around 2 mph."
   },
   {
    "name": "Saturday",
    "temp": 69,
    "short": "Sunny",
-   "detail": "Sunny. High near 69, with temperatures falling to around 65 in the afternoon. East southeast wind around 3 mph."
+   "detail": "Sunny. High near 69, with temperatures falling to around 65 in the afternoon. East wind around 3 mph."
   },
   {
    "name": "Saturday Night",
-   "temp": 39,
+   "temp": 38,
    "short": "Clear",
-   "detail": "Clear, with a low around 39. East northeast wind 2 to 6 mph."
+   "detail": "Clear, with a low around 38. Southeast wind 2 to 7 mph."
   },
   {
    "name": "Sunday",
-   "temp": 70,
+   "temp": 69,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 70. North wind around 6 mph."
+   "detail": "Sunny, with a high near 69. North northeast wind 3 to 7 mph."
   },
   {
    "name": "Sunday Night",
-   "temp": 39,
+   "temp": 40,
    "short": "Clear",
-   "detail": "Clear, with a low around 39. East northeast wind 3 to 10 mph."
+   "detail": "Clear, with a low around 40. East northeast wind 3 to 10 mph."
   },
   {
    "name": "Monday",
-   "temp": 70,
+   "temp": 69,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 70."
+   "detail": "Sunny, with a high near 69."
   }
  ],
- "updated": "2026-12-26T07:16:31.776023+00:00"
+ "updated": "2026-12-26T09:51:34.312144+00:00"
 }

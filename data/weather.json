@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "Christmas Day",
-   "temp": 68,
-   "short": "Sunny",
-   "detail": "Sunny. High near 68, with temperatures falling to around 63 in the afternoon. West southwest wind around 5 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 34,
    "short": "Clear",
@@ -34,8 +28,14 @@
    "name": "Sunday Night",
    "temp": 39,
    "short": "Clear",
-   "detail": "Clear, with a low around 39."
+   "detail": "Clear, with a low around 39. East northeast wind 3 to 10 mph."
+  },
+  {
+   "name": "Monday",
+   "temp": 70,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 70."
   }
  ],
- "updated": "2026-12-25T21:50:16.232701+00:00"
+ "updated": "2026-12-26T01:20:21.427411+00:00"
 }

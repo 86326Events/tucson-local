@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:50:16.232701+00:00",
+ "updated": "2026-12-26T01:20:21.427411+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -7,9 +7,9 @@
    "note": ""
   },
   "News: Tucson Sentinel": {
-   "ok": true,
-   "count": 12,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.tucsonsentinel.com/site/rss/"
   },
   "News: Arizona Daily Star": {
    "ok": true,
@@ -123,7 +123,7 @@
   },
   "Trades: Senate eFD": {
    "ok": true,
-   "count": 195,
+   "count": 163,
    "note": ""
   },
   "NWS forecast": {
@@ -144,7 +144,7 @@
   "OpenStreetMap places": {
    "ok": false,
    "count": 470,
-   "note": "429 Client Error: Too Many Requests for url: https://overpass-api.de/api/interpreter"
+   "note": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to estab"
   }
  }
 }

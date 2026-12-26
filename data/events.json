@@ -36,18 +36,6 @@
   "description": "Free."
  },
  {
-  "id": "seed-xmas",
-  "title": "Christmas Day",
-  "date": "2026-12-25",
-  "end_date": null,
-  "time": "",
-  "location": "",
-  "url": "https://www.tucsonaz.gov/",
-  "source": "Holiday",
-  "category": "Holiday",
-  "description": "Check city and county sites for office closures."
- },
- {
   "id": "zoolights-encore-1",
   "title": "ZooLights encore nights",
   "date": "2026-12-26",

@@ -588,18 +588,6 @@
   "source": "Senate eFD"
  },
  {
-  "senator": "A. Mitchell McConnell, Jr.",
-  "date": "12/01/2026",
-  "owner": "Spouse",
-  "ticker": "WFC",
-  "asset": "Wells Fargo & Company Common Stock",
-  "type": "Purchase",
-  "amount": "$15,001 - $50,000",
-  "disclosed": "12/15/2026",
-  "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
-  "source": "Senate eFD"
- },
- {
   "senator": "Rick Scott",
   "date": "11/13/2026",
   "owner": "Spouse",
@@ -717,6 +705,18 @@
   "amount": "$1,001 - $15,000",
   "disclosed": "12/07/2026",
   "url": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+  "source": "Senate eFD"
+ },
+ {
+  "senator": "Timothy P Sheehy",
+  "date": "06/30/2026",
+  "owner": "Self",
+  "ticker": "",
+  "asset": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical Company: Select Medical (Mechanicsburg, PA)…",
+  "type": "Purchase",
+  "amount": "$1,001 - $15,000",
+  "disclosed": "12/04/2026",
+  "url": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
   "source": "Senate eFD"
  }
 ]

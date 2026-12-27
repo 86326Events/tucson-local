@@ -12,18 +12,6 @@
   "description": "Timed tickets: $25 adults, $21 ages 3–17 on weeknights; higher on Twinkle & Toast nights."
  },
  {
-  "id": "seed-winterhaven",
-  "title": "Winterhaven Festival of Lights",
-  "date": "2026-12-12",
-  "end_date": "2026-12-26",
-  "time": "6:00 PM – 10:00 PM",
-  "location": "Winterhaven neighborhood",
-  "url": "https://kold.com/2026/12/13/winterhaven-festival-lights-returns-77th-year-bringing-holiday-cheer-community-giving",
-  "source": "KOLD",
-  "category": "Holiday",
-  "description": "77th year. Bring food or cash donations for the Community Food Bank of Southern Arizona."
- },
- {
   "id": "marana-tree",
   "title": "Marana's Nightly Tree & Musical Light Show",
   "date": "2026-12-15",

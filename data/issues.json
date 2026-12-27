@@ -1,5 +1,175 @@
 [
  {
+  "date": "2026-12-27",
+  "subject": "Tucson Local · Sunday, Dec 27",
+  "weather": "Today: Sunny. High near 69, with temperatures falling to around 64 in the afternoon. East southeast wind 2 to 8 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "How to combat the post-Christmas slump",
+    "url": "https://www.tucsonsentinel.com/opinion/report/122925_holiday_depression_op/how-combat-post-christmas-slump/",
+    "source": "Tucson Sentinel",
+    "summary": "A drop in mood is particularly common after Christmas, especially in the final week of the year and the first days of the new one. Understanding why this happens can help make that emotional dip easier to manage."
+   },
+   {
+    "title": "Iskashitaa Refugee Network connects Tucson refugees through food, dance, & culture",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/iskashitaa-refugee-network-connects-tucson-refugees-through-food-dance-culture",
+    "source": "KGUN 9",
+    "summary": "From their annual food harvest, to sustainability & education programs, Iskashitaa is helping refugees from all over the world find a home in Tucson"
+   },
+   {
+    "title": "Tucson firefighters knock down fire behind East Sixth Street tattoo shop on Christmas Day",
+    "url": "https://www.kgun9.com/news/local-news/tucson-firefighters-knock-down-fire-behind-east-sixth-street-tattoo-shop-on-christmas-day",
+    "source": "KGUN 9",
+    "summary": "Tucson firefighters knocked down a fire behind an East Sixth Street tattoo shop on Christmas Day. No injuries were reported."
+   },
+   {
+    "title": "Judges slow roll of Trump admin on O'odham roads to build border wall",
+    "url": "https://www.tucsonsentinel.com/local/report/122626_o-odham_border_wall/judges-slow-roll-trump-admin-oodham-roads-build-border-wall/",
+    "source": "Tucson Sentinel",
+    "summary": "The Trump administration can't yet use the Tohono O'odham Nation's roads to access areas where DHS contractors planned to begin building a border wall next week, a court ordered."
+   },
+   {
+    "title": "Federal appeals court temporarily blocks DHS from using Tohono O'odham Nation roads for border wall",
+    "url": "https://www.kgun9.com/news/local-news/federal-appeals-court-temporarily-blocks-dhs-from-using-tohono-oodham-nation-roads-for-border-wall",
+    "source": "KGUN 9",
+    "summary": "Court temporarily blocks DHS from using Tohono O'odham Nation roads for border wall amid tribal sovereignty challenge."
+   },
+   {
+    "title": "Cybersecurity incident at University of Arizona under investigation",
+    "url": "https://www.kgun9.com/news/local-news/cybersecurity-incident-at-university-of-arizona-under-investigation",
+    "source": "KGUN 9",
+    "summary": "The University of Arizona is responding to a cybersecurity incident that has left several university systems unavailable."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "ETN",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "DVN",
+    "asset": "Devon Energy Corporation Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/19/2026",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/10/2026",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "type": "Sale (Partial)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Marana's Nightly Tree & Musical Light Show",
+    "date": "2026-12-15",
+    "time": "Shows every half hour, 6:00 – 9:00 PM",
+    "location": "Ed Honea Marana Municipal Complex",
+    "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 1:00 AM",
+    "location": "Jácome Plaza, 101 N Stone Ave",
+    "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2027-01-01",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State",
+    "date": "2027-01-02",
+    "time": "2:30 PM",
+    "location": "Casino Del Sol Stadium (Arizona Stadium)",
+    "url": "https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Sunday, December 27.\n\n**Weather.** Today: Sunny. High near 69, with temperatures falling to around 64 in the afternoon. East southeast wind 2 to 8 mph.\n\n## Around town\n- [How to combat the post-Christmas slump](https://www.tucsonsentinel.com/opinion/report/122925_holiday_depression_op/how-combat-post-christmas-slump/) (Tucson Sentinel)\n- [Iskashitaa Refugee Network connects Tucson refugees through food, dance, & culture](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/iskashitaa-refugee-network-connects-tucson-refugees-through-food-dance-culture) (KGUN 9)\n- [Tucson firefighters knock down fire behind East Sixth Street tattoo shop on Christmas Day](https://www.kgun9.com/news/local-news/tucson-firefighters-knock-down-fire-behind-east-sixth-street-tattoo-shop-on-christmas-day) (KGUN 9)\n- [Judges slow roll of Trump admin on O'odham roads to build border wall](https://www.tucsonsentinel.com/local/report/122626_o-odham_border_wall/judges-slow-roll-trump-admin-oodham-roads-build-border-wall/) (Tucson Sentinel)\n- [Federal appeals court temporarily blocks DHS from using Tohono O'odham Nation roads for border wall](https://www.kgun9.com/news/local-news/federal-appeals-court-temporarily-blocks-dhs-from-using-tohono-oodham-nation-roads-for-border-wall) (KGUN 9)\n- [Cybersecurity incident at University of Arizona under investigation](https://www.kgun9.com/news/local-news/cybersecurity-incident-at-university-of-arizona-under-investigation) (KGUN 9)\n\n## From Washington and Phoenix\n- **Reuters:** [Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- John Boozman: Sale (Full) WFC ($1,001 - $15,000)\n- John Boozman: Sale (Full) ETN ($1,001 - $15,000)\n- John Boozman: Sale (Full) DVN ($1,001 - $15,000)\n- John Boozman: Sale (Full) MSI ($1,001 - $15,000)\n- John Boozman: Sale (Partial) VEA ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-15** [Marana's Nightly Tree & Musical Light Show](https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show) · Ed Honea Marana Municipal Complex\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-31** [New Year's Eve Downtown Bowl Bash & Taco Drop](https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash) · Jácome Plaza, 101 N Stone Ave\n- **2027-01-01** [New Year's Day](https://www.tucsonaz.gov/)\n- **2027-01-01** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2027-01-02** [Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State](https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson) · Casino Del Sol Stadium (Arizona Stadium)\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-26",
   "subject": "Tucson Local · Saturday, Dec 26",
   "weather": "Today: Sunny. High near 69, with temperatures falling to around 65 in the afternoon. East wind around 3 mph.",

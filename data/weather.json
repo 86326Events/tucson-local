@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Overnight",
-   "temp": 38,
-   "short": "Clear",
-   "detail": "Clear, with a low around 38. East southeast wind around 8 mph."
-  },
-  {
-   "name": "Sunday",
+   "name": "Today",
    "temp": 69,
    "short": "Sunny",
    "detail": "Sunny. High near 69, with temperatures falling to around 64 in the afternoon. East southeast wind 2 to 8 mph."
   },
   {
-   "name": "Sunday Night",
+   "name": "Tonight",
    "temp": 39,
    "short": "Clear",
    "detail": "Clear, with a low around 39. South southeast wind 3 to 9 mph."
@@ -34,8 +28,14 @@
    "name": "Tuesday",
    "temp": 67,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 67."
+   "detail": "Sunny, with a high near 67. South southwest wind 3 to 7 mph."
+  },
+  {
+   "name": "Tuesday Night",
+   "temp": 40,
+   "short": "Partly Cloudy",
+   "detail": "Partly cloudy, with a low around 40."
   }
  ],
- "updated": "2026-12-27T09:53:31.146074+00:00"
+ "updated": "2026-12-27T13:06:37.500646+00:00"
 }

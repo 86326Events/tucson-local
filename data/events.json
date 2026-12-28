@@ -12,18 +12,6 @@
   "description": "Timed tickets: $25 adults, $21 ages 3–17 on weeknights; higher on Twinkle & Toast nights."
  },
  {
-  "id": "marana-tree",
-  "title": "Marana's Nightly Tree & Musical Light Show",
-  "date": "2026-12-15",
-  "end_date": "2026-12-27",
-  "time": "Shows every half hour, 6:00 – 9:00 PM",
-  "location": "Ed Honea Marana Municipal Complex",
-  "url": "https://www.maranaaz.gov/Departments/Parks-Recreation/Signature-Community-Events/Maranas-Nightly-Christmas-Tree-Musical-Light-Show",
-  "source": "Town of Marana",
-  "category": "Holiday lights",
-  "description": "Free."
- },
- {
   "id": "zoolights-encore-1",
   "title": "ZooLights encore nights",
   "date": "2026-12-26",

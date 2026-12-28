@@ -1,7 +1,7 @@
 {
  "periods": [
   {
-   "name": "Overnight",
+   "name": "Tonight",
    "temp": 38,
    "short": "Clear",
    "detail": "Clear, with a low around 38. Southeast wind 5 to 9 mph."
@@ -37,5 +37,5 @@
    "detail": "Mostly sunny, with a high near 67."
   }
  ],
- "updated": "2026-12-28T07:46:09.054165+00:00"
+ "updated": "2026-12-28T10:16:40.841319+00:00"
 }

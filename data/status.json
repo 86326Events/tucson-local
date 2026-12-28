@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:08:20.694028+00:00",
+ "updated": "2026-12-28T21:53:32.048986+00:00",
  "sources": {
   "News: KGUN 9": {
    "ok": true,
@@ -7,9 +7,9 @@
    "note": ""
   },
   "News: Tucson Sentinel": {
-   "ok": true,
-   "count": 12,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "HTTPSConnectionPool(host='www.tucsonsentinel.com', port=443): Read timed out. (read timeout=30)"
   },
   "News: Arizona Daily Star": {
    "ok": true,

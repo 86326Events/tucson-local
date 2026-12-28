@@ -1,5 +1,168 @@
 [
  {
+  "date": "2026-12-28",
+  "subject": "Tucson Local · Monday, Dec 28",
+  "weather": "Today: Mostly sunny, with a high near 68. East southeast wind 10 to 18 mph, with gusts as high as 28 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Trump says US launched military strikes on Cuba as Havana vows to defend itself",
+    "url": "https://www.kgun9.com/us-news/trump-says-us-launched-military-strike-against-cuba",
+    "source": "KGUN 9",
+    "summary": "President Donald Trump announced early Monday morning that the U.S. launched a strike against a military facility and naval shipyard in Cuba."
+   },
+   {
+    "title": "Former Tucson City Councilmember Richard Fimbres dead at 72",
+    "url": "https://www.tucsonsentinel.com/local/report/122726_fimbres_obit/former-tucson-city-councilmember-richard-fimbres-dead-72/",
+    "source": "Tucson Sentinel",
+    "summary": "Richard Fimbres, who represented Ward 5 on the Tucson City Council from 2009 until his 2025 resignation, died on Saturday, Dec. 26. He was 72."
+   },
+   {
+    "title": "New Year brings rain, mountain snow and gusty winds to Southern Arizona",
+    "url": "https://www.kgun9.com/weather/forecast/todays-forecast/new-year-brings-rain-mountain-snow-and-gusty-winds-to-southern-arizona",
+    "source": "KGUN 9",
+    "summary": "The National Weather Service says chilly mornings will continue across Southern Arizona this week, but afternoon temperatures will generally run 3 to 7 degrees above normal."
+   },
+   {
+    "title": "Winter session classes delayed at University of Arizona amid cybersecurity incident disruptions",
+    "url": "https://www.kgun9.com/news/local-news/university-of-arizona-news/we-couldnt-access-anything-ua-students-and-faculty-navigate-cybersecurity-disruptions",
+    "source": "KGUN 9",
+    "summary": "Students and professors say they are unable to access online learning platforms, university email and other essential services as the university responds to a cybersecurity incident."
+   },
+   {
+    "title": "Former Tucson City Councilmember Richard Fimbres dies at age 72",
+    "url": "https://www.kgun9.com/news/local-news/former-tucson-city-councilmember-richard-fimbres-dies-at-age-72",
+    "source": "KGUN 9",
+    "summary": "Former Tucson City Councilman Richard Fimbres, who represented Ward 5 for 16 years before retiring last year, has died at age 72."
+   },
+   {
+    "title": "'Avengers: Doomsday' fights off newcomers 'Jumanji' and 'Werwulf' at box office",
+    "url": "https://www.kgun9.com/entertainment/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-box-office",
+    "source": "KGUN 9",
+    "summary": "\"Avengers: Doomsday\" dominates the Christmas box office, adding $118 million in its second weekend and holding off \"Jumanji\" and \"Werwulf.\""
+   }
+  ],
+  "federal": [
+   {
+    "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "ETN",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "DVN",
+    "asset": "Devon Energy Corporation Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/19/2026",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/10/2026",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "type": "Sale (Partial)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 1:00 AM",
+    "location": "Jácome Plaza, 101 N Stone Ave",
+    "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2027-01-01",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State",
+    "date": "2027-01-02",
+    "time": "2:30 PM",
+    "location": "Casino Del Sol Stadium (Arizona Stadium)",
+    "url": "https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Monday, December 28.\n\n**Weather.** Today: Mostly sunny, with a high near 68. East southeast wind 10 to 18 mph, with gusts as high as 28 mph.\n\n## Around town\n- [Trump says US launched military strikes on Cuba as Havana vows to defend itself](https://www.kgun9.com/us-news/trump-says-us-launched-military-strike-against-cuba) (KGUN 9)\n- [Former Tucson City Councilmember Richard Fimbres dead at 72](https://www.tucsonsentinel.com/local/report/122726_fimbres_obit/former-tucson-city-councilmember-richard-fimbres-dead-72/) (Tucson Sentinel)\n- [New Year brings rain, mountain snow and gusty winds to Southern Arizona](https://www.kgun9.com/weather/forecast/todays-forecast/new-year-brings-rain-mountain-snow-and-gusty-winds-to-southern-arizona) (KGUN 9)\n- [Winter session classes delayed at University of Arizona amid cybersecurity incident disruptions](https://www.kgun9.com/news/local-news/university-of-arizona-news/we-couldnt-access-anything-ua-students-and-faculty-navigate-cybersecurity-disruptions) (KGUN 9)\n- [Former Tucson City Councilmember Richard Fimbres dies at age 72](https://www.kgun9.com/news/local-news/former-tucson-city-councilmember-richard-fimbres-dies-at-age-72) (KGUN 9)\n- ['Avengers: Doomsday' fights off newcomers 'Jumanji' and 'Werwulf' at box office](https://www.kgun9.com/entertainment/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-box-office) (KGUN 9)\n\n## From Washington and Phoenix\n- **Reuters:** [Stocks dip on chip worries; US attack on Cuba boosts dollar](https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- John Boozman: Sale (Full) WFC ($1,001 - $15,000)\n- John Boozman: Sale (Full) ETN ($1,001 - $15,000)\n- John Boozman: Sale (Full) DVN ($1,001 - $15,000)\n- John Boozman: Sale (Full) MSI ($1,001 - $15,000)\n- John Boozman: Sale (Partial) VEA ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-31** [New Year's Eve Downtown Bowl Bash & Taco Drop](https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash) · Jácome Plaza, 101 N Stone Ave\n- **2027-01-01** [New Year's Day](https://www.tucsonaz.gov/)\n- **2027-01-01** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2027-01-02** [Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State](https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson) · Casino Del Sol Stadium (Arizona Stadium)\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-27",
   "subject": "Tucson Local · Sunday, Dec 27",
   "weather": "Today: Sunny. High near 69, with temperatures falling to around 64 in the afternoon. East southeast wind 2 to 8 mph.",

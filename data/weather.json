@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Tonight",
-   "temp": 38,
-   "short": "Clear",
-   "detail": "Clear, with a low around 38. Southeast wind 5 to 9 mph."
-  },
-  {
-   "name": "Monday",
+   "name": "Today",
    "temp": 68,
    "short": "Mostly Sunny",
    "detail": "Mostly sunny, with a high near 68. East southeast wind 10 to 18 mph, with gusts as high as 28 mph."
   },
   {
-   "name": "Monday Night",
+   "name": "Tonight",
    "temp": 42,
    "short": "Partly Cloudy",
    "detail": "Partly cloudy, with a low around 42. East southeast wind 9 to 14 mph, with gusts as high as 25 mph."
@@ -34,8 +28,14 @@
    "name": "Wednesday",
    "temp": 67,
    "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 67."
+   "detail": "Mostly sunny, with a high near 67. South wind around 5 mph."
+  },
+  {
+   "name": "Wednesday Night",
+   "temp": 42,
+   "short": "Mostly Cloudy",
+   "detail": "Mostly cloudy, with a low around 42."
   }
  ],
- "updated": "2026-12-28T10:16:40.841319+00:00"
+ "updated": "2026-12-28T13:23:54.526387+00:00"
 }

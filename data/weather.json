@@ -1,16 +1,10 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 69,
-   "short": "Sunny",
-   "detail": "Sunny. High near 69, with temperatures falling to around 64 in the afternoon. West northwest wind 2 to 6 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 38,
    "short": "Clear",
-   "detail": "Clear, with a low around 38. South southeast wind 3 to 8 mph."
+   "detail": "Clear, with a low around 38. Southeast wind 3 to 8 mph."
   },
   {
    "name": "Monday",
@@ -34,8 +28,14 @@
    "name": "Tuesday Night",
    "temp": 40,
    "short": "Partly Cloudy",
-   "detail": "Partly cloudy, with a low around 40."
+   "detail": "Partly cloudy, with a low around 40. South wind 2 to 6 mph."
+  },
+  {
+   "name": "Wednesday",
+   "temp": 68,
+   "short": "Mostly Sunny",
+   "detail": "Mostly sunny, with a high near 68."
   }
  ],
- "updated": "2026-12-28T01:28:28.427079+00:00"
+ "updated": "2026-12-28T04:16:09.672669+00:00"
 }

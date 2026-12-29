@@ -4,7 +4,7 @@
    "name": "Today",
    "temp": 67,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 67. South southwest wind 3 to 8 mph."
+   "detail": "Sunny, with a high near 67. South wind 3 to 9 mph."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Mostly clear, with a low around 43."
   }
  ],
- "updated": "2026-12-29T16:01:27.431492+00:00"
+ "updated": "2026-12-29T19:11:40.382418+00:00"
 }

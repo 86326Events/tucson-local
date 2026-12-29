@@ -1,5 +1,178 @@
 [
  {
+  "date": "2026-12-29",
+  "subject": "Tucson Local · Tuesday, Dec 29",
+  "weather": "Overnight: Mostly cloudy, with a low around 43. Southeast wind around 12 mph, with gusts as high as 21 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Protests emerge in Tucson as U.S. strike on Cuba draws global reaction",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/southeast-side-news/protests-emerge-in-tucson-as-u-s-strike-on-cuba-draws-global-reaction",
+    "source": "KGUN 9",
+    "summary": "A U.S. military strike on Cuba has drawn sharply divided reactions across the country. In Tucson, dozens of protesters gathered to speak out against the action."
+   },
+   {
+    "title": "Derek Dixon scores 21 points, No. 11 Arizona blows out Incarnate Word 91-61",
+    "url": "https://www.kgun9.com/sports/local-sports/derek-dixon-scores-21-points-no-11-arizona-blows-out-incarnate-word-91-61",
+    "source": "KGUN 9",
+    "summary": "Derek Dixon scored 21 points, Motiejus Krivas added 17 and No. 11 Arizona closed out its non-conference schedule with a 91-61 blowout of Incarnate Word Monday night."
+   },
+   {
+    "title": "Ring in the new year, Tucson-style",
+    "url": "https://www.tucsonsentinel.com/arts/report/122826_nye_guide/ring-new-year-tucson-style/",
+    "source": "Tucson Sentinel",
+    "summary": "NYE 2026: Here are a few parties where you can count down the seconds, raise a toast to good fortune in 2027 and share a kiss with your sweetie."
+   },
+   {
+    "title": "UA cancels classes over 'cybersecurity incident'; payroll disrupted",
+    "url": "https://www.tucsonsentinel.com/local/report/122826_ua_cybersecurity/ua-cancels-classes-over-cybersecurity-incident-payroll-disrupted/",
+    "source": "Tucson Sentinel",
+    "summary": "The University of Arizona has been grappling with computer security issues for days, prompting officials to limit access to campus systems and postpone classes."
+   },
+   {
+    "title": "Noah Fifita caps his career by leading No. 14 Arizona past Duke 24-14 in Holiday Bowl",
+    "url": "https://www.kgun9.com/sports/local-sports/noah-fifita-caps-his-career-by-leading-no-14-arizona-past-duke-24-14-in-holiday-bowl",
+    "source": "KGUN 9",
+    "summary": "Noah Fifita passed for 297 yards and a touchdown in the final game of his record-setting career, and Kedrick Reescano rushed for the clinching score with 1:51 left in No. 14 Arizona’s 24-14 victory over Duke in the Holiday Bowl on Monday."
+   },
+   {
+    "title": "Downtown Tucson adds early 'Taquito Drop' ahead of New Year's Eve Taco Drop",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/downtown-tucson-adds-early-taquito-drop-ahead-of-new-years-eve-taco-drop",
+    "source": "KGUN 9",
+    "summary": "Downtown Tucson rings in 2027 at Jácome Plaza on Dec. 31 with a new 8:30 p.m. Taquito Drop before the midnight taco countdown, leading straight into Saturday's Snoop Dogg Arizona Bowl."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Gold steady as market waits on Fed minutes",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Rapists, Drug Traffickers, and Robbers over Christmas Weekend",
+    "url": "https://www.dhs.gov/news/2026/12/28/worst-worst-ice-arrests-pedophiles-rapists-drug-traffickers-and-robbers-over",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+    "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "ETN",
+    "asset": "Eaton Corporation, PLC Ordinary Shares",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/27/2026",
+    "owner": "Joint",
+    "ticker": "DVN",
+    "asset": "Devon Energy Corporation Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/19/2026",
+    "owner": "Joint",
+    "ticker": "MSI",
+    "asset": "Motorola Solutions, Inc. Common Stock",
+    "type": "Sale (Full)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "John Boozman",
+    "date": "11/10/2026",
+    "owner": "Joint",
+    "ticker": "VEA",
+    "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "type": "Sale (Partial)",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/22/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 1:00 AM",
+    "location": "Jácome Plaza, 101 N Stone Ave",
+    "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2027-01-01",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State",
+    "date": "2027-01-02",
+    "time": "2:30 PM",
+    "location": "Casino Del Sol Stadium (Arizona Stadium)",
+    "url": "https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Tuesday, December 29.\n\n**Weather.** Overnight: Mostly cloudy, with a low around 43. Southeast wind around 12 mph, with gusts as high as 21 mph.\n\n## Around town\n- [Protests emerge in Tucson as U.S. strike on Cuba draws global reaction](https://www.kgun9.com/news/community-inspired-journalism/southeast-side-news/protests-emerge-in-tucson-as-u-s-strike-on-cuba-draws-global-reaction) (KGUN 9)\n- [Derek Dixon scores 21 points, No. 11 Arizona blows out Incarnate Word 91-61](https://www.kgun9.com/sports/local-sports/derek-dixon-scores-21-points-no-11-arizona-blows-out-incarnate-word-91-61) (KGUN 9)\n- [Ring in the new year, Tucson-style](https://www.tucsonsentinel.com/arts/report/122826_nye_guide/ring-new-year-tucson-style/) (Tucson Sentinel)\n- [UA cancels classes over 'cybersecurity incident'; payroll disrupted](https://www.tucsonsentinel.com/local/report/122826_ua_cybersecurity/ua-cancels-classes-over-cybersecurity-incident-payroll-disrupted/) (Tucson Sentinel)\n- [Noah Fifita caps his career by leading No. 14 Arizona past Duke 24-14 in Holiday Bowl](https://www.kgun9.com/sports/local-sports/noah-fifita-caps-his-career-by-leading-no-14-arizona-past-duke-24-14-in-holiday-bowl) (KGUN 9)\n- [Downtown Tucson adds early 'Taquito Drop' ahead of New Year's Eve Taco Drop](https://www.kgun9.com/news/community-inspired-journalism/midtown-news/downtown-tucson-adds-early-taquito-drop-ahead-of-new-years-eve-taco-drop) (KGUN 9)\n\n## From Washington and Phoenix\n- **Reuters:** [Gold steady as market waits on Fed minutes](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5)\n- **Homeland Security:** [WORST OF THE WORST: ICE Arrests Pedophiles, Rapists, Drug Traffickers, and Robbers over Christmas Weekend](https://www.dhs.gov/news/2026/12/28/worst-worst-ice-arrests-pedophiles-rapists-drug-traffickers-and-robbers-over)\n- **Department of Justice:** [Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush](https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- John Boozman: Sale (Full) WFC ($1,001 - $15,000)\n- John Boozman: Sale (Full) ETN ($1,001 - $15,000)\n- John Boozman: Sale (Full) DVN ($1,001 - $15,000)\n- John Boozman: Sale (Full) MSI ($1,001 - $15,000)\n- John Boozman: Sale (Partial) VEA ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-31** [New Year's Eve Downtown Bowl Bash & Taco Drop](https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash) · Jácome Plaza, 101 N Stone Ave\n- **2027-01-01** [New Year's Day](https://www.tucsonaz.gov/)\n- **2027-01-01** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2027-01-02** [Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State](https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson) · Casino Del Sol Stadium (Arizona Stadium)\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-28",
   "subject": "Tucson Local · Monday, Dec 28",
   "weather": "Today: Mostly sunny, with a high near 68. East southeast wind 10 to 18 mph, with gusts as high as 28 mph.",

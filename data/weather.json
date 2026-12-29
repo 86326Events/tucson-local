@@ -1,10 +1,10 @@
 {
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 43,
    "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 43. Southeast wind 9 to 13 mph, with gusts as high as 23 mph."
+   "detail": "Mostly cloudy, with a low around 43. Southeast wind around 12 mph, with gusts as high as 21 mph."
   },
   {
    "name": "Tuesday",
@@ -37,5 +37,5 @@
    "detail": "Mostly sunny, with a high near 72."
   }
  ],
- "updated": "2026-12-29T10:04:50.036084+00:00"
+ "updated": "2026-12-29T13:17:26.961694+00:00"
 }

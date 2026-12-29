@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Overnight",
-   "temp": 43,
-   "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 43. Southeast wind around 12 mph, with gusts as high as 21 mph."
-  },
-  {
-   "name": "Tuesday",
+   "name": "Today",
    "temp": 67,
    "short": "Sunny",
    "detail": "Sunny, with a high near 67. South wind 3 to 9 mph."
   },
   {
-   "name": "Tuesday Night",
+   "name": "Tonight",
    "temp": 40,
    "short": "Partly Cloudy",
    "detail": "Partly cloudy, with a low around 40. South southeast wind around 5 mph."
@@ -34,8 +28,14 @@
    "name": "Thursday",
    "temp": 72,
    "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 72."
+   "detail": "Mostly sunny, with a high near 72. South wind around 5 mph."
+  },
+  {
+   "name": "Thursday Night",
+   "temp": 43,
+   "short": "Mostly Clear",
+   "detail": "Mostly clear, with a low around 43."
   }
  ],
- "updated": "2026-12-29T13:17:26.961694+00:00"
+ "updated": "2026-12-29T13:58:50.940323+00:00"
 }

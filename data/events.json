@@ -24,6 +24,18 @@
   "description": "More encore nights Jan. 1–3 and Jan. 8–10."
  },
  {
+  "id": "manual-happy-noon-year-2026-12-31",
+  "title": "Happy Noon Year",
+  "date": "2026-12-31",
+  "end_date": null,
+  "time": "11:00 AM – 1:00 PM",
+  "location": "Children's Museum Tucson",
+  "url": "https://downtowntucson.org/do/happy-noon-year",
+  "source": "Downtown Tucson Partnership",
+  "category": "Family",
+  "description": ""
+ },
+ {
   "id": "nye-bowlbash",
   "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
   "date": "2026-12-31",
@@ -48,6 +60,18 @@
   "description": "Check city and county sites for office closures."
  },
  {
+  "id": "manual-downtown-pep-rally-2027-01-01",
+  "title": "Downtown Pep Rally",
+  "date": "2027-01-01",
+  "end_date": null,
+  "time": "5:00 PM – 6:00 PM",
+  "location": "Jácome Plaza",
+  "url": "https://downtowntucson.org/do/downtown-pep-rally-presented-by-visit-tucson",
+  "source": "Downtown Tucson Partnership",
+  "category": "Community",
+  "description": ""
+ },
+ {
   "id": "zoolights-encore-2",
   "title": "ZooLights encore nights",
   "date": "2027-01-01",
@@ -58,6 +82,18 @@
   "source": "Reid Park Zoo",
   "category": "Holiday lights",
   "description": "Final encore weekend is Jan. 8–10."
+ },
+ {
+  "id": "manual-mainly-murals-walking-tour-2027-01-02",
+  "title": "Mainly Murals Walking Tour",
+  "date": "2027-01-02",
+  "end_date": null,
+  "time": "10:00 AM – 12:00 PM",
+  "location": "Tucson Presidio Museum",
+  "url": "https://downtowntucson.org/do/mainly-murals-walking-tour-presented-by-the-tucson-presidio-museum-2",
+  "source": "Downtown Tucson Partnership",
+  "category": "Arts & Music",
+  "description": ""
  },
  {
   "id": "az-bowl-2027",
@@ -84,6 +120,90 @@
   "description": "Last chance to see the zoo lights this season."
  },
  {
+  "id": "manual-kitt-kaboodle-s-variety-extravaganza-2027-01-09",
+  "title": "Kitt & Kaboodle's Variety Extravaganza",
+  "date": "2027-01-09",
+  "end_date": null,
+  "time": "10:30 AM",
+  "location": "Fox Tucson Theatre",
+  "url": "https://downtowntucson.org/do/kitt-and-kaboodles-variety-extravaganza",
+  "source": "Downtown Tucson Partnership",
+  "category": "Family",
+  "description": ""
+ },
+ {
+  "id": "manual-splendor-in-armory-park-2027-01-09",
+  "title": "SPLENDOR in Armory Park",
+  "date": "2027-01-09",
+  "end_date": null,
+  "time": "4:30 PM – 7:00 PM",
+  "location": "Armory Park",
+  "url": "https://downtowntucson.org/do/splendor-in-armory-park-2",
+  "source": "Downtown Tucson Partnership",
+  "category": "Arts & Music",
+  "description": "Free live music."
+ },
+ {
+  "id": "manual-family-day-at-the-tucson-museum-of-art-2027-01-10",
+  "title": "Family Day at the Tucson Museum of Art",
+  "date": "2027-01-10",
+  "end_date": null,
+  "time": "10:00 AM – 1:00 PM",
+  "location": "Tucson Museum of Art",
+  "url": "https://downtowntucson.org/do/family-day-at-tma-1",
+  "source": "Downtown Tucson Partnership",
+  "category": "Family",
+  "description": ""
+ },
+ {
+  "id": "manual-supersized-sunday-2027-01-10",
+  "title": "Supersized Sunday",
+  "date": "2027-01-10",
+  "end_date": null,
+  "time": "9:00 AM – 5:00 PM",
+  "location": "Children's Museum Tucson",
+  "url": "https://downtowntucson.org/do/supersized-sunday",
+  "source": "Downtown Tucson Partnership",
+  "category": "Family",
+  "description": ""
+ },
+ {
+  "id": "manual-tucson-jazz-festival-2027-01-15",
+  "title": "Tucson Jazz Festival",
+  "date": "2027-01-15",
+  "end_date": "2027-01-23",
+  "time": "",
+  "location": "Downtown Tucson",
+  "url": "https://tucsonjazzfestival.org/",
+  "source": "Tucson Jazz Festival",
+  "category": "Arts & Music",
+  "description": "Two free days: January 18 and January 23."
+ },
+ {
+  "id": "manual-native-nations-day-2027-01-16",
+  "title": "Native Nations Day",
+  "date": "2027-01-16",
+  "end_date": null,
+  "time": "10:00 AM – 3:00 PM",
+  "location": "Tucson Presidio Museum",
+  "url": "https://downtowntucson.org/do/native-nations-day-2",
+  "source": "Downtown Tucson Partnership",
+  "category": "Community",
+  "description": "Free."
+ },
+ {
+  "id": "manual-rhapsody-in-blue-gershwin-and-the-jazz-a-2027-01-16",
+  "title": "Rhapsody in Blue: Gershwin and the Jazz, with Christian Sands",
+  "date": "2027-01-16",
+  "end_date": null,
+  "time": "7:30 PM – 9:00 PM",
+  "location": "Linda Ronstadt Music Hall",
+  "url": "https://downtowntucson.org/do/rhapsody-in-blue-gershwin-and-the-jazz-guest-soloist-christian-sands",
+  "source": "Downtown Tucson Partnership",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
   "id": "seed-mlk",
   "title": "Martin Luther King Jr. Day",
   "date": "2027-01-18",
@@ -96,6 +216,42 @@
   "description": "Federal holiday."
  },
  {
+  "id": "manual-downtown-jazz-fiesta-2027-01-18",
+  "title": "Downtown Jazz Fiesta",
+  "date": "2027-01-18",
+  "end_date": null,
+  "time": "11:00 AM – 6:00 PM",
+  "location": "Corbett's, 340 N 6th Ave",
+  "url": "https://deeparrival.com/news/tucson-jazz-festival-2027/",
+  "source": "DeepArrival",
+  "category": "Arts & Music",
+  "description": "Free. Part of the Tucson Jazz Festival."
+ },
+ {
+  "id": "manual-tucson-jazz-festival-mercado-takeover-2027-01-23",
+  "title": "Tucson Jazz Festival Mercado Takeover",
+  "date": "2027-01-23",
+  "end_date": null,
+  "time": "10:00 AM – 6:00 PM",
+  "location": "Mercado San Agustin and MSA Annex",
+  "url": "https://deeparrival.com/news/tucson-jazz-festival-2027/",
+  "source": "DeepArrival",
+  "category": "Arts & Music",
+  "description": "Free, on four stages."
+ },
+ {
+  "id": "manual-savor-southern-arizona-culinary-festival-2027-01-23",
+  "title": "SAVOR Southern Arizona Culinary Festival",
+  "date": "2027-01-23",
+  "end_date": null,
+  "time": "12:00 PM – 3:00 PM",
+  "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+  "url": "https://tucsonans.com/events",
+  "source": "Tucsonans",
+  "category": "Food & Drink",
+  "description": ""
+ },
+ {
   "id": "gem-shows-2027",
   "title": "Tucson Gem, Mineral & Fossil Showcase",
   "date": "2027-01-27",
@@ -106,5 +262,41 @@
   "source": "Visit Tucson",
   "category": "Festival",
   "description": "The world's biggest gem and mineral gathering, with shows all over town. Many are open to the public."
+ },
+ {
+  "id": "manual-tucson-rodeo-la-fiesta-de-los-vaqueros-2027-02-20",
+  "title": "Tucson Rodeo: La Fiesta de los Vaqueros",
+  "date": "2027-02-20",
+  "end_date": "2027-02-28",
+  "time": "",
+  "location": "Tucson Rodeo Grounds, 4823 S 6th Ave",
+  "url": "https://tucsonrodeo.com/",
+  "source": "Tucson Rodeo",
+  "category": "Community",
+  "description": ""
+ },
+ {
+  "id": "manual-tucson-festival-of-books-2027-03-13",
+  "title": "Tucson Festival of Books",
+  "date": "2027-03-13",
+  "end_date": "2027-03-14",
+  "time": "",
+  "location": "University of Arizona campus",
+  "url": "https://tucsonfestivalofbooks.org/",
+  "source": "Tucson Festival of Books",
+  "category": "Community",
+  "description": ""
+ },
+ {
+  "id": "manual-tucson-folk-festival-2027-04-02",
+  "title": "Tucson Folk Festival",
+  "date": "2027-04-02",
+  "end_date": "2027-04-04",
+  "time": "",
+  "location": "Downtown Tucson",
+  "url": "https://www.tucsonfolkfest.org/",
+  "source": "Tucson Folk Festival",
+  "category": "Arts & Music",
+  "description": ""
  }
 ]

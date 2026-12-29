@@ -1,5 +1,77 @@
 [
  {
+  "title": "Downtown Tucson adds early 'Taquito Drop' ahead of New Year's Eve Taco Drop",
+  "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/downtown-tucson-adds-early-taquito-drop-ahead-of-new-years-eve-taco-drop",
+  "summary": "Downtown Tucson rings in 2027 at Jácome Plaza on Dec. 31 with a new 8:30 p.m. Taquito Drop before the midnight taco countdown, leading straight into Saturday's Snoop Dogg Arizona Bowl.",
+  "published": "2026-12-29T01:00:00+00:00",
+  "source": "KGUN 9",
+  "id": "wn-news-downtown-tucson-adds-early-taquito-drop-ahead-of-new-years-eve-taco-drop"
+ },
+ {
+  "title": "University of Arizona cybersecurity incident disrupts winter classes, concerns over personal information",
+  "url": "https://www.kgun9.com/news/local-news/university-of-arizona-news/university-of-arizona-cybersecurity-incident-disrupts-winter-classes-concerns-over-personal-information",
+  "summary": "A cybersecurity incident at the University of Arizona is creating challenges for students taking winter courses, leaving some unable to access assignments.",
+  "published": "2026-12-29T00:11:48+00:00",
+  "source": "KGUN 9",
+  "id": "ybersecurity-incident-disrupts-winter-classes-concerns-over-personal-information"
+ },
+ {
+  "title": "When the shield slips: What losing measles elimination means for Arizona families",
+  "url": "https://www.tucsonsentinel.com/opinion/report/122826_measles_az_op/when-shield-slips-what-losing-measles-elimination-means-arizona-families/",
+  "summary": "For 26 years, parents in the United States didn't have to worry about measles when they went to the grocery store or the doctor's office.",
+  "published": "2026-12-28T23:53:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "_az_op-when-shield-slips-what-losing-measles-elimination-means-arizona-families-"
+ },
+ {
+  "title": "Davis-Monthan units part of command that ran Cuba strike",
+  "url": "https://www.kgun9.com/news/community-inspired-journalism/southeast-side-news/davis-monthan-units-part-of-command-that-ran-cuba-strike",
+  "summary": "Tucson’s own Davis-Monthan Air Force Base most likely played an important role in the strikes against Cuba because the base is home to at least two units that serve the command that planned and led the mission.",
+  "published": "2026-12-28T23:15:27+00:00",
+  "source": "KGUN 9",
+  "id": "ism-southeast-side-news-davis-monthan-units-part-of-command-that-ran-cuba-strike"
+ },
+ {
+  "title": "Hellertoon: Trump attacks Cuba; Where next?",
+  "url": "https://www.tucsonsentinel.com/opinion/report/122826_cuba_hellertoon/hellertoon-trump-attacks-cuba-where-next/",
+  "summary": "While Donald Trump puts together his Gulf of Epstein Incident, where will he set his sights next?",
+  "published": "2026-12-28T22:34:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "-opinion-report-122826_cuba_hellertoon-hellertoon-trump-attacks-cuba-where-next-"
+ },
+ {
+  "title": "Community Food Bank closed this week but hungry Tucsonans can still find help",
+  "url": "https://www.tucsonsentinel.com/local/report/122826_food_calendar/community-food-bank-closed-this-week-but-hungry-tucsonans-can-still-find-help/",
+  "summary": "The Community Food Bank of Southern Arizona's main warehouse and its partner distribution sites will be closed through Jan. 2.",
+  "published": "2026-12-28T22:19:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "r-community-food-bank-closed-this-week-but-hungry-tucsonans-can-still-find-help-"
+ },
+ {
+  "title": "UA cancels classes over 'cybersecurity incident'",
+  "url": "https://www.tucsonsentinel.com/local/report/122826_ua_cybersecurity/ua-cancels-classes-over-cybersecurity-incident/",
+  "summary": "The University of Arizona has been grappling with computer security issues for at least two days, prompting officials to limit access to campus systems and postpone classes.",
+  "published": "2026-12-28T22:11:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "l-report-122826_ua_cybersecurity-ua-cancels-classes-over-cybersecurity-incident-"
+ },
+ {
+  "title": "The Navajo Nation spans 27K square miles, but has only 2 domestic violence shelters",
+  "url": "https://www.tucsonsentinel.com/local/report/122826_navajo_dv_shelters/the-navajo-nation-spans-27k-square-miles-but-has-only-2-domestic-violence-shelters/",
+  "summary": "At about 27,000 square miles, the Navajo Nation has the largest land base of any tribal nation in the U.S. by far — larger than 10 states. But despite its size, there are only two domestic violence shelters located in the nation.",
+  "published": "2026-12-28T19:27:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "-navajo-nation-spans-27k-square-miles-but-has-only-2-domestic-violence-shelters-"
+ },
+ {
+  "title": "Az Dem lawmaker says banning local police deals with federal immigration agencies vital to SB1070 repeal",
+  "url": "https://www.tucsonsentinel.com/local/report/122826_sb1070_repeal/az-dem-lawmaker-says-banning-local-police-deals-with-federal-immigration-agencies-vital-sb1070-repeal/",
+  "summary": "Seven law enforcement agencies in Arizona help federal immigration agents identify people eligible for deportation. Democrats want to put a stop to that.",
+  "published": "2026-12-28T19:03:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "anning-local-police-deals-with-federal-immigration-agencies-vital-sb1070-repeal-"
+ },
+ {
   "title": "Trump signs Major Richard Star Act into law, ending fight over military benefits",
   "url": "https://www.kgun9.com/news/national-news/trump-signs-major-richard-star-act-into-law-ending-long-fight-over-military-retirement-benefits",
   "summary": "Pres. Trump signed legislation that will allow eligible military retirees to receive full military retirement pay and VA disability compensation without a reduction that has affected many for years.",
@@ -48,30 +120,6 @@
   "id": "te-arizonas-new-2027-laws-minimum-wage-hikes-motorcycle-rules-and-e-bike-changes"
  },
  {
-  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-  "url": "https://www.kgun9.com/world/israel-at-war/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000",
-  "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
-  "published": "2026-12-28T16:30:42+00:00",
-  "source": "KGUN 9",
-  "id": "srael-at-war-palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000"
- },
- {
-  "title": "Volunteers needed to monitor and protect air, water and land for future generations",
-  "url": "https://www.kgun9.com/news/local-news/volunteers-needed-to-monitor-and-protect-air-water-and-land-for-future-generations",
-  "summary": "The state's Department of Environmental Quality runs a program called the Arizona Community Science Alliance, which puts everyday volunteers to work alongside state scientists.",
-  "published": "2026-12-28T15:44:52+00:00",
-  "source": "KGUN 9",
-  "id": "lunteers-needed-to-monitor-and-protect-air-water-and-land-for-future-generations"
- },
- {
-  "title": "Got sick over the holidays? Here’s what you should do",
-  "url": "https://www.kgun9.com/news/national/got-sick-over-the-holidays-heres-what-you-should-do",
-  "summary": "As people across the United States spend time with their loved ones this holiday season, they’re also encountering respiratory viruses. Here’s what to do if you or a loved one gets sick.",
-  "published": "2026-12-28T13:33:05+00:00",
-  "source": "KGUN 9",
-  "id": "-www-kgun9-com-news-national-got-sick-over-the-holidays-heres-what-you-should-do"
- },
- {
   "title": "Former Tucson City Councilmember Richard Fimbres dead at 72",
   "url": "https://www.tucsonsentinel.com/local/report/122726_fimbres_obit/former-tucson-city-councilmember-richard-fimbres-dead-72/",
   "summary": "Richard Fimbres, who represented Ward 5 on the Tucson City Council from 2009 until his 2025 resignation, died on Saturday, Dec. 26. He was 72.",
@@ -80,60 +128,12 @@
   "id": "rt-122726_fimbres_obit-former-tucson-city-councilmember-richard-fimbres-dead-72-"
  },
  {
-  "title": "How to combat the post-Christmas slump",
-  "url": "https://www.tucsonsentinel.com/opinion/report/122925_holiday_depression_op/how-combat-post-christmas-slump/",
-  "summary": "A drop in mood is particularly common after Christmas, especially in the final week of the year and the first days of the new one. Understanding why this happens can help make that emotional dip easier to manage.",
-  "published": "2026-12-27T04:00:00+00:00",
+  "title": "Obergefell never applied on the Navajo Nation. Here's what that Has meant for queer Diné",
+  "url": "https://www.tucsonsentinel.com/local/report/122726_navajo_lgbt_marriage/obergefell-never-applied-navajo-nation-heres-what-that-has-meant-queer-dine/",
+  "summary": "Conservatives in at least six states want the Supreme Court to overturn same-sex marriage. On the Navajo Nation, where it's been banned since 2005, 2SLGBTQ+ Diné say the ban shapes where they can live, how welcome they feel and whether they come home.",
+  "published": "2026-12-27T19:00:00+00:00",
   "source": "Tucson Sentinel",
-  "id": "com-opinion-report-122925_holiday_depression_op-how-combat-post-christmas-slump-"
- },
- {
-  "title": "Judges slow roll of Trump admin on O'odham roads to build border wall",
-  "url": "https://www.tucsonsentinel.com/local/report/122626_o-odham_border_wall/judges-slow-roll-trump-admin-oodham-roads-build-border-wall/",
-  "summary": "The Trump administration can't yet use the Tohono O'odham Nation's roads to access areas where DHS contractors planned to begin building a border wall next week, a court ordered.",
-  "published": "2026-12-26T22:47:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "o-odham_border_wall-judges-slow-roll-trump-admin-oodham-roads-build-border-wall-"
- },
- {
-  "title": "Happy holidays, Merry Christmas & Happy New Year from the Tucson Sentinel!",
-  "url": "https://www.tucsonsentinel.com/opinion/report/122426_happy_holidays/happy-holidays-merry-christmas-happy-new-year-from-tucson-sentinel/",
-  "summary": "Whether you celebrate a specific holiday or prefer to mark the longer nights and (somewhat) chillier days of winter in some other way, as we near the end of the year, you have the best wishes of all of us at the Tucson Sentinel.",
-  "published": "2026-12-24T18:01:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "ppy_holidays-happy-holidays-merry-christmas-happy-new-year-from-tucson-sentinel-"
- },
- {
-  "title": "Merry Christmas: Peace on Earth",
-  "url": "https://www.tucsonsentinel.com/opinion/report/122426_hellertoon_xmas/merry-christmas-peace-earth/",
-  "summary": "\"... peace on earth, good-will to men.\"",
-  "published": "2026-12-24T17:00:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "nsentinel-com-opinion-report-122426_hellertoon_xmas-merry-christmas-peace-earth-"
- },
- {
-  "title": "The Christmas tree is a tradition older than Christmas",
-  "url": "https://www.tucsonsentinel.com/opinion/report/122325_christmas_tree_tradition_op/the-christmas-tree-tradition-older-than-christmas/",
-  "summary": "Why, every Christmas, do so many people endure the mess of dried pine needles, the risk of a fire hazard and impossibly tangled strings of lights?",
-  "published": "2026-12-24T15:00:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "5_christmas_tree_tradition_op-the-christmas-tree-tradition-older-than-christmas-"
- },
- {
-  "title": "Number of homeless Tucsonans expected to increase in 2027",
-  "url": "https://www.tucsonsentinel.com/local/report/122326_pit_count_homeless/number-homeless-tucsonans-expected-increase-2027/",
-  "summary": "A coalition of government agencies, nonprofits and faith-based groups is preparing for its annual count of the local homeless population, using new data gathering methods.",
-  "published": "2026-12-24T00:45:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "port-122326_pit_count_homeless-number-homeless-tucsonans-expected-increase-2027-"
- },
- {
-  "title": "'Twas the night before Christmas' helped make the modern Santa – and led to a literary whodunit",
-  "url": "https://www.tucsonsentinel.com/arts/report/121721_christmas_poem_mystery/twas-night-before-christmas-helped-make-modern-santa-led-literary-whodunit/",
-  "summary": "The poem “A Visit from St. Nicholas,” better known as “‘Twas the Night before Christmas,” has inspired the modern image of Santa Claus as a jolly old man sporting red and a round belly - but the poem has been steeped in controversy, leading to a literary…",
-  "published": "2026-12-24T00:10:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "tery-twas-night-before-christmas-helped-make-modern-santa-led-literary-whodunit-"
+  "id": "age-obergefell-never-applied-navajo-nation-heres-what-that-has-meant-queer-dine-"
  },
  {
   "title": "Street Smarts: Tucson's Limberlost draws name from 1909 children's novel",

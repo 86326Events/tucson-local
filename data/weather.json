@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 68,
-   "short": "Partly Sunny",
-   "detail": "Partly sunny, with a high near 68. East southeast wind 14 to 18 mph, with gusts as high as 28 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 43,
    "short": "Mostly Cloudy",
@@ -34,8 +28,14 @@
    "name": "Wednesday Night",
    "temp": 42,
    "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 42."
+   "detail": "Mostly cloudy, with a low around 42. South southeast wind around 5 mph."
+  },
+  {
+   "name": "Thursday",
+   "temp": 73,
+   "short": "Mostly Sunny",
+   "detail": "Mostly sunny, with a high near 73."
   }
  ],
- "updated": "2026-12-28T21:53:32.048986+00:00"
+ "updated": "2026-12-29T02:04:07.963674+00:00"
 }

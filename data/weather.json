@@ -4,38 +4,38 @@
    "name": "Tonight",
    "temp": 43,
    "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 43. Southeast wind 9 to 15 mph, with gusts as high as 25 mph."
+   "detail": "Mostly cloudy, with a low around 43. Southeast wind 9 to 13 mph, with gusts as high as 23 mph."
   },
   {
    "name": "Tuesday",
    "temp": 67,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 67. South southeast wind 3 to 9 mph."
+   "detail": "Sunny, with a high near 67. South wind 3 to 9 mph."
   },
   {
    "name": "Tuesday Night",
    "temp": 40,
    "short": "Partly Cloudy",
-   "detail": "Partly cloudy, with a low around 40. South southeast wind 2 to 6 mph."
+   "detail": "Partly cloudy, with a low around 40. South southeast wind around 5 mph."
   },
   {
    "name": "Wednesday",
    "temp": 68,
    "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 68. South southwest wind around 5 mph."
+   "detail": "Mostly sunny, with a high near 68. Southeast wind around 3 mph."
   },
   {
    "name": "Wednesday Night",
    "temp": 42,
    "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 42. South southeast wind around 5 mph."
+   "detail": "Mostly cloudy, with a low around 42. East southeast wind around 3 mph."
   },
   {
    "name": "Thursday",
-   "temp": 73,
+   "temp": 72,
    "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 73."
+   "detail": "Mostly sunny, with a high near 72."
   }
  ],
- "updated": "2026-12-29T05:09:55.154397+00:00"
+ "updated": "2026-12-29T07:38:00.788961+00:00"
 }

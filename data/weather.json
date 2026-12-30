@@ -4,7 +4,7 @@
    "name": "Today",
    "temp": 69,
    "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 69. South southeast wind around 5 mph."
+   "detail": "Mostly sunny, with a high near 69. South wind around 5 mph."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Showers and thunderstorms after 11pm. Partly cloudy, with a low around 44. Chance of precipitation is 100%."
   }
  ],
- "updated": "2026-12-30T13:58:55.456977+00:00"
+ "updated": "2026-12-30T16:00:30.884538+00:00"
 }

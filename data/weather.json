@@ -1,34 +1,34 @@
 {
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 40,
-   "short": "Partly Cloudy",
-   "detail": "Partly cloudy, with a low around 40. Southeast wind around 3 mph."
+   "short": "Mostly Cloudy",
+   "detail": "Mostly cloudy, with a low around 40. East southeast wind around 3 mph."
   },
   {
    "name": "Wednesday",
-   "temp": 68,
+   "temp": 69,
    "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 68. West southwest wind around 5 mph."
+   "detail": "Mostly sunny, with a high near 69. South southeast wind around 5 mph."
   },
   {
    "name": "Wednesday Night",
    "temp": 42,
    "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 42. East southeast wind around 3 mph."
+   "detail": "Mostly cloudy, with a low around 42. Southeast wind around 3 mph."
   },
   {
    "name": "Thursday",
    "temp": 71,
-   "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 71. South southwest wind around 5 mph."
+   "short": "Partly Sunny",
+   "detail": "Partly sunny, with a high near 71. South wind 2 to 6 mph."
   },
   {
    "name": "Thursday Night",
-   "temp": 43,
+   "temp": 42,
    "short": "Mostly Clear",
-   "detail": "Mostly clear, with a low around 43. Northeast wind 2 to 6 mph."
+   "detail": "Mostly clear, with a low around 42. South southeast wind around 5 mph."
   },
   {
    "name": "New Year's Day",
@@ -37,5 +37,5 @@
    "detail": "Sunny, with a high near 77."
   }
  ],
- "updated": "2026-12-30T04:09:30.453146+00:00"
+ "updated": "2026-12-30T07:27:26.734115+00:00"
 }

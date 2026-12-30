@@ -1,5 +1,37 @@
 [
  {
+  "title": "6th jaguar spotted in Southern Arizona",
+  "url": "https://www.tucsonsentinel.com/local/report/123026_jaguar_seis/6th-jaguar-spotted-southern-arizona/",
+  "summary": "Wildlife researchers at the University of Arizona have discovered a new jaguar in the United States — the sixth of its kind recorded in 15 years.",
+  "published": "2026-12-30T18:30:00+00:00",
+  "source": "Tucson Sentinel",
+  "id": "entinel-com-local-report-123026_jaguar_seis-6th-jaguar-spotted-southern-arizona-"
+ },
+ {
+  "title": "Snapchat agrees to $350 million settlement, stronger protections for teens",
+  "url": "https://www.kgun9.com/science-and-tech/snapchat-agrees-to-350-million-settlement-stronger-protections-for-teens",
+  "summary": "Snapchat will introduce new safety measures for teens and give parents more control after reaching a $350 million settlement over concerns about child safety.",
+  "published": "2026-12-30T18:19:52+00:00",
+  "source": "KGUN 9",
+  "id": "nd-tech-snapchat-agrees-to-350-million-settlement-stronger-protections-for-teens"
+ },
+ {
+  "title": "Tucson man who fled Cuba reflects on U.S. strikes against the island",
+  "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/tucson-man-who-fled-cuba-reflects-on-u-s-strikes-against-the-island",
+  "summary": "The U.S. strikes on Cuba are drawing sharply different reactions, including here in Tucson. One local man who fled Cuba after living under Fidel Castro’s rule says the situation is personal.",
+  "published": "2026-12-30T15:54:50+00:00",
+  "source": "KGUN 9",
+  "id": "midtown-news-tucson-man-who-fled-cuba-reflects-on-u-s-strikes-against-the-island"
+ },
+ {
+  "title": "Tucson PD collecting blankets to distribute to people in need this winter",
+  "url": "https://www.kgun9.com/news/local-news/tucson-pd-collecting-blankets-to-distribute-to-people-in-need-this-winter",
+  "summary": "Tucson Police Department is asking the community for blanket donations to help provide support for people in need this winter.",
+  "published": "2026-12-30T15:53:29+00:00",
+  "source": "KGUN 9",
+  "id": "l-news-tucson-pd-collecting-blankets-to-distribute-to-people-in-need-this-winter"
+ },
+ {
   "title": "Barricade situation underway near Camino De Oeste and Linda Vista Boulevard after shooting",
   "url": "https://www.kgun9.com/news/local-news/barricade-situation-underway-near-camino-de-oeste-and-linda-vista-boulevard-after-shooting",
   "summary": "Pima County Sheriff's Department officials are asking the community to avoid the area of Camino De Oeste and Linda Vista Boulevard while they investigate a shooting incident Wednesday morning.",
@@ -24,28 +56,12 @@
   "id": "al-report-122926_f_16_fire-pair-f-16s-catch-fire-after-collision-tucson-airport-"
  },
  {
-  "title": "Working to keep more fire trucks on the street",
-  "url": "https://www.kgun9.com/news/local-news/working-to-keep-more-fire-trucks-on-the-street",
-  "summary": "The Christmas holiday put a sharper point on the Tucson Fire Dapartment’s chronic staff shortage.",
-  "published": "2026-12-30T03:11:17+00:00",
-  "source": "KGUN 9",
-  "id": "tps-www-kgun9-com-news-local-news-working-to-keep-more-fire-trucks-on-the-street"
- },
- {
   "title": "'Over & over:' University of Arizona warned years ahead of 'cybersecurity incident'",
   "url": "https://www.tucsonsentinel.com/local/report/122926_ua_cybersecurity/over-over-university-arizona-warned-years-ahead-cybersecurity-incident/",
   "summary": "Winter session classes resumed and at least one University of Arizona system is back up after the school was hit with a Dec. 24 cybersecurity breach.",
   "published": "2026-12-30T01:39:00+00:00",
   "source": "Tucson Sentinel",
   "id": "security-over-over-university-arizona-warned-years-ahead-cybersecurity-incident-"
- },
- {
-  "title": "Texas Tech set to hire Arizona offensive coordinator Seth Doege as next OC",
-  "url": "https://www.kgun9.com/sports/local-sports/texas-tech-set-to-hire-arizona-offensive-coordinator-seth-doege-as-next-oc",
-  "summary": "Doege, a former Texas Tech quarterback, has served as Arizona’s OC/QBs coach since the 2025 season under head coach Brent Brennan.",
-  "published": "2026-12-30T01:34:56+00:00",
-  "source": "KGUN 9",
-  "id": "ports-texas-tech-set-to-hire-arizona-offensive-coordinator-seth-doege-as-next-oc"
  },
  {
   "title": "‘I can’t do anything for you’: Transgender woman’s sexual assault claims at El Paso ICE facility substantiated",
@@ -70,14 +86,6 @@
   "published": "2026-12-29T23:00:00+00:00",
   "source": "Tucson Sentinel",
   "id": "2526_newsmatch-join-sentinel-watchdog-club-triple-your-donation-real-local-news-"
- },
- {
-  "title": "University of Arizona provides alternative access to winter classes amid ongoing cybersecurity incident",
-  "url": "https://www.kgun9.com/news/local-news/university-of-arizona-news/university-of-arizona-provides-alternative-access-to-winter-classes-amid-ongoing-cybersecurity-incident",
-  "summary": "UofA is providing alternative ways for students to access their winter session classes as the university continues investigating a cybersecurity incident that has left several campus systems unavailable.",
-  "published": "2026-12-29T22:30:06+00:00",
-  "source": "KGUN 9",
-  "id": "rovides-alternative-access-to-winter-classes-amid-ongoing-cybersecurity-incident"
  },
  {
   "title": "Cuba strikes underline a Trump return to quasi‑feudal imperialism in Latin America",
@@ -126,14 +134,6 @@
   "published": "2026-12-29T02:57:00+00:00",
   "source": "Tucson Sentinel",
   "id": "-www-tucsonsentinel-com-arts-report-122826_nye_guide-ring-new-year-tucson-style-"
- },
- {
-  "title": "UA cancels classes over 'cybersecurity incident'; payroll disrupted",
-  "url": "https://www.tucsonsentinel.com/local/report/122826_ua_cybersecurity/ua-cancels-classes-over-cybersecurity-incident-payroll-disrupted/",
-  "summary": "The University of Arizona has been grappling with computer security issues for days, prompting officials to limit access to campus systems and postpone classes.",
-  "published": "2026-12-29T02:29:00+00:00",
-  "source": "Tucson Sentinel",
-  "id": "_cybersecurity-ua-cancels-classes-over-cybersecurity-incident-payroll-disrupted-"
  },
  {
   "title": "Street Smarts: Tucson's Limberlost draws name from 1909 children's novel",

@@ -4,7 +4,7 @@
    "name": "This Afternoon",
    "temp": 69,
    "short": "Partly Sunny",
-   "detail": "Partly sunny, with a high near 69. South southwest wind around 5 mph."
+   "detail": "Partly sunny, with a high near 69. West southwest wind around 5 mph."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Patchy blowing dust between 10pm and 11pm, then rain showers between 11pm and 2am, then showers and thunderstorms. Partly cloudy, with a low around 44. Chance of precipitation is 100%."
   }
  ],
- "updated": "2026-12-30T19:08:46.659260+00:00"
+ "updated": "2026-12-30T21:55:43.823274+00:00"
 }

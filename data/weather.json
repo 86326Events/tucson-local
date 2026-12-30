@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 67,
-   "short": "Sunny",
-   "detail": "Sunny, with a high near 67. West southwest wind 3 to 8 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 40,
    "short": "Partly Cloudy",
@@ -34,8 +28,14 @@
    "name": "Thursday Night",
    "temp": 43,
    "short": "Mostly Clear",
-   "detail": "Mostly clear, with a low around 43."
+   "detail": "Mostly clear, with a low around 43. Northeast wind 2 to 6 mph."
+  },
+  {
+   "name": "New Year's Day",
+   "temp": 77,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 77."
   }
  ],
- "updated": "2026-12-29T21:54:47.774883+00:00"
+ "updated": "2026-12-30T01:20:29.632874+00:00"
 }

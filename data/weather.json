@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Overnight",
-   "temp": 40,
-   "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 40. Southeast wind around 3 mph."
-  },
-  {
-   "name": "Wednesday",
+   "name": "Today",
    "temp": 69,
    "short": "Mostly Sunny",
    "detail": "Mostly sunny, with a high near 69. South southeast wind around 5 mph."
   },
   {
-   "name": "Wednesday Night",
+   "name": "Tonight",
    "temp": 42,
    "short": "Mostly Cloudy",
    "detail": "Mostly cloudy, with a low around 42. Southeast wind around 3 mph."
@@ -34,8 +28,14 @@
    "name": "New Year's Day",
    "temp": 77,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 77."
+   "detail": "Sunny, with a high near 77. South southeast wind 5 to 17 mph, with gusts as high as 32 mph."
+  },
+  {
+   "name": "Friday Night",
+   "temp": 44,
+   "short": "Showers And Thunderstorms",
+   "detail": "Showers and thunderstorms after 11pm. Partly cloudy, with a low around 44. Chance of precipitation is 100%."
   }
  ],
- "updated": "2026-12-30T10:00:09.560243+00:00"
+ "updated": "2026-12-30T13:15:07.695248+00:00"
 }

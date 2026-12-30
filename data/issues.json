@@ -1,5 +1,197 @@
 [
  {
+  "date": "2026-12-30",
+  "subject": "Tucson Local · Wednesday, Dec 30",
+  "weather": "Today: Mostly sunny, with a high near 69. South southeast wind around 5 mph.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Tucson International Airport remains open after two F-16 fighter jets collide",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/southside-news/tucson-international-airport-remains-open-after-two-f-16-fighter-jets-collide",
+    "source": "KGUN 9",
+    "summary": "Two F-16s assigned to the Arizona National Guard's 162nd Wing collided on the runway at Tucson International Airport Tuesday afternoon, according to a National Guard spokesperson."
+   },
+   {
+    "title": "Pair of F-16s catch fire after collision at Tucson airport",
+    "url": "https://www.tucsonsentinel.com/local/report/122926_f_16_fire/pair-f-16s-catch-fire-after-collision-tucson-airport/",
+    "source": "Tucson Sentinel",
+    "summary": "A fire involving two Taiwanese F-16 fighter jets was extinguished on the runway of Tucson International Airport on Tuesday. The Air National Guard trains foreign pilots at the airport."
+   },
+   {
+    "title": "Working to keep more fire trucks on the street",
+    "url": "https://www.kgun9.com/news/local-news/working-to-keep-more-fire-trucks-on-the-street",
+    "source": "KGUN 9",
+    "summary": "The Christmas holiday put a sharper point on the Tucson Fire Dapartment’s chronic staff shortage."
+   },
+   {
+    "title": "'Over & over:' University of Arizona warned years ahead of 'cybersecurity incident'",
+    "url": "https://www.tucsonsentinel.com/local/report/122926_ua_cybersecurity/over-over-university-arizona-warned-years-ahead-cybersecurity-incident/",
+    "source": "Tucson Sentinel",
+    "summary": "Winter session classes resumed and at least one University of Arizona system is back up after the school was hit with a Dec. 24 cybersecurity breach."
+   },
+   {
+    "title": "Texas Tech set to hire Arizona offensive coordinator Seth Doege as next OC",
+    "url": "https://www.kgun9.com/sports/local-sports/texas-tech-set-to-hire-arizona-offensive-coordinator-seth-doege-as-next-oc",
+    "source": "KGUN 9",
+    "summary": "Doege, a former Texas Tech quarterback, has served as Arizona’s OC/QBs coach since the 2025 season under head coach Brent Brennan."
+   },
+   {
+    "title": "‘I can’t do anything for you’: Transgender woman’s sexual assault claims at El Paso ICE facility substantiated",
+    "url": "https://www.tucsonsentinel.com/local/report/122926_trans_ice_elpaso/i-cant-do-anything-you-transgender-womans-sexual-assault-claims-el-paso-ice-facility-substantiated/",
+    "source": "Tucson Sentinel",
+    "summary": "Records show ICE substantiated allegations by Nicaraguan Valentina Matamoros, 33, while her accused assailant remains in immigration custody. Matamoros was hospitalized in a mental health facility days before a scheduled deportation last week."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Santos goalkeeper Diogenes missing after speedboat accident",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1ZqS3BHSHNtTy1LSFVZVVllTVRwdV9Mbm5oQ0VPOVF2QmhyZTB5SVpzbHlOOWlfTS1VdXVFeWpQMXdITXU0aExDOVVKYlR6eVp5dTNzdG5qSVNwZHV1Ykl3eS1IdjFvT1hWdzN5cXI3eVFjc3FVTnZ5VlpFU255U2IyLTNNbHhjVDhYdGEtYVpIR2M5SE5NcEs0UWd1ZXlNMldpUDZIYkpwZllMUUE?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "ICE Lodges Detainer for Illegal Alien Admitted Under Obama Charged with Murder in Texas",
+    "url": "https://www.dhs.gov/news/2026/12/29/ice-lodges-detainer-illegal-alien-admitted-under-obama-charged-murder-texas",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+    "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "The Office of Strategic Capital Signs $250 Million Conditional Loan Commitment With Forge Nano to Strengthen American Battery Manufacturing",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-w/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "A. Mitchell McConnell, Jr.",
+    "state": "KY",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "purchase",
+    "amount": "$15,001 - $50,000",
+    "date": "2026-12-01",
+    "disclosed": "2026-12-15",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "AAPL",
+    "asset": "AAPL - Apple Inc. - Common Stock",
+    "type": "sale",
+    "amount": "$50,001 - $100,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "GOOGL",
+    "asset": "GOOGL - Alphabet Inc. - Class A Common Stock",
+    "type": "sale",
+    "amount": "$15,001 - $50,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "ORCL",
+    "asset": "ORCL - Oracle Corporation Common Stock",
+    "type": "sale",
+    "amount": "$1,001 - $15,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "John Boozman",
+    "state": "AR",
+    "ticker": "SPYM",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "type": "purchase",
+    "amount": "$1,001 - $15,000",
+    "date": "2026-11-27",
+    "disclosed": "2026-12-22",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2026-12-26",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Happy Noon Year",
+    "date": "2026-12-31",
+    "time": "11:00 AM – 1:00 PM",
+    "location": "Children's Museum Tucson",
+    "url": "https://downtowntucson.org/do/happy-noon-year"
+   },
+   {
+    "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 1:00 AM",
+    "location": "Jácome Plaza, 101 N Stone Ave",
+    "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "Downtown Pep Rally",
+    "date": "2027-01-01",
+    "time": "5:00 PM – 6:00 PM",
+    "location": "Jácome Plaza",
+    "url": "https://downtowntucson.org/do/downtown-pep-rally-presented-by-visit-tucson"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2027-01-01",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Mainly Murals Walking Tour",
+    "date": "2027-01-02",
+    "time": "10:00 AM – 12:00 PM",
+    "location": "Tucson Presidio Museum",
+    "url": "https://downtowntucson.org/do/mainly-murals-walking-tour-presented-by-the-tucson-presidio-museum-2"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Wednesday, December 30.\n\n**Weather.** Today: Mostly sunny, with a high near 69. South southeast wind around 5 mph.\n\n## Around town\n- [Tucson International Airport remains open after two F-16 fighter jets collide](https://www.kgun9.com/news/community-inspired-journalism/southside-news/tucson-international-airport-remains-open-after-two-f-16-fighter-jets-collide) (KGUN 9)\n- [Pair of F-16s catch fire after collision at Tucson airport](https://www.tucsonsentinel.com/local/report/122926_f_16_fire/pair-f-16s-catch-fire-after-collision-tucson-airport/) (Tucson Sentinel)\n- [Working to keep more fire trucks on the street](https://www.kgun9.com/news/local-news/working-to-keep-more-fire-trucks-on-the-street) (KGUN 9)\n- ['Over & over:' University of Arizona warned years ahead of 'cybersecurity incident'](https://www.tucsonsentinel.com/local/report/122926_ua_cybersecurity/over-over-university-arizona-warned-years-ahead-cybersecurity-incident/) (Tucson Sentinel)\n- [Texas Tech set to hire Arizona offensive coordinator Seth Doege as next OC](https://www.kgun9.com/sports/local-sports/texas-tech-set-to-hire-arizona-offensive-coordinator-seth-doege-as-next-oc) (KGUN 9)\n- [‘I can’t do anything for you’: Transgender woman’s sexual assault claims at El Paso ICE facility substantiated](https://www.tucsonsentinel.com/local/report/122926_trans_ice_elpaso/i-cant-do-anything-you-transgender-womans-sexual-assault-claims-el-paso-ice-facility-substantiated/) (Tucson Sentinel)\n\n## From Washington and Phoenix\n- **Reuters:** [Santos goalkeeper Diogenes missing after speedboat accident](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1ZqS3BHSHNtTy1LSFVZVVllTVRwdV9Mbm5oQ0VPOVF2QmhyZTB5SVpzbHlOOWlfTS1VdXVFeWpQMXdITXU0aExDOVVKYlR6eVp5dTNzdG5qSVNwZHV1Ykl3eS1IdjFvT1hWdzN5cXI3eVFjc3FVTnZ5VlpFU255U2IyLTNNbHhjVDhYdGEtYVpIR2M5SE5NcEs0UWd1ZXlNMldpUDZIYkpwZllMUUE?oc=5)\n- **Homeland Security:** [ICE Lodges Detainer for Illegal Alien Admitted Under Obama Charged with Murder in Texas](https://www.dhs.gov/news/2026/12/29/ice-lodges-detainer-illegal-alien-admitted-under-obama-charged-murder-texas)\n- **Department of Justice:** [Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil](https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money)\n- **Department of War:** [The Office of Strategic Capital Signs $250 Million Conditional Loan Commitment With Forge Nano to Strengthen American Battery Manufacturing](https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-w/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- A. Mitchell McConnell, Jr.: purchase WFC ($15,001 - $50,000)\n- Thomas H Tuberville: sale AAPL ($50,001 - $100,000)\n- Thomas H Tuberville: sale GOOGL ($15,001 - $50,000)\n- Thomas H Tuberville: sale ORCL ($1,001 - $15,000)\n- John Boozman: purchase SPYM ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-26** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2026-12-31** [Happy Noon Year](https://downtowntucson.org/do/happy-noon-year) · Children's Museum Tucson\n- **2026-12-31** [New Year's Eve Downtown Bowl Bash & Taco Drop](https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash) · Jácome Plaza, 101 N Stone Ave\n- **2027-01-01** [New Year's Day](https://www.tucsonaz.gov/)\n- **2027-01-01** [Downtown Pep Rally](https://downtowntucson.org/do/downtown-pep-rally-presented-by-visit-tucson) · Jácome Plaza\n- **2027-01-01** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2027-01-02** [Mainly Murals Walking Tour](https://downtowntucson.org/do/mainly-murals-walking-tour-presented-by-the-tucson-presidio-museum-2) · Tucson Presidio Museum\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-29",
   "subject": "Tucson Local · Tuesday, Dec 29",
   "weather": "Overnight: Mostly cloudy, with a low around 43. Southeast wind around 12 mph, with gusts as high as 21 mph.",

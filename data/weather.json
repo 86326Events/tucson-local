@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "This Afternoon",
-   "temp": 69,
-   "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a high near 69. West northwest wind around 5 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 43,
    "short": "Mostly Cloudy",
@@ -34,8 +28,14 @@
    "name": "Friday Night",
    "temp": 44,
    "short": "Rain Showers",
-   "detail": "Patchy blowing dust between 10pm and 11pm, then rain showers between 11pm and 2am, then showers and thunderstorms. Partly cloudy, with a low around 44. Chance of precipitation is 100%."
+   "detail": "Patchy blowing dust between 10pm and 11pm, then rain showers between 11pm and 2am, then showers and thunderstorms. Partly cloudy, with a low around 44. South wind 17 to 21 mph, with gusts as high as 38 mph. Chance of precipitation is 100%."
+  },
+  {
+   "name": "Saturday",
+   "temp": 57,
+   "short": "Showers And Thunderstorms",
+   "detail": "Showers and thunderstorms. Cloudy, with a high near 57. Chance of precipitation is 100%."
   }
  ],
- "updated": "2026-12-31T01:17:44.977774+00:00"
+ "updated": "2026-12-31T04:08:08.952990+00:00"
 }

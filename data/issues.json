@@ -1,5 +1,204 @@
 [
  {
+  "date": "2026-12-31",
+  "subject": "Tucson Local · Thursday, Dec 31",
+  "weather": "Today: Partly sunny. High near 73, with temperatures falling to around 69 in the afternoon. South southwest wind 2 to 6 mph.",
+  "alerts": [
+   {
+    "title": "Wind Advisory issued December 31 at 3:25AM MST until January 2 at 5:00AM MST by NWS Tucson AZ",
+    "url": "https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265",
+    "source": "National Weather Service",
+    "severity": "Moderate"
+   }
+  ],
+  "news": [
+   {
+    "title": "What Congress can – and can’t – do to investigate the Trump administration",
+    "url": "https://www.tucsonsentinel.com/nationworld/report/123126_congress_trump/what-congress-can-cant-do-investigate-trump-administration/",
+    "source": "Tucson Sentinel",
+    "summary": "Faced with resistance from the Trump administration, how can the new Democratic Congress exercise its oversight powers effectively? By prioritizing substance over theatrics, writes a legal scholar."
+   },
+   {
+    "title": "18-year-old faces murder charge after deadly shooting at apartment party",
+    "url": "https://www.kgun9.com/news/local-news/18-year-old-faces-murder-charge-after-deadly-shooting-at-apartment-party",
+    "source": "KGUN 9",
+    "summary": "An 18-year-old is facing a second-degree murder charge following a deadly shooting at the Equestrian Apartments off Linda Vista Boulevard, according to the Pima County Sheriff's Department."
+   },
+   {
+    "title": "How could pilots escape burning F-16 fighters?",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/southside-news/how-could-pilots-escape-burning-f-16-fighters",
+    "source": "KGUN 9",
+    "summary": "Warplanes routinely share the runways with civilian airliners at Tucson International. Video captured Wednesday shows a commercial airliner rolling past jet fighters in flames."
+   },
+   {
+    "title": "UA 'cannot confirm' if student, faculty data stolen in cybersecurity breach",
+    "url": "https://www.tucsonsentinel.com/local/report/123026_ua_cybersecurity/ua-cannot-confirm-if-student-faculty-data-stolen-cybersecurity-breach/",
+    "source": "Tucson Sentinel",
+    "summary": "University of Arizona officials on Wednesday couldn't confirm if students' and faculty's personal or financial data was compromised after a week of handling the fallout of a Christmas Eve \"cybersecurity incident.\""
+   },
+   {
+    "title": "Health officials warn of rising respiratory illnesses as flu cases nearly double this holiday season",
+    "url": "https://www.kgun9.com/news/local-news/health-officials-warn-of-rising-respiratory-illnesses-as-flu-cases-nearly-double-this-holiday-season",
+    "source": "KGUN 9",
+    "summary": "Health officials warn respiratory illnesses are surging, with flu cases nearly double last year's pace heading into the new year."
+   },
+   {
+    "title": "It's a boy: 6th jaguar spotted in Southern Arizona determined to be male",
+    "url": "https://www.tucsonsentinel.com/local/report/123026_jaguar_seis/its-boy-6th-jaguar-spotted-southern-arizona-determined-male/",
+    "source": "Tucson Sentinel",
+    "summary": "Wildlife researchers at the University of Arizona have discovered a new jaguar in the United States — the sixth of its kind recorded in 15 years."
+   }
+  ],
+  "federal": [
+   {
+    "title": "23 dead, more than two dozen injured in Turkey bus accident",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Kidnappers",
+    "url": "https://www.dhs.gov/news/2026/12/30/worst-worst-ice-arrests-murderers-pedophiles-and-kidnappers",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
+    "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "The Office of Strategic Capital Signs $250 Million Conditional Loan Commitment With Forge Nano to Strengthen American Battery Manufacturing",
+    "url": "https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-w/",
+    "source": "Department of War"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "A. Mitchell McConnell, Jr.",
+    "state": "KY",
+    "ticker": "WFC",
+    "asset": "Wells Fargo & Company Common Stock",
+    "type": "purchase",
+    "amount": "$15,001 - $50,000",
+    "date": "2026-12-01",
+    "disclosed": "2026-12-15",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "AAPL",
+    "asset": "AAPL - Apple Inc. - Common Stock",
+    "type": "sale",
+    "amount": "$50,001 - $100,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "GOOGL",
+    "asset": "GOOGL - Alphabet Inc. - Class A Common Stock",
+    "type": "sale",
+    "amount": "$15,001 - $50,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "Thomas H Tuberville",
+    "state": "AL",
+    "ticker": "ORCL",
+    "asset": "ORCL - Oracle Corporation Common Stock",
+    "type": "sale",
+    "amount": "$1,001 - $15,000",
+    "date": "2026-11-30",
+    "disclosed": "2026-12-07",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   },
+   {
+    "senator": "John Boozman",
+    "state": "AR",
+    "ticker": "SPYM",
+    "asset": "Tradr 2X Long SPY Monthly ETF",
+    "type": "purchase",
+    "amount": "$1,001 - $15,000",
+    "date": "2026-11-27",
+    "disclosed": "2026-12-22",
+    "url": "https://efdsearch.senate.gov/search/",
+    "source": "Bargo"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "Happy Noon Year",
+    "date": "2026-12-31",
+    "time": "11:00 AM – 1:00 PM",
+    "location": "Children's Museum Tucson",
+    "url": "https://downtowntucson.org/do/happy-noon-year"
+   },
+   {
+    "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 1:00 AM",
+    "location": "Jácome Plaza, 101 N Stone Ave",
+    "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "Downtown Pep Rally",
+    "date": "2027-01-01",
+    "time": "5:00 PM – 6:00 PM",
+    "location": "Jácome Plaza",
+    "url": "https://downtowntucson.org/do/downtown-pep-rally-presented-by-visit-tucson"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2027-01-01",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Mainly Murals Walking Tour",
+    "date": "2027-01-02",
+    "time": "10:00 AM – 12:00 PM",
+    "location": "Tucson Presidio Museum",
+    "url": "https://downtowntucson.org/do/mainly-murals-walking-tour-presented-by-the-tucson-presidio-museum-2"
+   },
+   {
+    "title": "Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State",
+    "date": "2027-01-02",
+    "time": "2:30 PM",
+    "location": "Casino Del Sol Stadium (Arizona Stadium)",
+    "url": "https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Thursday, December 31.\n\n**Weather.** Today: Partly sunny. High near 73, with temperatures falling to around 69 in the afternoon. South southwest wind 2 to 6 mph.\n\n**Alert:** [Wind Advisory issued December 31 at 3:25AM MST until January 2 at 5:00AM MST by NWS Tucson AZ](https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265)\n\n## Around town\n- [What Congress can – and can’t – do to investigate the Trump administration](https://www.tucsonsentinel.com/nationworld/report/123126_congress_trump/what-congress-can-cant-do-investigate-trump-administration/) (Tucson Sentinel)\n- [18-year-old faces murder charge after deadly shooting at apartment party](https://www.kgun9.com/news/local-news/18-year-old-faces-murder-charge-after-deadly-shooting-at-apartment-party) (KGUN 9)\n- [How could pilots escape burning F-16 fighters?](https://www.kgun9.com/news/community-inspired-journalism/southside-news/how-could-pilots-escape-burning-f-16-fighters) (KGUN 9)\n- [UA 'cannot confirm' if student, faculty data stolen in cybersecurity breach](https://www.tucsonsentinel.com/local/report/123026_ua_cybersecurity/ua-cannot-confirm-if-student-faculty-data-stolen-cybersecurity-breach/) (Tucson Sentinel)\n- [Health officials warn of rising respiratory illnesses as flu cases nearly double this holiday season](https://www.kgun9.com/news/local-news/health-officials-warn-of-rising-respiratory-illnesses-as-flu-cases-nearly-double-this-holiday-season) (KGUN 9)\n- [It's a boy: 6th jaguar spotted in Southern Arizona determined to be male](https://www.tucsonsentinel.com/local/report/123026_jaguar_seis/its-boy-6th-jaguar-spotted-southern-arizona-determined-male/) (Tucson Sentinel)\n\n## From Washington and Phoenix\n- **Reuters:** [23 dead, more than two dozen injured in Turkey bus accident](https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5)\n- **Homeland Security:** [WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Kidnappers](https://www.dhs.gov/news/2026/12/30/worst-worst-ice-arrests-murderers-pedophiles-and-kidnappers)\n- **Department of Justice:** [National Fraud Enforcement Division Delivers Landmark First-Year Results](https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results)\n- **Department of War:** [The Office of Strategic Capital Signs $250 Million Conditional Loan Commitment With Forge Nano to Strengthen American Battery Manufacturing](https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-w/)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- A. Mitchell McConnell, Jr.: purchase WFC ($15,001 - $50,000)\n- Thomas H Tuberville: sale AAPL ($50,001 - $100,000)\n- Thomas H Tuberville: sale GOOGL ($15,001 - $50,000)\n- Thomas H Tuberville: sale ORCL ($1,001 - $15,000)\n- John Boozman: purchase SPYM ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2026-12-31** [Happy Noon Year](https://downtowntucson.org/do/happy-noon-year) · Children's Museum Tucson\n- **2026-12-31** [New Year's Eve Downtown Bowl Bash & Taco Drop](https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash) · Jácome Plaza, 101 N Stone Ave\n- **2027-01-01** [New Year's Day](https://www.tucsonaz.gov/)\n- **2027-01-01** [Downtown Pep Rally](https://downtowntucson.org/do/downtown-pep-rally-presented-by-visit-tucson) · Jácome Plaza\n- **2027-01-01** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2027-01-02** [Mainly Murals Walking Tour](https://downtowntucson.org/do/mainly-murals-walking-tour-presented-by-the-tucson-presidio-museum-2) · Tucson Presidio Museum\n- **2027-01-02** [Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State](https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson) · Casino Del Sol Stadium (Arizona Stadium)\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-30",
   "subject": "Tucson Local · Wednesday, Dec 30",
   "weather": "Today: Mostly sunny, with a high near 69. South southeast wind around 5 mph.",

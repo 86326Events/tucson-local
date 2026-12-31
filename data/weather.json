@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Overnight",
-   "temp": 43,
-   "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 43. Southeast wind around 5 mph."
-  },
-  {
-   "name": "Thursday",
+   "name": "Today",
    "temp": 73,
    "short": "Partly Sunny",
    "detail": "Partly sunny. High near 73, with temperatures falling to around 69 in the afternoon. South southwest wind 2 to 6 mph."
   },
   {
-   "name": "Thursday Night",
+   "name": "Tonight",
    "temp": 43,
    "short": "Mostly Clear",
    "detail": "Mostly clear, with a low around 43. Southeast wind around 5 mph."
@@ -22,7 +16,7 @@
    "name": "New Year's Day",
    "temp": 78,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 78. South southeast wind 5 to 21 mph, with gusts as high as 32 mph."
+   "detail": "Sunny. High near 78, with temperatures falling to around 74 in the afternoon. South southeast wind 5 to 21 mph, with gusts as high as 32 mph."
   },
   {
    "name": "Friday Night",
@@ -34,8 +28,14 @@
    "name": "Saturday",
    "temp": 58,
    "short": "Showers And Thunderstorms",
-   "detail": "Rain showers before 11am, then showers and thunderstorms. Cloudy, with a high near 58. Chance of precipitation is 100%."
+   "detail": "Rain showers before 11am, then showers and thunderstorms. Cloudy, with a high near 58. Southwest wind 14 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%."
+  },
+  {
+   "name": "Saturday Night",
+   "temp": 35,
+   "short": "Showers And Thunderstorms Likely then Mostly Cloudy",
+   "detail": "Showers and thunderstorms likely before 11pm. Mostly cloudy, with a low around 35. Chance of precipitation is 70%."
   }
  ],
- "updated": "2026-12-31T10:00:36.567533+00:00"
+ "updated": "2026-12-31T13:12:56.443613+00:00"
 }

@@ -1,1 +1,8 @@
-[]
+[
+ {
+  "title": "Wind Advisory issued December 31 at 3:25AM MST until January 2 at 5:00AM MST by NWS Tucson AZ",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265",
+  "source": "National Weather Service",
+  "severity": "Moderate"
+ }
+]

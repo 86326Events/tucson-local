@@ -4,7 +4,7 @@
    "name": "This Afternoon",
    "temp": 73,
    "short": "Partly Sunny",
-   "detail": "Partly sunny. High near 73, with temperatures falling to around 69 in the afternoon. West wind 2 to 6 mph."
+   "detail": "Partly sunny. High near 73, with temperatures falling to around 69 in the afternoon. West northwest wind 2 to 6 mph."
   },
   {
    "name": "Tonight",
@@ -37,5 +37,5 @@
    "detail": "Rain showers likely before 5am. Mostly cloudy, with a low around 35. Chance of precipitation is 60%."
   }
  ],
- "updated": "2026-12-31T19:00:26.927608+00:00"
+ "updated": "2026-12-31T21:51:25.276417+00:00"
 }

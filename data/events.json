@@ -12,18 +12,6 @@
   "description": "Timed tickets: $25 adults, $21 ages 3–17 on weeknights; higher on Twinkle & Toast nights."
  },
  {
-  "id": "zoolights-encore-1",
-  "title": "ZooLights encore nights",
-  "date": "2026-12-26",
-  "end_date": "2026-12-30",
-  "time": "6:00 – 8:00 PM",
-  "location": "Reid Park Zoo, 3400 E Zoo Ct",
-  "url": "https://reidparkzoo.org/event/zoolights-2026/",
-  "source": "Reid Park Zoo",
-  "category": "Holiday lights",
-  "description": "More encore nights Jan. 1–3 and Jan. 8–10."
- },
- {
   "id": "manual-happy-noon-year-2026-12-31",
   "title": "Happy Noon Year",
   "date": "2026-12-31",

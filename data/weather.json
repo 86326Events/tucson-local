@@ -1,41 +1,41 @@
 {
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 43,
    "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy, with a low around 43. South southeast wind around 3 mph."
+   "detail": "Mostly cloudy, with a low around 43. Southeast wind around 5 mph."
   },
   {
    "name": "Thursday",
-   "temp": 72,
+   "temp": 73,
    "short": "Partly Sunny",
-   "detail": "Partly sunny. High near 72, with temperatures falling to around 68 in the afternoon. South southeast wind 2 to 6 mph."
+   "detail": "Partly sunny. High near 73, with temperatures falling to around 69 in the afternoon. South southwest wind 2 to 6 mph."
   },
   {
    "name": "Thursday Night",
    "temp": 43,
    "short": "Mostly Clear",
-   "detail": "Mostly clear, with a low around 43. South southeast wind around 5 mph."
+   "detail": "Mostly clear, with a low around 43. Southeast wind around 5 mph."
   },
   {
    "name": "New Year's Day",
-   "temp": 77,
+   "temp": 78,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 77. South southeast wind 5 to 17 mph, with gusts as high as 32 mph."
+   "detail": "Sunny, with a high near 78. South southeast wind 5 to 21 mph, with gusts as high as 32 mph."
   },
   {
    "name": "Friday Night",
-   "temp": 44,
+   "temp": 45,
    "short": "Rain Showers",
-   "detail": "Patchy blowing dust between 10pm and 11pm, then rain showers between 11pm and 2am, then showers and thunderstorms. Partly cloudy, with a low around 44. South wind 17 to 21 mph, with gusts as high as 38 mph. Chance of precipitation is 100%."
+   "detail": "Patchy blowing dust between 10pm and 11pm, then rain showers between 11pm and 2am, then showers and thunderstorms. Partly cloudy, with a low around 45. South southwest wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%."
   },
   {
    "name": "Saturday",
-   "temp": 57,
+   "temp": 58,
    "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms. Cloudy, with a high near 57. Chance of precipitation is 100%."
+   "detail": "Rain showers before 11am, then showers and thunderstorms. Cloudy, with a high near 58. Chance of precipitation is 100%."
   }
  ],
- "updated": "2026-12-31T04:08:08.952990+00:00"
+ "updated": "2026-12-31T07:29:36.478741+00:00"
 }

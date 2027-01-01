@@ -12,30 +12,6 @@
   "description": "Timed tickets: $25 adults, $21 ages 3–17 on weeknights; higher on Twinkle & Toast nights."
  },
  {
-  "id": "manual-happy-noon-year-2026-12-31",
-  "title": "Happy Noon Year",
-  "date": "2026-12-31",
-  "end_date": null,
-  "time": "11:00 AM – 1:00 PM",
-  "location": "Children's Museum Tucson",
-  "url": "https://downtowntucson.org/do/happy-noon-year",
-  "source": "Downtown Tucson Partnership",
-  "category": "Family",
-  "description": ""
- },
- {
-  "id": "nye-bowlbash",
-  "title": "New Year's Eve Downtown Bowl Bash & Taco Drop",
-  "date": "2026-12-31",
-  "end_date": null,
-  "time": "6:00 PM – 1:00 AM",
-  "location": "Jácome Plaza, 101 N Stone Ave",
-  "url": "https://downtowntucson.org/do/taco-bell-new-years-eve-downtown-bowl-bash",
-  "source": "Downtown Tucson Partnership",
-  "category": "Festival",
-  "description": "Live music, silent disco, kids zone until 9, 8:30 PM fireworks, a giant taco drop at midnight and a final fireworks show."
- },
- {
   "id": "seed-nyd",
   "title": "New Year's Day",
   "date": "2027-01-01",

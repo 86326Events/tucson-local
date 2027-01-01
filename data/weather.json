@@ -1,41 +1,41 @@
 {
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 43,
-   "short": "Mostly Clear",
-   "detail": "Mostly clear, with a low around 43. Southeast wind around 5 mph."
+   "short": "Clear",
+   "detail": "Clear, with a low around 43. Southeast wind around 5 mph."
   },
   {
    "name": "New Year's Day",
    "temp": 78,
    "short": "Sunny",
-   "detail": "Sunny. High near 78, with temperatures falling to around 74 in the afternoon. South southeast wind 5 to 18 mph, with gusts as high as 31 mph."
+   "detail": "Sunny. High near 78, with temperatures falling to around 74 in the afternoon. South southeast wind 5 to 17 mph, with gusts as high as 31 mph."
   },
   {
    "name": "Friday Night",
    "temp": 46,
-   "short": "Showers And Thunderstorms",
-   "detail": "A chance of rain showers between 11pm and 2am, then showers and thunderstorms. Partly cloudy. Low around 46, with temperatures rising to around 51 overnight. South wind 14 to 18 mph, with gusts as high as 36 mph. Chance of precipitation is 100%."
+   "short": "Partly Cloudy then Showers And Thunderstorms",
+   "detail": "A slight chance of rain showers between 1am and 2am, then showers and thunderstorms. Partly cloudy. Low around 46, with temperatures rising to around 51 overnight. South wind 13 to 20 mph, with gusts as high as 33 mph. Chance of precipitation is 100%."
   },
   {
    "name": "Saturday",
-   "temp": 58,
+   "temp": 59,
    "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms. Mostly cloudy, with a high near 58. Southwest wind 13 to 18 mph, with gusts as high as 29 mph. Chance of precipitation is 100%."
+   "detail": "Showers and thunderstorms. Mostly cloudy, with a high near 59. Southwest wind 12 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 90%."
   },
   {
    "name": "Saturday Night",
-   "temp": 35,
+   "temp": 36,
    "short": "Rain Showers Likely",
-   "detail": "Rain showers likely before 5am. Mostly cloudy, with a low around 35. Southwest wind 2 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 60%."
+   "detail": "Rain showers likely before 5am. Mostly cloudy, with a low around 36. South southwest wind 2 to 13 mph, with gusts as high as 23 mph. Chance of precipitation is 70%."
   },
   {
    "name": "Sunday",
-   "temp": 58,
-   "short": "Mostly Sunny",
-   "detail": "Mostly sunny, with a high near 58."
+   "temp": 59,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 59."
   }
  ],
- "updated": "2027-01-01T04:10:53.030828+00:00"
+ "updated": "2027-01-01T07:30:14.662454+00:00"
 }

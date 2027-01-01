@@ -1,19 +1,13 @@
 {
  "periods": [
   {
-   "name": "Overnight",
-   "temp": 43,
-   "short": "Clear",
-   "detail": "Clear, with a low around 43. Southeast wind around 5 mph."
-  },
-  {
    "name": "New Year's Day",
    "temp": 78,
    "short": "Sunny",
    "detail": "Sunny. High near 78, with temperatures falling to around 74 in the afternoon. South southeast wind 5 to 17 mph, with gusts as high as 31 mph."
   },
   {
-   "name": "Friday Night",
+   "name": "Tonight",
    "temp": 46,
    "short": "Partly Cloudy then Showers And Thunderstorms",
    "detail": "A slight chance of rain showers between 1am and 2am, then showers and thunderstorms. Partly cloudy. Low around 46, with temperatures rising to around 51 overnight. South wind 13 to 20 mph, with gusts as high as 33 mph. Chance of precipitation is 100%."
@@ -22,7 +16,7 @@
    "name": "Saturday",
    "temp": 59,
    "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms. Mostly cloudy, with a high near 59. Southwest wind 12 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 90%."
+   "detail": "Showers and thunderstorms. Mostly cloudy. High near 59, with temperatures falling to around 55 in the afternoon. Southwest wind 12 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 90%."
   },
   {
    "name": "Saturday Night",
@@ -34,8 +28,14 @@
    "name": "Sunday",
    "temp": 59,
    "short": "Sunny",
-   "detail": "Sunny, with a high near 59."
+   "detail": "Sunny, with a high near 59. Southwest wind around 3 mph."
+  },
+  {
+   "name": "Sunday Night",
+   "temp": 34,
+   "short": "Mostly Clear",
+   "detail": "Mostly clear, with a low around 34."
   }
  ],
- "updated": "2027-01-01T10:00:23.788596+00:00"
+ "updated": "2027-01-01T13:12:11.910075+00:00"
 }

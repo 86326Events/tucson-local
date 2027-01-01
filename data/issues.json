@@ -1,5 +1,192 @@
 [
  {
+  "date": "2027-01-01",
+  "subject": "Tucson Local · Friday, Jan 1",
+  "weather": "New Year's Day: Sunny. High near 78, with temperatures falling to around 74 in the afternoon. South southeast wind 5 to 17 mph, with gusts as high as 31 mph.",
+  "alerts": [
+   {
+    "title": "Wind Advisory issued January 1 at 12:47AM MST until January 2 at 7:00AM MST by NWS Tucson AZ",
+    "url": "https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265",
+    "source": "National Weather Service",
+    "severity": "Moderate"
+   }
+  ],
+  "news": [
+   {
+    "title": "New Year brings uptick in gym-goers, tips to make goals stick",
+    "url": "https://www.kgun9.com/news/community-inspired-journalism/eastside-news/new-year-brings-uptick-in-gym-goers-tips-to-make-goals-stick",
+    "source": "KGUN 9",
+    "summary": "A new year brings an uptick in gym-goers, but studies show nearly half quit within a year. Here are simple ways to beat burnout."
+   },
+   {
+    "title": "Flu and other respiratory viruses jamming emergency rooms",
+    "url": "https://www.kgun9.com/news/local-news/flu-and-other-respiratory-viruses-jamming-emergency-rooms",
+    "source": "KGUN 9",
+    "summary": "Flu and other respiratory viruses are packing the emergency rooms at about three times the usual average."
+   },
+   {
+    "title": "Snoop Dogg Arizona Bowl Preview: NDSU Looks to Cap Historic FBS Debut Against Resilient Ohio",
+    "url": "https://www.kgun9.com/sports/local-sports/snoop-dogg-arizona-bowl-preview-ndsu-looks-to-cap-historic-fbs-debut-against-resilient-ohio",
+    "source": "KGUN 9",
+    "summary": "The game marks NDSU’s first FBS bowl appearance in its inaugural season in the Mountain West Conference after years of FCS dominance."
+   },
+   {
+    "title": "Grant Road improvements bring relief to some Tucson businesses as others await construction",
+    "url": "https://www.kgun9.com/news/local-news/grant-road-improvements-bring-relief-to-some-tucson-businesses-as-others-await-construction",
+    "source": "KGUN 9",
+    "summary": "The Grant Road Improvement Project has been years in the making, with construction aimed at improving traffic flow, safety and accessibility along one of Tucson's busiest roads."
+   },
+   {
+    "title": "Pima County, state of Arizona see holiday spike in 'flu-like' cases",
+    "url": "https://www.tucsonsentinel.com/local/report/123126_flu_szn/pima-county-state-arizona-see-holiday-spike-flu-like-cases/",
+    "source": "Tucson Sentinel",
+    "summary": "Arizona state and Pima County health officials say there's a major uptick in respiratory illnesses such as the flu and COVID-19 this month, with the number of flu cases running three times the average."
+   },
+   {
+    "title": "Deadline NYE: Join the Sentinel Watchdog Club & TRIPLE your donation to real local news!",
+    "url": "https://www.tucsonsentinel.com/opinion/report/112526_newsmatch/deadline-nye-join-sentinel-watchdog-club-triple-your-donation-real-local-news/",
+    "source": "Tucson Sentinel",
+    "summary": "Give to real local journalism that matters — your donation matched 2–1 before Dec. 31! Support the watchdog reporters of the nonprofit independent newsroom at the Tucson Sentinel."
+   }
+  ],
+  "federal": [
+   {
+    "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Violent Assailants, and Drug Dealers",
+    "url": "https://www.dhs.gov/news/2026/12/31/worst-worst-ice-arrests-pedophiles-violent-assailants-and-drug-dealers",
+    "source": "Homeland Security"
+   },
+   {
+    "title": "Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves",
+    "url": "https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves",
+    "source": "Department of Justice"
+   },
+   {
+    "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+    "url": "https://www.nhc.noaa.gov/",
+    "source": "National Hurricane Center"
+   }
+  ],
+  "trades": [
+   {
+    "senator": "Richard Blumenthal",
+    "date": "12/04/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "MH Built to Last LLC Company: MH Built to Last LLC (New York, NY) Description: Partnership",
+    "type": "Sale (Partial)",
+    "amount": "$15,001 - $50,000",
+    "disclosed": "12/30/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Richard Blumenthal",
+    "date": "12/04/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "Radcliff Spoons II (Feeder) LLC Company: Radcliff Spoons II (Feeder) LLC (New York, NY) Description: Private Equity",
+    "type": "Purchase",
+    "amount": "$100,001 - $250,000",
+    "disclosed": "12/30/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Richard Blumenthal",
+    "date": "12/07/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "MH Built to Last LLC Company: MH Built to Last LLC (New York, NY) Description: Partnership",
+    "type": "Purchase",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/30/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Richard Blumenthal",
+    "date": "12/07/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "MH Built to Last LLC Company: MH Built to Last LLC (New York, NY) Description: Partnership",
+    "type": "Purchase",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/30/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
+    "source": "Senate eFD"
+   },
+   {
+    "senator": "Richard Blumenthal",
+    "date": "12/07/2026",
+    "owner": "Spouse",
+    "ticker": "",
+    "asset": "MH Built to Last LLC Company: MH Built to Last LLC (New York, NY) Description: Partnership",
+    "type": "Purchase",
+    "amount": "$1,001 - $15,000",
+    "disclosed": "12/30/2026",
+    "url": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
+    "source": "Senate eFD"
+   }
+  ],
+  "events": [
+   {
+    "title": "LightsUp! A Festival of Illumination",
+    "date": "2026-11-27",
+    "time": "6:00 – 9:30 PM, Tue–Sun",
+    "location": "Tucson Botanical Gardens, 2150 N Alvernon Way",
+    "url": "https://tucsonbotanical.org/lightsup/"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "",
+    "location": "",
+    "url": "https://www.tucsonaz.gov/"
+   },
+   {
+    "title": "Downtown Pep Rally",
+    "date": "2027-01-01",
+    "time": "5:00 PM – 6:00 PM",
+    "location": "Jácome Plaza",
+    "url": "https://downtowntucson.org/do/downtown-pep-rally-presented-by-visit-tucson"
+   },
+   {
+    "title": "ZooLights encore nights",
+    "date": "2027-01-01",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   },
+   {
+    "title": "Mainly Murals Walking Tour",
+    "date": "2027-01-02",
+    "time": "10:00 AM – 12:00 PM",
+    "location": "Tucson Presidio Museum",
+    "url": "https://downtowntucson.org/do/mainly-murals-walking-tour-presented-by-the-tucson-presidio-museum-2"
+   },
+   {
+    "title": "Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State",
+    "date": "2027-01-02",
+    "time": "2:30 PM",
+    "location": "Casino Del Sol Stadium (Arizona Stadium)",
+    "url": "https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson"
+   },
+   {
+    "title": "ZooLights final encore weekend",
+    "date": "2027-01-08",
+    "time": "6:00 – 8:00 PM",
+    "location": "Reid Park Zoo, 3400 E Zoo Ct",
+    "url": "https://reidparkzoo.org/event/zoolights-2026/"
+   }
+  ],
+  "markdown": "Good morning, Tucson. Here is what is happening for Friday, January 1.\n\n**Weather.** New Year's Day: Sunny. High near 78, with temperatures falling to around 74 in the afternoon. South southeast wind 5 to 17 mph, with gusts as high as 31 mph.\n\n**Alert:** [Wind Advisory issued January 1 at 12:47AM MST until January 2 at 7:00AM MST by NWS Tucson AZ](https://forecast.weather.gov/MapClick.php?lat=32.2217&lon=-110.9265)\n\n## Around town\n- [New Year brings uptick in gym-goers, tips to make goals stick](https://www.kgun9.com/news/community-inspired-journalism/eastside-news/new-year-brings-uptick-in-gym-goers-tips-to-make-goals-stick) (KGUN 9)\n- [Flu and other respiratory viruses jamming emergency rooms](https://www.kgun9.com/news/local-news/flu-and-other-respiratory-viruses-jamming-emergency-rooms) (KGUN 9)\n- [Snoop Dogg Arizona Bowl Preview: NDSU Looks to Cap Historic FBS Debut Against Resilient Ohio](https://www.kgun9.com/sports/local-sports/snoop-dogg-arizona-bowl-preview-ndsu-looks-to-cap-historic-fbs-debut-against-resilient-ohio) (KGUN 9)\n- [Grant Road improvements bring relief to some Tucson businesses as others await construction](https://www.kgun9.com/news/local-news/grant-road-improvements-bring-relief-to-some-tucson-businesses-as-others-await-construction) (KGUN 9)\n- [Pima County, state of Arizona see holiday spike in 'flu-like' cases](https://www.tucsonsentinel.com/local/report/123126_flu_szn/pima-county-state-arizona-see-holiday-spike-flu-like-cases/) (Tucson Sentinel)\n- [Deadline NYE: Join the Sentinel Watchdog Club & TRIPLE your donation to real local news!](https://www.tucsonsentinel.com/opinion/report/112526_newsmatch/deadline-nye-join-sentinel-watchdog-club-triple-your-donation-real-local-news/) (Tucson Sentinel)\n\n## From Washington and Phoenix\n- **Reuters:** [Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5)\n- **Homeland Security:** [WORST OF THE WORST: ICE Arrests Pedophiles, Violent Assailants, and Drug Dealers](https://www.dhs.gov/news/2026/12/31/worst-worst-ice-arrests-pedophiles-violent-assailants-and-drug-dealers)\n- **Department of Justice:** [Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves](https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves)\n- **National Hurricane Center:** [The Eastern North Pacific hurricane season runs from May 15th through November 30th.](https://www.nhc.noaa.gov/)\n\n## Recent Senate stock trades\n- Richard Blumenthal: Sale (Partial) MH Built to Last LLC Company: MH Built to Last LLC (New York, NY) Description: Partnership ($15,001 - $50,000)\n- Richard Blumenthal: Purchase Radcliff Spoons II (Feeder) LLC Company: Radcliff Spoons II (Feeder) LLC (New York, NY) Description: Private Equity ($100,001 - $250,000)\n- Richard Blumenthal: Purchase MH Built to Last LLC Company: MH Built to Last LLC (New York, NY) Description: Partnership ($1,001 - $15,000)\n- Richard Blumenthal: Purchase MH Built to Last LLC Company: MH Built to Last LLC (New York, NY) Description: Partnership ($1,001 - $15,000)\n- Richard Blumenthal: Purchase MH Built to Last LLC Company: MH Built to Last LLC (New York, NY) Description: Partnership ($1,001 - $15,000)\n\n## This week\n- **2026-11-27** [LightsUp! A Festival of Illumination](https://tucsonbotanical.org/lightsup/) · Tucson Botanical Gardens, 2150 N Alvernon Way\n- **2027-01-01** [New Year's Day](https://www.tucsonaz.gov/)\n- **2027-01-01** [Downtown Pep Rally](https://downtowntucson.org/do/downtown-pep-rally-presented-by-visit-tucson) · Jácome Plaza\n- **2027-01-01** [ZooLights encore nights](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n- **2027-01-02** [Mainly Murals Walking Tour](https://downtowntucson.org/do/mainly-murals-walking-tour-presented-by-the-tucson-presidio-museum-2) · Tucson Presidio Museum\n- **2027-01-02** [Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State](https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson) · Casino Del Sol Stadium (Arizona Stadium)\n- **2027-01-08** [ZooLights final encore weekend](https://reidparkzoo.org/event/zoolights-2026/) · Reid Park Zoo, 3400 E Zoo Ct\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-31",
   "subject": "Tucson Local · Thursday, Dec 31",
   "weather": "Today: Partly sunny. High near 73, with temperatures falling to around 69 in the afternoon. South southwest wind 2 to 6 mph.",

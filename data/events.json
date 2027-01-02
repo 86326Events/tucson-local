@@ -12,30 +12,6 @@
   "description": "Timed tickets: $25 adults, $21 ages 3–17 on weeknights; higher on Twinkle & Toast nights."
  },
  {
-  "id": "seed-nyd",
-  "title": "New Year's Day",
-  "date": "2027-01-01",
-  "end_date": null,
-  "time": "",
-  "location": "",
-  "url": "https://www.tucsonaz.gov/",
-  "source": "Holiday",
-  "category": "Holiday",
-  "description": "Check city and county sites for office closures."
- },
- {
-  "id": "manual-downtown-pep-rally-2027-01-01",
-  "title": "Downtown Pep Rally",
-  "date": "2027-01-01",
-  "end_date": null,
-  "time": "5:00 PM – 6:00 PM",
-  "location": "Jácome Plaza",
-  "url": "https://downtowntucson.org/do/downtown-pep-rally-presented-by-visit-tucson",
-  "source": "Downtown Tucson Partnership",
-  "category": "Community",
-  "description": ""
- },
- {
   "id": "zoolights-encore-2",
   "title": "ZooLights encore nights",
   "date": "2027-01-01",

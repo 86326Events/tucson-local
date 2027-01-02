@@ -1,12 +1,6 @@
 {
  "periods": [
   {
-   "name": "New Year's Day",
-   "temp": 78,
-   "short": "Sunny",
-   "detail": "Sunny. High near 78, with temperatures falling to around 74 in the afternoon. South wind 12 to 21 mph, with gusts as high as 32 mph."
-  },
-  {
    "name": "Tonight",
    "temp": 45,
    "short": "Showers And Thunderstorms",
@@ -22,7 +16,7 @@
    "name": "Saturday Night",
    "temp": 36,
    "short": "Chance Rain Showers then Mostly Cloudy",
-   "detail": "A chance of rain showers before 11pm. Mostly cloudy, with a low around 36. West wind 2 to 13 mph. Chance of precipitation is 50%."
+   "detail": "A chance of rain showers before 11pm. Mostly cloudy. Low around 36, with temperatures rising to around 40 overnight. West wind 2 to 13 mph. Chance of precipitation is 50%."
   },
   {
    "name": "Sunday",
@@ -34,8 +28,14 @@
    "name": "Sunday Night",
    "temp": 34,
    "short": "Partly Cloudy",
-   "detail": "Partly cloudy, with a low around 34."
+   "detail": "Partly cloudy, with a low around 34. East northeast wind around 3 mph."
+  },
+  {
+   "name": "Monday",
+   "temp": 61,
+   "short": "Sunny",
+   "detail": "Sunny, with a high near 61."
   }
  ],
- "updated": "2027-01-01T21:49:39.598873+00:00"
+ "updated": "2027-01-02T01:18:00.533761+00:00"
 }

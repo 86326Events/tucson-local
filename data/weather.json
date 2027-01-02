@@ -1,10 +1,10 @@
 {
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 45,
-   "short": "Mostly Cloudy then Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms after 2am. Mostly cloudy. Low around 45, with temperatures rising to around 50 overnight. South southwest wind around 18 mph, with gusts as high as 35 mph. Chance of precipitation is 100%."
+   "short": "Showers And Thunderstorms",
+   "detail": "Showers and thunderstorms. Cloudy. Low around 45, with temperatures rising to around 50 overnight. Southwest wind around 18 mph, with gusts as high as 35 mph. Chance of precipitation is 100%."
   },
   {
    "name": "Saturday",
@@ -37,5 +37,5 @@
    "detail": "Mostly sunny, with a high near 61."
   }
  ],
- "updated": "2027-01-02T07:14:44.783076+00:00"
+ "updated": "2027-01-02T09:52:34.500231+00:00"
 }
